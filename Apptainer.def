@@ -1,0 +1,23 @@
+Bootstrap: docker
+From: pytorch/pytorch:2.11.0-cuda13.0-cudnn9-runtime
+
+%files
+    requirements /workspace/requirements
+    pyproject.toml /workspace/pyproject.toml
+    src /workspace/src
+    configs /workspace/configs
+    cluster /workspace/cluster
+
+%post
+    cd /workspace
+    python -m pip install --upgrade pip
+    python -m pip install -r requirements/analysis.txt
+    python -m pip install --no-deps .
+
+%environment
+    export PYTHONDONTWRITEBYTECODE=1
+    export PYTHONUNBUFFERED=1
+    export PYTHONPATH=/workspace/src
+
+%runscript
+    exec python -m false_convergence.cli "$@"

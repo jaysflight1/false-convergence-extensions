@@ -1,0 +1,46 @@
+[experiment]
+name = "qwen3-32b-hle-nonthinking"
+schema_version = 1
+seed = 0
+
+[model]
+model_id = "Qwen/Qwen3-32B"
+# resolve-assets writes immutable commit SHAs into experiment.lock.json.
+revision = ""
+tokenizer_revision = ""
+dtype = "bfloat16"
+quantization = "none"
+trust_remote_code = false
+enable_thinking = false
+
+[dataset]
+repo_id = "cais/hle"
+revision = ""
+private_manifest = "manifests/private/hle_textonly_2150.jsonl"
+public_manifest = "manifests/hle_textonly_2150_hashes.jsonl"
+expected_items = 2150
+
+[protocol]
+max_rounds = 5
+proposer_max_new_tokens = 3072
+critic_max_new_tokens = 1536
+judge_max_new_tokens = 384
+proposer_max_seconds = 420
+critic_max_seconds = 240
+judge_max_seconds = 120
+do_sample = false
+output_normalization = "rstrip_ascii_horizontal_v1"
+
+[collection]
+shard_size = 25
+default_max_concurrent = 4
+required_free_gib = 250
+
+[grading]
+model = "gpt-4o-2024-08-06"
+
+[environment]
+python = "3.11"
+torch = "2.11.0"
+transformers = "5.6.2"
+cuda = "13.0"

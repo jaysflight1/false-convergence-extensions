@@ -1,0 +1,3 @@
+-r analysis.txt
+pytest
+ruff

@@ -1,0 +1,8 @@
+# Scientifically locked collection dependencies. Install the matching PyTorch
+# CUDA 13.0 wheel supplied by the target cluster/container image.
+torch==2.11.0
+transformers==5.6.2
+numpy<2
+huggingface-hub
+pandas
+pyarrow

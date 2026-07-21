@@ -1,0 +1,44 @@
+# Secrets and local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Restricted HLE material and generated experiment artifacts
+experiment.lock.json
+artifacts/
+data/
+manifests/private/
+*.pkl
+*.npy
+*.npz
+*.jsonl
+*.parquet
+# Hash-only manifest summaries are safe to version; private manifests are not.
+!manifests/*.jsonl
+
+# Model and package caches
+.cache/
+.huggingface/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# Runtime logs and scheduler output
+!logs/
+logs/*
+!logs/.gitkeep
+slurm-*.out
+slurm-*.err
+*.log
+
+# IDE and operating-system files
+.DS_Store
+.idea/
+.vscode/
