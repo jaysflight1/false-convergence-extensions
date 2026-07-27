@@ -1,0 +1,58 @@
+{
+  "bundle": "gemma_cpu_robustness",
+  "analysis_timing": "post_submission_post_hoc_robustness",
+  "source_commit": "671228862ca6e31690232045353dd0cf3237c218",
+  "environment": {
+    "python": "3.10.12",
+    "platform": "Linux-6.8.0-1046-nvidia-x86_64-with-glibc2.35",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.5.2",
+    "joblib": "1.4.2"
+  },
+  "random_seeds": {
+    "locked_holdout_split": 42,
+    "direction_stability": 20260723,
+    "robustness_analyses": 20260726
+  },
+  "resampling": {
+    "direction_bootstrap_fits_per_cell": 1000,
+    "interval_bootstrap_resamples": 2000,
+    "saved_regularization_permutations": 50
+  },
+  "commands": [
+    "python analysis_code/run_artifact_audit.py --repo $SOURCE_REPO --output summaries/artifact_identity_and_grading_audit.json --documented-fc-to-tc 3",
+    "python analysis_code/run_direction_stability.py --repo $SOURCE_REPO --output tables/direction_stability.csv --n-fits 1000 --n-jobs 24 --seed 20260723",
+    "python analysis_code/run_counterfactual_sensitivity.py --records $SOURCE_REPO/results/counterfactual/aggregate/terminal_graded_cbl_l47_analysis/counterfactual_records.jsonl --output summaries/counterfactual_family_and_missingness_sensitivity.json --n-boot 2000 --seed 20260726",
+    "python analysis_code/run_probe_rigor_followup.py --repo $SOURCE_REPO --output summaries/probe_rigor_followup_final.json --n-boot 2000 --seed 20260726"
+  ],
+  "code_provenance": {
+    "run_direction_stability.py": "Release-focused extraction of the direction-bootstrap routine from the executed analysis script; direction_stability.csv is the archived aggregate output.",
+    "other_analysis_scripts": "Executed implementations used for the released aggregate outputs."
+  },
+  "completed_analyses": [
+    "question-content identity and grouping equivalence",
+    "grading-artifact coverage",
+    "selection-aware aggregate consolidation",
+    "locked-probe direction stability",
+    "nested calibrated offline utility",
+    "fold-normalized round-0 versus terminal comparison",
+    "pair-aware exact-stratum matching",
+    "leave-one-subject-out intervals",
+    "counterfactual whole-family omission",
+    "counterfactual missing-projection tipping point",
+    "finite-sample permutation p-value correction"
+  ],
+  "validation": {
+    "original_followup_synthetic_tests": "5 passed locally and in the pinned environment",
+    "clean_release_synthetic_tests": "6 passed locally",
+    "source_worktree_was_clean": true,
+    "nonconverged_final_probe_fits": 0,
+    "duplicate_question_content": 0,
+    "train_test_group_overlap": 0,
+    "matched_pair_overlap": 0,
+    "restricted_content_fields_written": false,
+    "row_level_outputs_written": false
+  }
+}

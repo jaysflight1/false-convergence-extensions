@@ -1,0 +1,172 @@
+{
+  "analysis": "probe_selection_validity_reuse_summary",
+  "analysis_timing": "post_submission_reanalysis_of_existing_artifacts",
+  "nested_selection": {
+    "proposer": {
+      "n_tc": 190,
+      "n_fc": 1246,
+      "picked_layers_per_fold": [
+        31,
+        33,
+        35,
+        33,
+        32
+      ],
+      "n_unique_picked_layers": 4,
+      "held_out_bal_at_picked_mean": 0.6129819335416886,
+      "held_out_bal_at_picked_std": 0.053969255570509064,
+      "held_out_auc_at_picked_mean": 0.7078133757710164
+    },
+    "critic": {
+      "n_tc": 190,
+      "n_fc": 1246,
+      "picked_layers_per_fold": [
+        51,
+        10,
+        12,
+        11,
+        50
+      ],
+      "n_unique_picked_layers": 5,
+      "held_out_bal_at_picked_mean": 0.5483663592737908,
+      "held_out_bal_at_picked_std": 0.03496350826018666,
+      "held_out_auc_at_picked_mean": 0.5864113694539599
+    },
+    "critic_blockers_label": {
+      "n_tc": 190,
+      "n_fc": 1245,
+      "picked_layers_per_fold": [
+        37,
+        11,
+        33,
+        34,
+        49
+      ],
+      "n_unique_picked_layers": 5,
+      "held_out_bal_at_picked_mean": 0.6044148355496276,
+      "held_out_bal_at_picked_std": 0.03368505778314926,
+      "held_out_auc_at_picked_mean": 0.6532414769405113
+    },
+    "judge": {
+      "n_tc": 190,
+      "n_fc": 1246,
+      "picked_layers_per_fold": [
+        48,
+        42,
+        34,
+        34,
+        33
+      ],
+      "n_unique_picked_layers": 4,
+      "held_out_bal_at_picked_mean": 0.5934408149949444,
+      "held_out_bal_at_picked_std": 0.046578974077640146,
+      "held_out_auc_at_picked_mean": 0.6499638538716317
+    },
+    "judge_decision_label": {
+      "n_tc": 189,
+      "n_fc": 1244,
+      "picked_layers_per_fold": [
+        44,
+        47,
+        32,
+        32,
+        37
+      ],
+      "n_unique_picked_layers": 4,
+      "held_out_bal_at_picked_mean": 0.6140591931026741,
+      "held_out_bal_at_picked_std": 0.04599026924665058,
+      "held_out_auc_at_picked_mean": 0.6760296324306706
+    }
+  },
+  "locked_holdouts": {
+    "proposer_L32": {
+      "n": 1436,
+      "n_tc": 190,
+      "n_fc": 1246,
+      "n_train": 1005,
+      "n_train_tc": 134,
+      "n_train_fc": 871,
+      "n_test": 431,
+      "n_test_tc": 56,
+      "n_test_fc": 375,
+      "C": 0.01,
+      "test_auroc_archived": 0.7363809523809525,
+      "test_balanced_accuracy_archived": 0.6189761904761905,
+      "test_auroc_bootstrap": {
+        "estimate": 0.7362380952380951,
+        "ci_low": 0.6634619856655863,
+        "ci_high": 0.8036235810113518
+      }
+    },
+    "CBL_L47": {
+      "n": 1435,
+      "n_tc": 190,
+      "n_fc": 1245,
+      "n_train": 1005,
+      "n_train_tc": 129,
+      "n_train_fc": 876,
+      "n_test": 430,
+      "n_test_tc": 61,
+      "n_test_fc": 369,
+      "C": 0.01,
+      "test_auroc_archived": 0.6040250566440091,
+      "test_balanced_accuracy_archived": 0.5652183571016038,
+      "test_auroc_bootstrap": {
+        "estimate": 0.6039362032964593,
+        "ci_low": 0.5266279146339887,
+        "ci_high": 0.677814931044188
+      }
+    }
+  },
+  "nulls": {
+    "CBL_L47_random_direction": {
+      "n_dirs": 1000,
+      "bal_acc_mean": 0.5070205212499139,
+      "bal_acc_p95": 0.5469087246818328,
+      "bal_acc_p99": 0.5677897342955195,
+      "bal_acc_max": 0.5973277897284298,
+      "auc_mean": 0.5119477563071283,
+      "auc_p95": 0.5657471356494558,
+      "auc_max": 0.6076475102379381,
+      "probe_bal_acc_per_fold_mean": 0.6392278113648626,
+      "probe_bal_acc_percentile": 100.0,
+      "probe_auc_per_fold_mean": 0.6818375422809007,
+      "probe_auc_percentile": 100.0,
+      "probe_auc_oof_concat": 0.6836990065525259,
+      "comparison_basis": "Probe per-fold-mean held-out metrics under the same GroupKFold splits as the null. OOF concatenated AUROC also reported for transparency."
+    },
+    "CBL_L47_shuffle": {
+      "n_perms": 100,
+      "mean": 0.4980313700505585,
+      "ci_lo": 0.4615980665485693,
+      "ci_hi": 0.5404744051864439
+    }
+  },
+  "neighboring_CBL_layers_45_to_49": [
+    {
+      "layer": 45,
+      "bal_acc": 0.6370994800650854
+    },
+    {
+      "layer": 46,
+      "bal_acc": 0.635609942739806
+    },
+    {
+      "layer": 47,
+      "bal_acc": 0.6392278113648626
+    },
+    {
+      "layer": 48,
+      "bal_acc": 0.620945593439576
+    },
+    {
+      "layer": 49,
+      "bal_acc": 0.6290827788951459
+    }
+  ],
+  "caveats": [
+    "Layer selection is nested separately within each anchor, not jointly over all 300 anchor-layer cells.",
+    "The locked cells were evaluated once on the archived seed-42 70/30 split.",
+    "The content-identity audit verifies that run_id grouping is equivalent to question grouping in both analyzed pools."
+  ]
+}

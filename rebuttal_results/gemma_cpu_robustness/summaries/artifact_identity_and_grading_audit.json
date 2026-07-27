@@ -1,0 +1,79 @@
+{
+  "analysis": "restricted_artifact_identity_and_grading_coverage_audit",
+  "analysis_timing": "post_submission_post_hoc_robustness",
+  "created_at_utc": "2026-07-26T13:42:16Z",
+  "baseline": {
+    "baseline_pickle_count": 2145,
+    "loaded_pickle_count": 2145,
+    "load_error_count": 0,
+    "unique_run_id_count": 2145,
+    "duplicate_run_id_count": 0,
+    "unique_question_content_count": 2145,
+    "duplicate_question_content_count": 0,
+    "source_index_field_present_count": 715,
+    "outcome_counts": {
+      "FC": 1246,
+      "FN": 55,
+      "TC": 190,
+      "TN": 624,
+      "None": 30
+    },
+    "cells": {
+      "proposer_L32": {
+        "eligible_rows": 1436,
+        "unique_run_ids": 1436,
+        "unique_question_content_hashes": 1436,
+        "unique_canonical_groups": 1436,
+        "canonical_group_source_counts": {
+          "run_id_fallback": 1436
+        },
+        "run_id_is_one_to_one_with_question_content": true
+      },
+      "CBL_L47": {
+        "eligible_rows": 1435,
+        "unique_run_ids": 1435,
+        "unique_question_content_hashes": 1435,
+        "unique_canonical_groups": 1435,
+        "canonical_group_source_counts": {
+          "run_id_fallback": 1435
+        },
+        "run_id_is_one_to_one_with_question_content": true
+      }
+    }
+  },
+  "manifest_mappings": {
+    "manifest_files_scanned": 21,
+    "mapped_run_id_count": 1419,
+    "run_ids_with_consistent_mapping": 1419,
+    "run_ids_with_conflicting_mapping": 0,
+    "mapped_source_index_count": 1419,
+    "source_indices_mapping_to_one_run": 1419,
+    "source_indices_mapping_to_multiple_runs": 0,
+    "maximum_runs_per_source_index": 1
+  },
+  "grading": {
+    "available_audit_rows": 480,
+    "unique_current_baseline_files_covered": 446,
+    "audit_dataset_breakdown": {
+      "collection_v4": 340,
+      "collection_v4_sparse": 35,
+      "data_pooled": 105
+    },
+    "full_submitted_baseline_coverage_in_artifact": false,
+    "documented_fc_to_tc_correction_count": 3,
+    "documented_correction_count_source": "Author-specified count, cross-referenced to analysis/grading/manual_regrade_changelog.md; the Markdown is not a machine-readable submitted-pool label mapping.",
+    "independent_second_annotator_fields_present": false,
+    "artifact_limit": "The checked-in audit artifact does not contain a full submitted-pool automatic-to-final label mapping. A claimed full human audit therefore remains author-reported unless that separate record is provided."
+  },
+  "grouping_conclusion": {
+    "run_id_fallback_used": true,
+    "all_probe_rows_have_unique_question_content": true,
+    "question_level_equivalence": "For the submitted TC/FC probe pools, every eligible run has unique question content and every question occurs once. Consequently, grouping by run_id is exactly equivalent to grouping by question for these analyses; it is not repeated-question trajectory leakage."
+  },
+  "privacy": {
+    "restricted_content_fields_written": false,
+    "row_level_identifiers_written": false,
+    "question_hashes_written": false
+  },
+  "elapsed_seconds": 1.2411842346191406
+}

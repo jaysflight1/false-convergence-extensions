@@ -1,0 +1,15 @@
+analysis,cell_or_contrast,n,metric,estimate,lower,upper,interval_type,scope_note
+nested_layer_selection,proposer,1436,mean held-out AUROC,0.7078133757710164,,,five outer folds,Selection nested within anchor.
+nested_layer_selection,CBL,1435,mean held-out AUROC,0.6532414769405113,,,five outer folds,Selection nested within anchor.
+locked_holdout,proposer_L32,431,AUROC,0.7362380952380951,0.6634619856655863,0.8036235810113518,group-bootstrap 95% interval,Archived split evaluated once.
+locked_holdout,CBL_L47,430,AUROC,0.6039362032964593,0.5266279146339887,0.677814931044188,group-bootstrap 95% interval,Archived split evaluated once.
+direction_stability,proposer_L32,1000,median cosine to canonical direction,0.7828205278590106,0.7413531720174261,0.8237729039167532,5th-95th bootstrap percentiles,All bootstrap directions had positive cosine.
+direction_stability,CBL_L47,1000,median cosine to canonical direction,0.8041954298863464,0.7605939825674782,0.838008287207107,5th-95th bootstrap percentiles,All bootstrap directions had positive cosine.
+round0_terminal,proposer_L32,1436,terminal minus round-0 delta AUROC,0.06810558068367793,0.022291132094255494,0.11515384914642103,held-out-prediction bootstrap 95% interval,Mean of within-fold AUROC differences.
+round0_terminal,proposer_L32,1436,terminal increment beyond metadata plus round 0 delta AUROC,0.05109142839432279,0.021249558484636635,0.0803086255686824,held-out-prediction bootstrap 95% interval,Does not establish model use of the decoded direction.
+pair_aware_matching,proposer_L32,380,AUROC,0.658808864265928,0.6064536011080333,0.7107770083102491,matched-pair bootstrap 95% interval,190 TC-FC pairs matched within exact subject and round strata.
+pair_aware_matching,CBL_L47,380,AUROC,0.6378393351800553,0.584148891966759,0.6901121883656509,matched-pair bootstrap 95% interval,190 TC-FC pairs matched within exact subject and round strata.
+offline_utility,proposer_L32,1436,average precision,0.3285175200009617,0.26594593342780115,0.3946745099279532,held-out-prediction bootstrap 95% interval,Recall 0.079 at the 1% training-FPR target.
+offline_utility,CBL_L47,1435,average precision,0.24282927680506303,0.19618113945552731,0.3010043957876771,held-out-prediction bootstrap 95% interval,Recall 0.047 at the 1% training-FPR target.
+counterfactual,corrected-TC minus style-FC,230,mean projection difference,0.208940153018288,0.14513271746428116,0.27550553396992056,source-pair bootstrap 95% interval,Outcome-conditioned contrast; not a population-average effect.
+counterfactual,corrected-TC minus matched-wrong-FC,165,mean projection difference,0.15891144347913339,0.07873246274211189,0.24297357235894051,source-pair bootstrap 95% interval,39 additional strict outcome pairs lack the control projection.
