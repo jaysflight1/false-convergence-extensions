@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "source_commit": "671228862ca6e31690232045353dd0cf3237c218",
+  "verification_method": "git hash-object --no-filters compared with git ls-tree",
+  "required_files_verified": 2146,
+  "run_pickles_verified": 2145,
+  "legacy_audit_files_verified": 1,
+  "missing_files": 0,
+  "mismatched_files": 0,
+  "worktree_dirty_flag_explanation": "The sparse checkout applies current LFS attributes to raw pickle blobs stored directly in the source commit. Git therefore reports those raw blobs as modified even though their no-filter Git object hashes exactly match the commit tree."
+}

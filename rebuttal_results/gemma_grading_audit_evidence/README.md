@@ -18,6 +18,11 @@ The exporter produces two outputs:
 - a push-safe directory containing aggregate audit statistics and hashes of
   the restricted artifacts.
 
+The checked-in `results/source_integrity.json` records the separate raw-blob
+comparison against the source commit. This is necessary because the source
+repository's LFS attributes classify some raw pickle blobs as modified even
+when their no-filter Git object hashes exactly match the commit tree.
+
 No grading API is called. The source pickles are read without modification.
 For the six corrections, the original FC labels are explicitly reconstructed
 by reversing the documented FC-to-TC changes.
