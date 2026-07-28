@@ -8,6 +8,24 @@ row-level grades.
 The complete ledger is deliberately stored outside Git because HLE content and
 row-level grading artifacts are restricted.
 
+## Audit record
+
+The push-safe audit record is under [`record/`](record/):
+
+- [`record/AUDITOR_RECORD.md`](record/AUDITOR_RECORD.md) records the audit
+  procedure, coverage, aggregate outcome, provenance, and auditor-attestation
+  fields.
+- [`record/AUDIT_SUMMARY.md`](record/AUDIT_SUMMARY.md) reports the aggregate
+  counts and label-sensitivity results.
+- [`record/audit_record.json`](record/audit_record.json) is the corresponding
+  machine-readable record.
+
+The human audit was performed on 2026-05-05. The regenerated census record was
+later approved by the human auditor on 2026-07-28 with the aim of producing
+more substantial documentation for the grading audit. The
+evidence-regeneration and approval dates are provenance dates, not the date on
+which the human audit was performed.
+
 ## Outputs
 
 The exporter produces two outputs:

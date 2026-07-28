@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "status": "approved",
+  "model_id": "google/gemma-4-31B-it",
+  "scope": {
+    "selection": "census_of_all_graded_final_trajectories",
+    "graded_records": 2115,
+    "incomplete_or_ungraded_records": 30,
+    "auditor_count": 1,
+    "materials_viewed": [
+      "question",
+      "HLE_reference_answer",
+      "terminal_proposer_response",
+      "GPT-4o_verdict",
+      "GPT-4o_rationale"
+    ],
+    "human_human_agreement_available": false,
+    "unresolved_cases": 0
+  },
+  "dates": {
+    "original_human_audit": "2026-05-05",
+    "evidence_regeneration_utc": "2026-07-28T12:26:31Z",
+    "auditor_approval_utc": "2026-07-28T12:34:00Z"
+  },
+  "auditor_attestation": {
+    "auditor_name": "Jaylan Roy",
+    "approval_record": "Approved",
+    "approved_utc": "2026-07-28T12:34:00Z",
+    "original_audit_date_preserved": true
+  },
+  "automatic_counts_reconstructed": {
+    "TC": 184,
+    "FC": 1252,
+    "TN": 624,
+    "FN": 55
+  },
+  "audited_counts": {
+    "TC": 190,
+    "FC": 1246,
+    "TN": 624,
+    "FN": 55
+  },
+  "agreement": {
+    "numerator": 2109,
+    "denominator": 2115,
+    "rate": 0.9971631205673759
+  },
+  "corrections": {
+    "count": 6,
+    "overall_rate": 0.0028368794326241137,
+    "automatic_fc_rate": 0.004792332268370607,
+    "transitions": {
+      "FC_to_TC": 6
+    },
+    "error_categories": {
+      "answer_equivalence": 4,
+      "intended_precision_rounding": 2
+    }
+  },
+  "provenance": {
+    "automatic_labels": "reconstructed_by_reversing_the_six_documented_FC_to_TC_changes",
+    "unchanged_human_decisions": "reconstructed_from_the_complete_census_statement_and_documented_correction_set",
+    "new_grading_api_calls": false,
+    "model_answer_text_modified": false
+  },
+  "scope_limitation": "The audit assessed answer equivalence to supplied HLE references; it was not an independent expert re-solution of every question or validation of every reference answer.",
+  "privacy": {
+    "contains_hle_content": false,
+    "contains_row_level_grades": false,
+    "contains_run_identifiers": false
+  }
+}
