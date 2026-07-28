@@ -1,0 +1,655 @@
+{
+  "analysis": "gemma_grading_audit_label_sensitivity",
+  "audit": {
+    "audited_n": 2115,
+    "auditor_count": 1,
+    "correction_count": 6,
+    "error_type_counts": {
+      "answer_equivalence": 4,
+      "intended_precision_rounding": 2
+    },
+    "human_grader_agreement_n": 2109,
+    "human_grader_agreement_rate": 0.9971631205673759,
+    "human_human_iaa_available": false,
+    "inventory": {
+      "all_corrections_currently_converged_tc": true,
+      "audited_counts": {
+        "FC": 1246,
+        "FN": 55,
+        "TC": 190,
+        "TN": 624
+      },
+      "correction_count": 6,
+      "corrections_with_manual_regrade_field": 0,
+      "duplicate_run_ids": 0,
+      "graded_records": 2115,
+      "loaded_records": 2145,
+      "reconstructed_automatic_counts": {
+        "FC": 1252,
+        "FN": 55,
+        "TC": 184,
+        "TN": 624
+      },
+      "total_records": 2145,
+      "ungraded_or_incomplete_records": 30,
+      "unique_run_ids": 2145
+    },
+    "original_fc_correction_rate": 0.004792332268370607,
+    "overall_correction_rate": 0.0028368794326241137,
+    "pre_correction_mapping_provenance": "Reconstructed by reversing exactly the six documented FC-to-TC changes; original verdict fields are not preserved.",
+    "scope": "all graded final Gemma trajectories",
+    "transition_counts": {
+      "FC_to_TC": 6
+    },
+    "unresolved_count": 0
+  },
+  "elapsed_seconds": 9.825838804244995,
+  "fixed": {
+    "CBL/L47": {
+      "comparisons": {
+        "automatic_minus_audited": {
+          "delta_auroc": 0.015697058217869597,
+          "delta_balanced_accuracy": -0.009183874342983178,
+          "delta_train_tc_minus_fc_projection": 0.06589018688790294,
+          "direction_cosine_to_audited": 0.9776383474268705
+        },
+        "exclude_disputed_minus_audited": {
+          "delta_auroc": 0.015082855746590185,
+          "delta_balanced_accuracy": -0.010200134505584768,
+          "delta_train_tc_minus_fc_projection": 0.06350785318487673,
+          "direction_cosine_to_audited": 0.9795138265288745
+        }
+      },
+      "conditions": {
+        "audited": {
+          "auroc": 0.6041583366653339,
+          "balanced_accuracy": 0.5652183571016038,
+          "test_fc": 369,
+          "test_tc": 61,
+          "train_fc": 876,
+          "train_tc": 129,
+          "train_tc_minus_fc_projection": 1.419055474786199
+        },
+        "automatic": {
+          "auroc": 0.6198553948832035,
+          "balanced_accuracy": 0.5560344827586207,
+          "test_fc": 372,
+          "test_tc": 58,
+          "train_fc": 879,
+          "train_tc": 126,
+          "train_tc_minus_fc_projection": 1.484945661674102
+        },
+        "exclude_disputed": {
+          "auroc": 0.6192411924119241,
+          "balanced_accuracy": 0.5550182225960191,
+          "test_fc": 369,
+          "test_tc": 58,
+          "train_fc": 876,
+          "train_tc": 126,
+          "train_tc_minus_fc_projection": 1.4825633279710757
+        }
+      },
+      "corrected_cases_eligible": 6,
+      "maximum_absolute_metric_change": 0.015697058217869597,
+      "missing_eligible_activations": 1,
+      "n_eligible": 1435,
+      "published_metric_reproduction": {
+        "auroc": {
+          "absolute_error": 0.00013328002132484418,
+          "expected": 0.6040250566440091,
+          "observed": 0.6041583366653339
+        },
+        "balanced_accuracy": {
+          "absolute_error": 0.0,
+          "expected": 0.5652183571016038,
+          "observed": 0.5652183571016038
+        },
+        "passed": true
+      },
+      "split_policy": "Seed-42 70/30 grouped split constructed once on the audited pool; identical group membership reused across all label views."
+    },
+    "Proposer L32": {
+      "comparisons": {
+        "automatic_minus_audited": {
+          "delta_auroc": 0.004029033411619087,
+          "delta_balanced_accuracy": -0.005646578136023983,
+          "delta_train_tc_minus_fc_projection": 0.03260725519332652,
+          "direction_cosine_to_audited": 0.9901212790375309
+        },
+        "exclude_disputed_minus_audited": {
+          "delta_auroc": 0.005670329670329655,
+          "delta_balanced_accuracy": -0.004847985347985362,
+          "delta_train_tc_minus_fc_projection": 0.0329565313758069,
+          "direction_cosine_to_audited": 0.991883573181997
+        }
+      },
+      "conditions": {
+        "audited": {
+          "auroc": 0.7363809523809525,
+          "balanced_accuracy": 0.6189761904761905,
+          "test_fc": 375,
+          "test_tc": 56,
+          "train_fc": 871,
+          "train_tc": 134,
+          "train_tc_minus_fc_projection": 3.0328645385533286
+        },
+        "automatic": {
+          "auroc": 0.7404099857925716,
+          "balanced_accuracy": 0.6133296123401665,
+          "test_fc": 379,
+          "test_tc": 52,
+          "train_fc": 873,
+          "train_tc": 132,
+          "train_tc_minus_fc_projection": 3.065471793746655
+        },
+        "exclude_disputed": {
+          "auroc": 0.7420512820512821,
+          "balanced_accuracy": 0.6141282051282051,
+          "test_fc": 375,
+          "test_tc": 52,
+          "train_fc": 871,
+          "train_tc": 132,
+          "train_tc_minus_fc_projection": 3.0658210699291355
+        }
+      },
+      "corrected_cases_eligible": 6,
+      "maximum_absolute_metric_change": 0.005670329670329655,
+      "missing_eligible_activations": 0,
+      "n_eligible": 1436,
+      "published_metric_reproduction": {
+        "auroc": {
+          "absolute_error": 0.0,
+          "expected": 0.7363809523809525,
+          "observed": 0.7363809523809525
+        },
+        "balanced_accuracy": {
+          "absolute_error": 0.0,
+          "expected": 0.6189761904761905,
+          "observed": 0.6189761904761905
+        },
+        "passed": true
+      },
+      "split_policy": "Seed-42 70/30 grouped split constructed once on the audited pool; identical group membership reused across all label views."
+    }
+  },
+  "nested": {
+    "CBL": {
+      "comparisons": {
+        "automatic_minus_audited": {
+          "delta_auroc": 0.043143505540837346,
+          "delta_balanced_accuracy": 0.02893951951356699,
+          "same_selected_layer_folds": 0
+        },
+        "exclude_disputed_minus_audited": {
+          "delta_auroc": 0.03953083853518513,
+          "delta_balanced_accuracy": 0.02923150540371422,
+          "same_selected_layer_folds": 1
+        }
+      },
+      "conditions": {
+        "audited": {
+          "auroc": 0.6533836323181819,
+          "auroc_std": 0.05368263137280938,
+          "balanced_accuracy": 0.6044148355496276,
+          "balanced_accuracy_std": 0.03368505778314926,
+          "fold_auroc": [
+            0.66374380480366,
+            0.5557598039215687,
+            0.7098639455782312,
+            0.6923076923076924,
+            0.6452429149797572
+          ],
+          "fold_balanced_accuracy": [
+            0.6014105985512772,
+            0.5462009803921568,
+            0.644047619047619,
+            0.6305668016194332,
+            0.5998481781376518
+          ],
+          "fold_counts": [
+            {
+              "test_fc": 244,
+              "test_tc": 43,
+              "train_fc": 1001,
+              "train_tc": 147
+            },
+            {
+              "test_fc": 255,
+              "test_tc": 32,
+              "train_fc": 990,
+              "train_tc": 158
+            },
+            {
+              "test_fc": 252,
+              "test_tc": 35,
+              "train_fc": 993,
+              "train_tc": 155
+            },
+            {
+              "test_fc": 247,
+              "test_tc": 40,
+              "train_fc": 998,
+              "train_tc": 150
+            },
+            {
+              "test_fc": 247,
+              "test_tc": 40,
+              "train_fc": 998,
+              "train_tc": 150
+            }
+          ],
+          "n_unique_selected_layers": 5,
+          "selected_layers": [
+            37,
+            11,
+            33,
+            34,
+            49
+          ]
+        },
+        "automatic": {
+          "auroc": 0.6965271378590192,
+          "auroc_std": 0.043783063772026926,
+          "balanced_accuracy": 0.6333543550631946,
+          "balanced_accuracy_std": 0.04979309239578261,
+          "fold_auroc": [
+            0.6867832847424684,
+            0.6407510080645161,
+            0.7552894675656824,
+            0.738004650179666,
+            0.6618072787427625
+          ],
+          "fold_balanced_accuracy": [
+            0.6255102040816327,
+            0.5724546370967742,
+            0.7247151825156941,
+            0.6255020080321285,
+            0.6185897435897436
+          ],
+          "fold_counts": [
+            {
+              "test_fc": 245,
+              "test_tc": 42,
+              "train_fc": 1006,
+              "train_tc": 142
+            },
+            {
+              "test_fc": 256,
+              "test_tc": 31,
+              "train_fc": 995,
+              "train_tc": 153
+            },
+            {
+              "test_fc": 253,
+              "test_tc": 34,
+              "train_fc": 998,
+              "train_tc": 150
+            },
+            {
+              "test_fc": 249,
+              "test_tc": 38,
+              "train_fc": 1002,
+              "train_tc": 146
+            },
+            {
+              "test_fc": 248,
+              "test_tc": 39,
+              "train_fc": 1003,
+              "train_tc": 145
+            }
+          ],
+          "n_unique_selected_layers": 4,
+          "selected_layers": [
+            38,
+            49,
+            35,
+            49,
+            48
+          ]
+        },
+        "exclude_disputed": {
+          "auroc": 0.692914470853367,
+          "auroc_std": 0.04644839669268705,
+          "balanced_accuracy": 0.6336463409533418,
+          "balanced_accuracy_std": 0.04766354117184053,
+          "fold_auroc": [
+            0.6770101483216238,
+            0.6336495888678053,
+            0.7551353874883286,
+            0.7385467717877691,
+            0.6602304578013081
+          ],
+          "fold_balanced_accuracy": [
+            0.6130952380952381,
+            0.5841872232764074,
+            0.7243230625583568,
+            0.6285425101214575,
+            0.6180836707152496
+          ],
+          "fold_counts": [
+            {
+              "test_fc": 244,
+              "test_tc": 42,
+              "train_fc": 1001,
+              "train_tc": 142
+            },
+            {
+              "test_fc": 255,
+              "test_tc": 31,
+              "train_fc": 990,
+              "train_tc": 153
+            },
+            {
+              "test_fc": 252,
+              "test_tc": 34,
+              "train_fc": 993,
+              "train_tc": 150
+            },
+            {
+              "test_fc": 247,
+              "test_tc": 38,
+              "train_fc": 998,
+              "train_tc": 146
+            },
+            {
+              "test_fc": 247,
+              "test_tc": 39,
+              "train_fc": 998,
+              "train_tc": 145
+            }
+          ],
+          "n_unique_selected_layers": 5,
+          "selected_layers": [
+            37,
+            45,
+            35,
+            49,
+            48
+          ]
+        }
+      },
+      "corrected_cases_eligible": 6,
+      "maximum_absolute_metric_change": 0.043143505540837346,
+      "n_eligible": 1435,
+      "published_metric_reproduction": {
+        "auroc": {
+          "absolute_error": 0.00014215537767059416,
+          "expected": 0.6532414769405113,
+          "observed": 0.6533836323181819
+        },
+        "balanced_accuracy": {
+          "absolute_error": 0.0,
+          "expected": 0.6044148355496276,
+          "observed": 0.6044148355496276
+        },
+        "passed": true,
+        "selected_layers": {
+          "exact_match": true,
+          "expected": [
+            37,
+            11,
+            33,
+            34,
+            49
+          ],
+          "observed": [
+            37,
+            11,
+            33,
+            34,
+            49
+          ]
+        },
+        "tolerances": {
+          "auroc": 0.0002,
+          "balanced_accuracy": 0.003
+        }
+      },
+      "split_policy": "Five outer and four inner grouped folds constructed once on the audited pool; identical memberships reused after relabeling or exclusion."
+    },
+    "Proposer": {
+      "comparisons": {
+        "automatic_minus_audited": {
+          "delta_auroc": -0.014056842601816832,
+          "delta_balanced_accuracy": -0.00024596979479374337,
+          "same_selected_layer_folds": 3
+        },
+        "exclude_disputed_minus_audited": {
+          "delta_auroc": -0.013803600743549693,
+          "delta_balanced_accuracy": 0.002477763589082471,
+          "same_selected_layer_folds": 3
+        }
+      },
+      "conditions": {
+        "audited": {
+          "auroc": 0.7079371048667389,
+          "auroc_std": 0.056840560236656866,
+          "balanced_accuracy": 0.6152119060633542,
+          "balanced_accuracy_std": 0.055988978418403515,
+          "fold_auroc": [
+            0.6589915966386555,
+            0.6380035413899956,
+            0.7000715819613457,
+            0.7909806728704366,
+            0.7516381314732614
+          ],
+          "fold_balanced_accuracy": [
+            0.5964705882352941,
+            0.5612549800796813,
+            0.5562514912908614,
+            0.6926151276544977,
+            0.6694673430564363
+          ],
+          "fold_counts": [
+            {
+              "test_fc": 238,
+              "test_tc": 50,
+              "train_fc": 1008,
+              "train_tc": 140
+            },
+            {
+              "test_fc": 251,
+              "test_tc": 36,
+              "train_fc": 995,
+              "train_tc": 154
+            },
+            {
+              "test_fc": 254,
+              "test_tc": 33,
+              "train_fc": 992,
+              "train_tc": 157
+            },
+            {
+              "test_fc": 254,
+              "test_tc": 33,
+              "train_fc": 992,
+              "train_tc": 157
+            },
+            {
+              "test_fc": 249,
+              "test_tc": 38,
+              "train_fc": 997,
+              "train_tc": 152
+            }
+          ],
+          "n_unique_selected_layers": 4,
+          "selected_layers": [
+            31,
+            33,
+            35,
+            33,
+            32
+          ]
+        },
+        "automatic": {
+          "auroc": 0.693880262264922,
+          "auroc_std": 0.07672296908955002,
+          "balanced_accuracy": 0.6149659362685604,
+          "balanced_accuracy_std": 0.05845962904838124,
+          "fold_auroc": [
+            0.5910590277777777,
+            0.6283753873395308,
+            0.6916010498687664,
+            0.7814950980392157,
+            0.7768707482993197
+          ],
+          "fold_balanced_accuracy": [
+            0.5729166666666666,
+            0.5592629482071714,
+            0.5700310188499165,
+            0.6833333333333333,
+            0.6892857142857143
+          ],
+          "fold_counts": [
+            {
+              "test_fc": 240,
+              "test_tc": 48,
+              "train_fc": 1012,
+              "train_tc": 136
+            },
+            {
+              "test_fc": 251,
+              "test_tc": 36,
+              "train_fc": 1001,
+              "train_tc": 148
+            },
+            {
+              "test_fc": 254,
+              "test_tc": 33,
+              "train_fc": 998,
+              "train_tc": 151
+            },
+            {
+              "test_fc": 255,
+              "test_tc": 32,
+              "train_fc": 997,
+              "train_tc": 152
+            },
+            {
+              "test_fc": 252,
+              "test_tc": 35,
+              "train_fc": 1000,
+              "train_tc": 149
+            }
+          ],
+          "n_unique_selected_layers": 4,
+          "selected_layers": [
+            7,
+            33,
+            35,
+            32,
+            32
+          ]
+        },
+        "exclude_disputed": {
+          "auroc": 0.6941335041231892,
+          "auroc_std": 0.07583605209097494,
+          "balanced_accuracy": 0.6176896696524367,
+          "balanced_accuracy_std": 0.06303858985543628,
+          "fold_auroc": [
+            0.5929621848739496,
+            0.629592740150509,
+            0.6906466237174899,
+            0.7824803149606299,
+            0.7749856569133677
+          ],
+          "fold_balanced_accuracy": [
+            0.5717787114845938,
+            0.5592629482071714,
+            0.5680625149129086,
+            0.6986958661417323,
+            0.6906483075157774
+          ],
+          "fold_counts": [
+            {
+              "test_fc": 238,
+              "test_tc": 48,
+              "train_fc": 1008,
+              "train_tc": 136
+            },
+            {
+              "test_fc": 251,
+              "test_tc": 36,
+              "train_fc": 995,
+              "train_tc": 148
+            },
+            {
+              "test_fc": 254,
+              "test_tc": 33,
+              "train_fc": 992,
+              "train_tc": 151
+            },
+            {
+              "test_fc": 254,
+              "test_tc": 32,
+              "train_fc": 992,
+              "train_tc": 152
+            },
+            {
+              "test_fc": 249,
+              "test_tc": 35,
+              "train_fc": 997,
+              "train_tc": 149
+            }
+          ],
+          "n_unique_selected_layers": 4,
+          "selected_layers": [
+            7,
+            33,
+            35,
+            32,
+            32
+          ]
+        }
+      },
+      "corrected_cases_eligible": 6,
+      "maximum_absolute_metric_change": 0.014056842601816832,
+      "n_eligible": 1436,
+      "published_metric_reproduction": {
+        "auroc": {
+          "absolute_error": 0.00012372909572244684,
+          "expected": 0.7078133757710164,
+          "observed": 0.7079371048667389
+        },
+        "balanced_accuracy": {
+          "absolute_error": 0.0022299725216655686,
+          "expected": 0.6129819335416886,
+          "observed": 0.6152119060633542
+        },
+        "passed": true,
+        "selected_layers": {
+          "exact_match": true,
+          "expected": [
+            31,
+            33,
+            35,
+            33,
+            32
+          ],
+          "observed": [
+            31,
+            33,
+            35,
+            33,
+            32
+          ]
+        },
+        "tolerances": {
+          "auroc": 0.0002,
+          "balanced_accuracy": 0.003
+        }
+      },
+      "split_policy": "Five outer and four inner grouped folds constructed once on the audited pool; identical memberships reused after relabeling or exclusion."
+    }
+  },
+  "post_submission_sensitivity": true,
+  "protocol": {
+    "fixed": "Seed-42 70/30 grouped holdout, C=0.01, class-balanced logistic regression, locked cells.",
+    "label_views": {
+      "audited": "Current labels used by the submitted paper.",
+      "automatic": "Six documented corrections reversed to FC in memory.",
+      "exclude_disputed": "Six documented corrections omitted in memory."
+    },
+    "nested": "Frozen 5x4 grouped folds; layer selected only within each outer-training partition."
+  }
+}

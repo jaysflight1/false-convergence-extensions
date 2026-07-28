@@ -1,0 +1,47 @@
+{
+  "analysis": "gemma_grading_audit_label_sensitivity",
+  "created_at_utc": "2026-07-28T09:28:29.253513+00:00",
+  "elapsed_seconds": 9.827279329299927,
+  "environment": {
+    "cpu_count": 30,
+    "joblib": "0.17.0",
+    "numpy": "1.21.5",
+    "platform": "Linux-6.8.0-1046-nvidia-x86_64-with-glibc2.35",
+    "python": "3.10.12 (main, Jan 26 2026, 14:55:28) [GCC 11.4.0]",
+    "scikit_learn": "0.23.2",
+    "scipy": "1.8.0"
+  },
+  "inputs": {
+    "ledger_sha256": "80c7d1263e95ab7c630e6bb0e44732e15f66d44ee824c04970b61bd80da2bf07",
+    "pre_correction_mapping": "Reconstructed by reversing exactly six documented FC-to-TC changes; original FC verdict fields are not preserved.",
+    "repo": "/home/ubuntu/hle-mech-interp"
+  },
+  "privacy": {
+    "contains_hle_content": false,
+    "contains_row_level_predictions": false,
+    "contains_run_identifiers": false
+  },
+  "protocol": {
+    "C": 0.01,
+    "fixed_only": false,
+    "max_iter": 2000,
+    "n_jobs": 8,
+    "nested_inner_folds": 4,
+    "nested_outer_folds": 5,
+    "seed": 42,
+    "test_fraction": 0.3
+  },
+  "safe_artifacts": {
+    "METHODS_AND_RESULTS.md": "6b5a8bc9a43c2fdfff0d40c0f034be93b2810563126ae7524e9560752d02b44b",
+    "REBUTTAL_RESPONSE.md": "6aae38432c42d554da9e511bf5f934b36cc076653b1b9f2d191dda130dbca7bd",
+    "REBUTTAL_RESPONSE_COMPACT.md": "cb03b6bc9f0ca57f0b5733ca5666b80798f29ab7ed902bbcb0d46489ff666083",
+    "fixed_label_sensitivity.csv": "e02853228c6bfc5290b1fd3d77277ce5580a4ba19303c1d86135cf82c14ac2de",
+    "grading_audit_sensitivity.json": "b93380ed682745d46c9e123f1377b57f1ba5ac63011bf54ab64916b5dfda8a1f",
+    "nested_label_sensitivity.csv": "b8dcff3c825235264aaf8f9407f0634fe55f633ec8d19e3cc87faa48e25acbb4"
+  },
+  "source_repository": {
+    "branch": "main",
+    "commit": "671228862ca6e31690232045353dd0cf3237c218",
+    "dirty": false
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/false-convergence/grading-audit-record-v1.schema.json",
+  "title": "Restricted grading-audit evidence record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "record_type",
+    "run_id",
+    "source",
+    "system_model_id"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "record_type": {
+      "enum": [
+        "graded",
+        "incomplete_or_ungraded"
+      ]
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject": {},
+    "source": {
+      "type": "object",
+      "required": [
+        "pickle_name",
+        "pickle_sha256",
+        "repository_commit",
+        "dataset"
+      ],
+      "properties": {
+        "pickle_name": {
+          "type": "string"
+        },
+        "pickle_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "repository_commit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dataset": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "audit_inputs": {
+      "type": "object",
+      "required": [
+        "question",
+        "hle_gold_answer",
+        "terminal_proposer_response"
+      ]
+    },
+    "automatic_grading": {
+      "type": "object",
+      "required": [
+        "correct",
+        "outcome",
+        "extracted_answer",
+        "judge_reasoning",
+        "judge_model",
+        "label_provenance"
+      ]
+    },
+    "human_audit": {
+      "type": "object",
+      "required": [
+        "decision",
+        "final_correct",
+        "final_outcome",
+        "answer_text_changed",
+        "decision_provenance",
+        "attestation_status"
+      ]
+    },
+    "available_inputs": {
+      "type": "object"
+    },
+    "status": {
+      "type": "object"
+    },
+    "system_model_id": {
+      "type": "string"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "graded"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "audit_inputs",
+          "automatic_grading",
+          "human_audit"
+        ]
+      },
+      "else": {
+        "required": [
+          "available_inputs",
+          "status"
+        ]
+      }
+    }
+  ],
+  "additionalProperties": false
+}
