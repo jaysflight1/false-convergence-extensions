@@ -32,6 +32,7 @@ python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements/iab-analysis.txt
 pytest -q tests/test_fully_nested_probe_selection.py \
+  tests/test_build_grading_audit_artifact.py \
   tests/test_fully_nested_round0_terminal.py \
   tests/test_paired_assigned_projection_contrasts.py \
   tests/test_sanitize_nested_summary.py \
@@ -40,6 +41,28 @@ pytest -q tests/test_fully_nested_probe_selection.py \
 
 If private run records contain torch-backed values, also recreate the trusted
 model-run environment's matching torch installation before loading them.
+
+## Human grading-audit census
+
+The public grading-audit artifact is generated from a restricted bundle that
+contains the named auditor attestation, 2,115 reconstructed census rows, and
+the six documented correction records. The exporter verifies the private file
+hashes, correction-set alignment, transition counts, and census arithmetic.
+It emits only aggregate automatic/final outcome counts, correction categories,
+the approved-attestation status, and content hashes.
+
+```bash
+python src/grading/build_grading_audit_artifact.py \
+  --restricted-root <private-root>/grading_audit/restricted \
+  --output results/iab_2026/gemma/grading_audit/summary.json
+```
+
+The six corrected labels are reconstructed by reversing documented FC-to-TC
+changes because the source pickles do not preserve their original automatic
+verdict fields. Decisions for the 2,109 unchanged cases are reconstructed from
+the approved full-census attestation rather than preserved per-case audit
+clicks. The artifact therefore documents one-human-versus-automatic review
+coverage; it does not report human-human inter-annotator agreement.
 
 ## Fully nested 300-location search
 

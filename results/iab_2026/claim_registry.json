@@ -4,6 +4,16 @@
   "sources": [
     {
       "kind": "result",
+      "path": "gemma/grading_audit/summary.json",
+      "sha256": "551dcbe6d840590e81594c73c3b94141484e853853e464cac9bc20880e1f891c"
+    },
+    {
+      "kind": "code",
+      "path": "src/grading/build_grading_audit_artifact.py",
+      "sha256": "cd4e622e2c68506aa9ab1000bc4a6da5c2416f19fc0f4d09a2dc2d4d2ffed055"
+    },
+    {
+      "kind": "result",
       "path": "gemma/fully_nested_selection/summary.json",
       "sha256": "b37bf18394b6f001b0e4fb5ee08d294fc9553a405001b4427ecd2ed937ea73b7"
     },
@@ -34,6 +44,83 @@
     }
   ],
   "claims": [
+    {
+      "claim_id": "gemma_grading_audit",
+      "analysis": "gemma_human_grading_audit_census",
+      "scope": {
+        "collected_trajectories": 2145,
+        "graded_trajectories": 2115,
+        "incomplete_or_ungraded_trajectories": 30,
+        "human_auditor_count": 1,
+        "cases_reviewed": 2115,
+        "materials_available_to_auditor": [
+          "question",
+          "HLE reference answer",
+          "terminal proposer response",
+          "GPT-4o verdict and rationale"
+        ],
+        "second_human_agreement_measured": false,
+        "unresolved_cases": 0
+      },
+      "automatic_outcome_counts": {
+        "FC": 1252,
+        "FN": 55,
+        "TC": 184,
+        "TN": 624
+      },
+      "final_outcome_counts": {
+        "FC": 1246,
+        "FN": 55,
+        "TC": 190,
+        "TN": 624
+      },
+      "human_audit": {
+        "automatic_labels_retained": 2109,
+        "automatic_label_retention_rate": 0.9971631205673759,
+        "labels_corrected": 6,
+        "overall_correction_rate": 0.0028368794326241137,
+        "automatic_fc_correction_rate": 0.004792332268370607,
+        "correction_transition_counts": {
+          "FC_to_TC": 6
+        },
+        "correction_error_type_counts": {
+          "answer_equivalence": 4,
+          "intended_precision_rounding": 2
+        },
+        "correction_subtype_counts": {
+          "equivalent_algebraic_notation": 1,
+          "equivalent_radicals": 1,
+          "interval_notation": 1,
+          "requested_precision": 1,
+          "rounding": 1,
+          "units": 1
+        },
+        "attestation_status": "approved",
+        "row_export_preceded_final_attestation": true,
+        "automatic_label_provenance_counts": {
+          "preserved_in_current_source_pickle": 2109,
+          "reconstructed_by_reversing_documented_FC_to_TC_correction": 6
+        }
+      },
+      "evidence_boundary": {
+        "pre_correction_records_preserved": false,
+        "pre_correction_mapping_provenance": "Reconstructed by reversing the six author-documented FC-to-TC corrections; the current baseline pickles do not retain original FC verdict fields.",
+        "unchanged_case_decisions": "Reconstructed from the approved full-census attestation and the complete six-correction ledger; individual audit clicks were not preserved.",
+        "interpretation": "This is one-human-versus-automatic review coverage, not human-human inter-annotator agreement.",
+        "scope_limitation": "The audit assessed answer equivalence to supplied HLE references; it was not an independent expert re-solution of every question or validation of every reference answer."
+      },
+      "restricted_provenance": {
+        "correction_ledger_sha256": "80c7d1263e95ab7c630e6bb0e44732e15f66d44ee824c04970b61bd80da2bf07",
+        "graded_records_sha256": "f496e1e9f2ea721edf90246564e07c65aa732fa3ba440892adebb0fb5bcfec33",
+        "changed_cases_sha256": "b246d0f9b65a4148aae4cf2de6340483325b4b0c84e347bb80c7e87e41ab7994",
+        "auditor_attestation_sha256": "f12b79a556c2104a70faeca5623192343418d243a383aa099f68453cd971ee07",
+        "restricted_manifest_sha256": "ceaa18f90e27b096d4e657ba87a3cabcbc410d125bcbc2f0d5ceb19d207364a3"
+      },
+      "result_path": "gemma/grading_audit/summary.json",
+      "result_sha256": "551dcbe6d840590e81594c73c3b94141484e853853e464cac9bc20880e1f891c",
+      "code_path": "src/grading/build_grading_audit_artifact.py",
+      "code_sha256": "cd4e622e2c68506aa9ab1000bc4a6da5c2416f19fc0f4d09a2dc2d4d2ffed055"
+    },
     {
       "claim_id": "gemma_joint_nested_300_locations",
       "analysis": "fully nested role-anchor-layer selection",

@@ -93,10 +93,30 @@ def assigned_replay_claims(payload: dict[str, Any]) -> list[dict[str, Any]]:
     ]
 
 
+def grading_audit_claims(payload: dict[str, Any]) -> list[dict[str, Any]]:
+    return [
+        {
+            "claim_id": "gemma_grading_audit",
+            "analysis": payload["analysis"],
+            "scope": payload["scope"],
+            "automatic_outcome_counts": payload["automatic_outcome_counts"],
+            "final_outcome_counts": payload["final_outcome_counts"],
+            "human_audit": payload["human_audit"],
+            "evidence_boundary": payload["evidence_boundary"],
+            "restricted_provenance": payload["restricted_provenance"],
+        }
+    ]
+
+
 def build(results_root: Path, repo_root: Path | None = None) -> dict[str, Any]:
     if repo_root is None:
         repo_root = results_root.parents[1]
     specifications = [
+        (
+            results_root / "gemma" / "grading_audit" / "summary.json",
+            grading_audit_claims,
+            repo_root / "src" / "grading" / "build_grading_audit_artifact.py",
+        ),
         (
             results_root
             / "gemma"

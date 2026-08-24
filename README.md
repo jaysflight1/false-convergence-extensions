@@ -10,6 +10,8 @@ the IAB manuscript. The main entry points are:
 
 - `src/probing/fully_nested_probe_selection.py` for the five-outer/four-inner
   search over 300 Gemma role--anchor--layer locations;
+- `src/grading/build_grading_audit_artifact.py` for the aggregate-safe human
+  grading-audit census and correction-transition record;
 - `src/probing/fully_nested_round0_terminal.py` for the selection-aware
   round-0 versus terminal proposer comparison;
 - `src/replay/paired_assigned_projection_contrasts.py` for the
