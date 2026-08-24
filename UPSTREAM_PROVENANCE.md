@@ -1,10 +1,9 @@
 # Upstream provenance
 
-This replication repository was seeded from the committed code in:
-
-- Repository: `https://github.com/jaysflight1/false-convergence.git`
-- Snapshot: `0c8f026fb3a27e4a5b8664742c34067bc6fc620d`
-- Imported on: 2026-07-21
+This anonymous review artifact was seeded from the authors' main experiment
+repository at snapshot `0c8f026fb3a27e4a5b8664742c34067bc6fc620d` on
+2026-07-21. The repository URL and author identities are withheld during
+anonymous review.
 
 Imported scope:
 

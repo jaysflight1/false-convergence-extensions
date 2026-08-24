@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "analysis": "paired_assigned_replay_projection_contrasts",
+  "estimand": "mean within-source difference in replay-terminal minus source-terminal CBL/L47 projection movement",
+  "positive_direction": "toward TC",
+  "outcome_conditioning": "none",
+  "bootstrap_unit": "source trajectory",
+  "configuration": {
+    "n_boot": 5000,
+    "seed": 20260824
+  },
+  "audit": {
+    "row_count": 3705,
+    "unique_source_count": 1235,
+    "condition_counts": {
+      "answer_changed": 1235,
+      "style_only": 1235,
+      "wrong_changed_matched": 1235
+    },
+    "valid_projection_counts": {
+      "answer_changed": 1234,
+      "style_only": 1235,
+      "wrong_changed_matched": 1104
+    },
+    "source_condition_set_counts": {
+      "answer_changed|style_only|wrong_changed_matched": 1235
+    },
+    "all_sources_have_three_expected_conditions": true,
+    "duplicate_source_condition_count": 0
+  },
+  "contrasts": {
+    "answer_changed_minus_style_only": {
+      "n_valid_source_pairs": 1234,
+      "estimate_mean_difference": 0.04092015883910984,
+      "ci_low": 0.013879320515709141,
+      "ci_high": 0.06811327151048512,
+      "bootstrap_fraction_le_zero": 0.0012,
+      "n_boot": 5000
+    },
+    "answer_changed_minus_wrong_changed_matched": {
+      "n_valid_source_pairs": 1103,
+      "estimate_mean_difference": 0.036182941573377314,
+      "ci_low": 0.008701698107818852,
+      "ci_high": 0.06332725034123204,
+      "bootstrap_fraction_le_zero": 0.0042,
+      "n_boot": 5000
+    }
+  },
+  "restricted_input_sha256": "fbf5124321ddad3569df75e19d179417a2bcacc676365011ddc9af7c30a91c69",
+  "analysis_code_sha256": "1c2a665dd6b6a51212acb9dc723a4b5e70a30bce1cdce0f8bc44c22f0507a176",
+  "privacy": {
+    "aggregate_only": true,
+    "source_ids_included": false,
+    "text_included": false,
+    "row_level_values_included": false,
+    "grades_included": false,
+    "paths_included": false
+  },
+  "scope": "Assigned-source paired diagnostic. Text is changed rather than activations, so the contrast does not establish causal mediation."
+}

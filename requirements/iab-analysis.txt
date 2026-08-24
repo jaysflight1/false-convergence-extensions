@@ -1,0 +1,11 @@
+# Environment used for the IAB-specific aggregate analyses and tests.
+joblib==1.5.3
+numpy==2.5.2
+psutil==7.2.2
+pytest==9.1.1
+scikit-learn==1.9.0
+scipy==1.18.1
+threadpoolctl==3.6.0
+
+# Private run records may contain torch-backed values. Install the model-run
+# environment's matching torch build before loading those restricted pickles.

@@ -3,8 +3,30 @@
 Reproducible infrastructure for the cross-model replication of the
 false-convergence experiment using `Qwen/Qwen3-32B` in BF16 non-thinking mode.
 
-This repository contains no HLE questions, gold answers, transcripts, grades,
-activations, or prior result artifacts.
+## IAB 2026 analysis artifact
+
+This review branch also contains the aggregate-safe code and results used by
+the IAB manuscript. The main entry points are:
+
+- `src/probing/fully_nested_probe_selection.py` for the five-outer/four-inner
+  search over 300 Gemma role--anchor--layer locations;
+- `src/probing/fully_nested_round0_terminal.py` for the selection-aware
+  round-0 versus terminal proposer comparison;
+- `src/replay/paired_assigned_projection_contrasts.py` for the
+  outcome-unconditioned within-source replay contrasts;
+- `results/iab_2026/` for reviewer-safe aggregate summaries; and
+- `IAB_REPRODUCIBILITY.md` for exact commands and the public/private artifact
+  boundary.
+
+The public artifact intentionally excludes HLE questions, reference answers,
+transcripts, row-level grades and predictions, activations, run identifiers,
+and absolute paths. Those restricted inputs are required for an end-to-end
+rerun but are not necessary to inspect the split logic, tests, fold-level
+aggregates, or figure inputs.
+
+This repository contains no HLE questions, gold answers, transcripts,
+row-level grades or predictions, activations, or run identifiers. The checked-in
+IAB result files are aggregate-only summaries.
 
 ## Scientific configuration
 
