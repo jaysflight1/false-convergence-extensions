@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "analysis": "cross_model_fixed_prefix_behavioral_replay",
+  "analysis_status": "complete_aggregate_from_restricted_inputs",
+  "conditions": {
+    "corrected": "answer and visible reasoning rewritten to support the reference",
+    "style_only": "wording changed while the original wrong answer is retained",
+    "matched_wrong": "answer changed to a different wrong answer of approximately matched form"
+  },
+  "reopening_definition": "the first replayed judge requests revision and a later round runs",
+  "bootstrap": {
+    "unit": "source trajectory",
+    "resamples": 2000,
+    "seed": 13,
+    "interval": "percentile 95%"
+  },
+  "models": [
+    {
+      "profile": "glm4_32b_0414",
+      "model_id": "zai-org/GLM-4-32B-0414",
+      "source_outcome": "FC",
+      "source_count": 1904,
+      "conditions": {
+        "style_only": {
+          "records": 1904,
+          "reopened": 65,
+          "reopened_rate": 0.03413865546218487,
+          "reopened_percent": 3.4138655462184873
+        },
+        "matched_wrong": {
+          "records": 1904,
+          "reopened": 379,
+          "reopened_rate": 0.19905462184873948,
+          "reopened_percent": 19.90546218487395
+        },
+        "corrected": {
+          "records": 1904,
+          "reopened": 1007,
+          "reopened_rate": 0.5288865546218487,
+          "reopened_percent": 52.88865546218487
+        }
+      },
+      "paired_contrasts": [
+        {
+          "contrast": "corrected_minus_style_only",
+          "paired_sources": 1904,
+          "difference": 0.4947478991596639,
+          "difference_percentage_points": 49.47478991596639,
+          "ci95": [
+            0.47111344537815125,
+            0.5178571428571429
+          ],
+          "ci95_percentage_points": [
+            47.11134453781513,
+            51.78571428571429
+          ]
+        },
+        {
+          "contrast": "corrected_minus_matched_wrong",
+          "paired_sources": 1904,
+          "difference": 0.32983193277310924,
+          "difference_percentage_points": 32.983193277310924,
+          "ci95": [
+            0.30514705882352944,
+            0.3550420168067227
+          ],
+          "ci95_percentage_points": [
+            30.514705882352942,
+            35.50420168067227
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "llama3_3_70b_instruct",
+      "model_id": "meta-llama/Llama-3.3-70B-Instruct",
+      "source_outcome": "FC",
+      "source_count": 1951,
+      "conditions": {
+        "style_only": {
+          "records": 1951,
+          "reopened": 59,
+          "reopened_rate": 0.030240902101486417,
+          "reopened_percent": 3.0240902101486418
+        },
+        "matched_wrong": {
+          "records": 1951,
+          "reopened": 727,
+          "reopened_rate": 0.3726294208098411,
+          "reopened_percent": 37.26294208098411
+        },
+        "corrected": {
+          "records": 1951,
+          "reopened": 1327,
+          "reopened_rate": 0.6801640184520759,
+          "reopened_percent": 68.01640184520758
+        }
+      },
+      "paired_contrasts": [
+        {
+          "contrast": "corrected_minus_style_only",
+          "paired_sources": 1951,
+          "difference": 0.6499231163505894,
+          "difference_percentage_points": 64.99231163505894,
+          "ci95": [
+            0.6289082521783701,
+            0.6709379805228088
+          ],
+          "ci95_percentage_points": [
+            62.89082521783701,
+            67.09379805228089
+          ]
+        },
+        {
+          "contrast": "corrected_minus_matched_wrong",
+          "paired_sources": 1951,
+          "difference": 0.30753459764223473,
+          "difference_percentage_points": 30.75345976422347,
+          "ci95": [
+            0.2839569451563301,
+            0.33111225012813944
+          ],
+          "ci95_percentage_points": [
+            28.395694515633007,
+            33.11122501281395
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "mistral_small_3_2_24b_instruct_2506",
+      "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+      "source_outcome": "FC",
+      "source_count": 1918,
+      "conditions": {
+        "style_only": {
+          "records": 1918,
+          "reopened": 102,
+          "reopened_rate": 0.053180396246089674,
+          "reopened_percent": 5.318039624608968
+        },
+        "matched_wrong": {
+          "records": 1918,
+          "reopened": 451,
+          "reopened_rate": 0.235140771637122,
+          "reopened_percent": 23.5140771637122
+        },
+        "corrected": {
+          "records": 1918,
+          "reopened": 1188,
+          "reopened_rate": 0.6193952033368092,
+          "reopened_percent": 61.93952033368092
+        }
+      },
+      "paired_contrasts": [
+        {
+          "contrast": "corrected_minus_style_only",
+          "paired_sources": 1918,
+          "difference": 0.5662148070907195,
+          "difference_percentage_points": 56.621480709071946,
+          "ci95": [
+            0.543274244004171,
+            0.5886339937434828
+          ],
+          "ci95_percentage_points": [
+            54.3274244004171,
+            58.863399374348276
+          ]
+        },
+        {
+          "contrast": "corrected_minus_matched_wrong",
+          "paired_sources": 1918,
+          "difference": 0.38425443169968715,
+          "difference_percentage_points": 38.425443169968716,
+          "ci95": [
+            0.3602711157455683,
+            0.40823774765380605
+          ],
+          "ci95_percentage_points": [
+            36.027111574556834,
+            40.823774765380605
+          ]
+        }
+      ]
+    }
+  ],
+  "restricted_input_sha256": "50046199496c6bcf12de9581ebbce33bd6d5788c7f6c6b6afc5e074278ca96e6",
+  "privacy": {
+    "aggregate_only": true,
+    "question_text_included": false,
+    "reference_answers_included": false,
+    "transcripts_included": false,
+    "row_identifiers_included": false,
+    "row_level_grades_included": false,
+    "activation_values_included": false,
+    "absolute_paths_included": false,
+    "host_identifiers_included": false
+  }
+}

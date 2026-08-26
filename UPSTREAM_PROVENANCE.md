@@ -1,9 +1,9 @@
 # Upstream provenance
 
-This anonymous review artifact was seeded from the authors' main experiment
-repository at snapshot `0c8f026fb3a27e4a5b8664742c34067bc6fc620d` on
-2026-07-21. The repository URL and author identities are withheld during
-anonymous review.
+This anonymous review artifact was seeded from a frozen snapshot of the
+authors' main experiment repository. The repository URL, identifying Git
+revision, and author identities are withheld during anonymous review. They
+will be restored in the archival artifact after de-anonymization.
 
 Imported scope:
 
@@ -14,6 +14,6 @@ Imported scope:
 Dataset contents, prior results, unrelated documentation, editor configuration,
 and Git LFS history were not imported.
 
-The Qwen extension is based on the latest committed core pipeline and the
-paired baseline toolchain (`transformers==5.6.2`). The original source
-repository remains the authoritative source for the imported snapshot.
+The Qwen extension is based on the same frozen core pipeline and the paired
+baseline toolchain (`transformers==5.6.2`). The restricted source snapshot
+remains authoritative for the imported files during review.

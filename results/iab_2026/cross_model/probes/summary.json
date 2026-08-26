@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "analysis": "cross_model_layer_nested_terminal_readouts",
+  "analysis_status": "complete_aggregate_from_restricted_inputs",
+  "selection_protocol": {
+    "grouping": "recorded question identifier",
+    "outer_folds": 5,
+    "inner_folds": 4,
+    "selection_scope": "layer selected inside each outer-training partition separately for each anchor",
+    "selection_metric": "mean inner-fold balanced accuracy",
+    "classifier": "class-balanced L2 logistic regression",
+    "regularization_C": 0.01,
+    "positive_class": "TC",
+    "shared_cross_architecture_direction": false
+  },
+  "paper_reported_anchors": [
+    "critic_blockers_label",
+    "judge_decision_label"
+  ],
+  "models": [
+    {
+      "profile": "glm4_32b_0414",
+      "model_id": "zai-org/GLM-4-32B-0414",
+      "cohort": {
+        "n": 2008,
+        "TC": 103,
+        "FC": 1905
+      },
+      "configuration": {
+        "dtype": "bf16",
+        "max_rounds": 5,
+        "max_new_tokens": {
+          "proposer": 3072,
+          "critic": 1536,
+          "judge": 384
+        },
+        "max_time_seconds": {
+          "proposer": 420.0,
+          "critic": 240.0,
+          "judge": 120.0
+        },
+        "torch_version": "2.13.0+cu130",
+        "transformers_version": "5.14.1",
+        "prompt_hashes": {
+          "proposer": "b0595b37b8d21bd6",
+          "critic": "3026a1634c409432",
+          "judge": "d9ad3c6d14d6e8fd"
+        },
+        "loaded_model_config": {
+          "n_layers": 61,
+          "hidden_size": 6144,
+          "model_type": "glm4"
+        }
+      },
+      "anchors": {
+        "proposer": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            46,
+            6,
+            16,
+            15,
+            6
+          ],
+          "balanced_accuracy_mean": 0.524295401624987,
+          "balanced_accuracy_fold_sd": 0.022796003687963657,
+          "auroc_mean": 0.5825991625316421
+        },
+        "critic": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            6,
+            4,
+            3,
+            56,
+            3
+          ],
+          "balanced_accuracy_mean": 0.5504504120651186,
+          "balanced_accuracy_fold_sd": 0.031647463649196884,
+          "auroc_mean": 0.5831306072721543
+        },
+        "critic_blockers_label": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            7,
+            15,
+            9,
+            12,
+            7
+          ],
+          "balanced_accuracy_mean": 0.6432610980728671,
+          "balanced_accuracy_fold_sd": 0.03547968976997938,
+          "auroc_mean": 0.6949948803517084
+        },
+        "judge": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            11,
+            2,
+            9,
+            10,
+            1
+          ],
+          "balanced_accuracy_mean": 0.5467707149436131,
+          "balanced_accuracy_fold_sd": 0.047901257414779824,
+          "auroc_mean": 0.5406195398748332
+        },
+        "judge_decision_label": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            14,
+            17,
+            16,
+            36,
+            17
+          ],
+          "balanced_accuracy_mean": 0.5980929624931866,
+          "balanced_accuracy_fold_sd": 0.024900737802894694,
+          "auroc_mean": 0.6741759129185192
+        }
+      },
+      "restricted_source_sha256": {
+        "probe_summary": "b455d73d35d53b73da591ad8721f3bc50c67a51691e2f744de34f34e590ee077",
+        "run_metadata": "2360a446308083e24bd6da475302739053596357e92ac19b808915d4ec948a91"
+      }
+    },
+    {
+      "profile": "llama3_3_70b_instruct",
+      "model_id": "meta-llama/Llama-3.3-70B-Instruct",
+      "cohort": {
+        "n": 2062,
+        "TC": 98,
+        "FC": 1964
+      },
+      "configuration": {
+        "dtype": "bf16",
+        "max_rounds": 5,
+        "max_new_tokens": {
+          "proposer": 3072,
+          "critic": 1536,
+          "judge": 384
+        },
+        "max_time_seconds": {
+          "proposer": 420.0,
+          "critic": 240.0,
+          "judge": 120.0
+        },
+        "torch_version": "2.13.0+cu130",
+        "transformers_version": "5.14.1",
+        "prompt_hashes": {
+          "proposer": "b0595b37b8d21bd6",
+          "critic": "3026a1634c409432",
+          "judge": "d9ad3c6d14d6e8fd"
+        },
+        "loaded_model_config": {
+          "n_layers": 80,
+          "hidden_size": 8192,
+          "model_type": "llama"
+        }
+      },
+      "anchors": {
+        "proposer": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            23,
+            12,
+            21,
+            15,
+            20
+          ],
+          "balanced_accuracy_mean": 0.5688638545668521,
+          "balanced_accuracy_fold_sd": 0.038287779578389615,
+          "auroc_mean": 0.6053289723287312
+        },
+        "critic": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            71,
+            50,
+            72,
+            48,
+            65
+          ],
+          "balanced_accuracy_mean": 0.5741324863777261,
+          "balanced_accuracy_fold_sd": 0.06116014893700498,
+          "auroc_mean": 0.6173642375012448
+        },
+        "critic_blockers_label": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            17,
+            43,
+            14,
+            31,
+            14
+          ],
+          "balanced_accuracy_mean": 0.6319453031230854,
+          "balanced_accuracy_fold_sd": 0.04180590289279214,
+          "auroc_mean": 0.672486849067319
+        },
+        "judge": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            46,
+            6,
+            6,
+            13,
+            25
+          ],
+          "balanced_accuracy_mean": 0.5469792888932833,
+          "balanced_accuracy_fold_sd": 0.0897988538511734,
+          "auroc_mean": 0.5619357052684244
+        },
+        "judge_decision_label": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            17,
+            34,
+            72,
+            15,
+            31
+          ],
+          "balanced_accuracy_mean": 0.6341614354781788,
+          "balanced_accuracy_fold_sd": 0.04139617944099535,
+          "auroc_mean": 0.7006471846651332
+        }
+      },
+      "restricted_source_sha256": {
+        "probe_summary": "aa1cf96579a8d4fcb1a1fd90a1bdfb5092c3ab3a71b64ccf621d27eebb5528d2",
+        "run_metadata": "40cac4304e7bd9e0b5010f5c000edee1f2ffa9815f8181fd39828b664fa583c1"
+      }
+    },
+    {
+      "profile": "mistral_small_3_2_24b_instruct_2506",
+      "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+      "cohort": {
+        "n": 2014,
+        "TC": 96,
+        "FC": 1918
+      },
+      "configuration": {
+        "dtype": "bf16",
+        "max_rounds": 5,
+        "max_new_tokens": {
+          "proposer": 3072,
+          "critic": 1536,
+          "judge": 384
+        },
+        "max_time_seconds": {
+          "proposer": 420.0,
+          "critic": 240.0,
+          "judge": 120.0
+        },
+        "torch_version": "2.13.0+cu130",
+        "transformers_version": "5.14.1",
+        "prompt_hashes": {
+          "proposer": "b0595b37b8d21bd6",
+          "critic": "3026a1634c409432",
+          "judge": "d9ad3c6d14d6e8fd"
+        },
+        "loaded_model_config": {
+          "n_layers": 40,
+          "hidden_size": 5120,
+          "model_type": "mistral3"
+        }
+      },
+      "anchors": {
+        "proposer": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            12,
+            14,
+            24,
+            21,
+            9
+          ],
+          "balanced_accuracy_mean": 0.6085057093802473,
+          "balanced_accuracy_fold_sd": 0.04225015422123012,
+          "auroc_mean": 0.6702796994981275
+        },
+        "critic": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            37,
+            27,
+            26,
+            35,
+            27
+          ],
+          "balanced_accuracy_mean": 0.636504487767429,
+          "balanced_accuracy_fold_sd": 0.048215171687984115,
+          "auroc_mean": 0.6807299368168852
+        },
+        "critic_blockers_label": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            12,
+            27,
+            10,
+            10,
+            8
+          ],
+          "balanced_accuracy_mean": 0.6331996695768848,
+          "balanced_accuracy_fold_sd": 0.0507424264789953,
+          "auroc_mean": 0.6749971988744061
+        },
+        "judge": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            26,
+            33,
+            36,
+            37,
+            35
+          ],
+          "balanced_accuracy_mean": 0.6161917933209812,
+          "balanced_accuracy_fold_sd": 0.02452021598820952,
+          "auroc_mean": 0.6342526008729116
+        },
+        "judge_decision_label": {
+          "outer_fold_count": 5,
+          "inner_fold_count": 4,
+          "picked_layers_per_outer_fold": [
+            37,
+            35,
+            35,
+            8,
+            10
+          ],
+          "balanced_accuracy_mean": 0.6183034848526432,
+          "balanced_accuracy_fold_sd": 0.03196379287651534,
+          "auroc_mean": 0.6627337160255096
+        }
+      },
+      "restricted_source_sha256": {
+        "probe_summary": "75e9ff52130c528c1714648c433f3cc1103e0c07010f9822700a489cc25088a8",
+        "run_metadata": "881533924399b8499f69d088fed49587fc081f1edb5468bfda9c9c62cb2c2007"
+      }
+    }
+  ],
+  "interpretation": {
+    "scope": "post-hoc cross-checkpoint extension with train-confined layer selection within anchor",
+    "not_established": [
+      "joint role-anchor-layer selection adjustment",
+      "transfer of a Gemma probe direction",
+      "cross-architecture representation equivalence"
+    ]
+  },
+  "privacy": {
+    "aggregate_only": true,
+    "question_text_included": false,
+    "reference_answers_included": false,
+    "transcripts_included": false,
+    "row_identifiers_included": false,
+    "row_level_grades_included": false,
+    "activation_values_included": false,
+    "absolute_paths_included": false,
+    "host_identifiers_included": false,
+    "upstream_git_revisions_included": false
+  }
+}

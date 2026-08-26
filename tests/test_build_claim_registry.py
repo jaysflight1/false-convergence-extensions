@@ -77,3 +77,55 @@ def test_adds_grading_audit_claim(tmp_path):
 
     assert registry["claims"][0]["claim_id"] == "gemma_grading_audit"
     assert registry["claims"][0]["human_audit"]["labels_corrected"] == 6
+
+
+def test_adds_crossmodel_probe_and_replay_claims(tmp_path):
+    probe = {
+        "analysis": "cross_model_layer_nested_terminal_readouts",
+        "paper_reported_anchors": ["critic_blockers_label", "judge_decision_label"],
+        "selection_protocol": {"outer_folds": 5, "inner_folds": 4},
+        "models": [
+            {
+                "profile": "model-a",
+                "model_id": "org/model-a",
+                "cohort": {"n": 100, "TC": 10, "FC": 90},
+                "anchors": {
+                    "critic_blockers_label": {"auroc_mean": 0.69},
+                    "judge_decision_label": {"auroc_mean": 0.67},
+                    "unused_anchor": {"auroc_mean": 0.55},
+                },
+            }
+        ],
+        "interpretation": {"scope": "test"},
+    }
+    probe_path = tmp_path / "cross_model" / "probes" / "summary.json"
+    probe_path.parent.mkdir(parents=True)
+    probe_path.write_text(json.dumps(probe), encoding="utf-8")
+    probe_code = tmp_path / "src" / "probing" / "probe_hle.py"
+    probe_code.parent.mkdir(parents=True)
+    probe_code.write_text("# probe", encoding="utf-8")
+
+    replay = {
+        "analysis": "cross_model_fixed_prefix_behavioral_replay",
+        "conditions": {"corrected": "correct", "style_only": "style"},
+        "reopening_definition": "later round runs",
+        "bootstrap": {"unit": "source trajectory", "resamples": 2000},
+        "models": [{"profile": "model-a", "source_count": 90}],
+        "restricted_input_sha256": "a" * 64,
+    }
+    replay_path = tmp_path / "cross_model" / "behavioral_replay" / "summary.json"
+    replay_path.parent.mkdir(parents=True)
+    replay_path.write_text(json.dumps(replay), encoding="utf-8")
+    replay_code = tmp_path / "src" / "replay" / "summarize_cross_model_behavior.py"
+    replay_code.parent.mkdir(parents=True)
+    replay_code.write_text("# replay", encoding="utf-8")
+
+    registry = MODULE.build(tmp_path, repo_root=tmp_path)
+    claims = {claim["claim_id"]: claim for claim in registry["claims"]}
+
+    assert set(claims) == {"crossmodel_terminal_readouts", "crossmodel_replay"}
+    assert set(claims["crossmodel_terminal_readouts"]["models"][0]["anchors"]) == {
+        "critic_blockers_label",
+        "judge_decision_label",
+    }
+    assert claims["crossmodel_replay"]["models"][0]["source_count"] == 90

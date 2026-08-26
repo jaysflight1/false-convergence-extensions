@@ -29,12 +29,11 @@ def sanitize_analysis(value: dict) -> dict:
     }
 
 
-def sanitize(source: dict, source_commit: str) -> dict:
+def sanitize(source: dict) -> dict:
     cohort = source["cohort"]
     return {
         "schema_version": 1,
         "analysis_status": source["analysis_status"],
-        "source_commit": source_commit,
         "configuration": source["configuration"],
         "cohort": {
             "run_record_count": cohort["run_record_count"],
@@ -70,6 +69,7 @@ def sanitize(source: dict, source_commit: str) -> dict:
             "activation_values_included": False,
             "row_identifiers_included": False,
             "absolute_paths_included": False,
+            "upstream_git_revisions_included": False,
         },
     }
 
@@ -78,10 +78,9 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--source", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--source-commit", required=True)
     args = parser.parse_args()
     source = json.loads(args.source.read_text(encoding="utf-8"))
-    payload = sanitize(source, args.source_commit)
+    payload = sanitize(source)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(
         json.dumps(payload, indent=2, sort_keys=False) + "\n",

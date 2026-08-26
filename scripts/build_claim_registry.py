@@ -108,10 +108,56 @@ def grading_audit_claims(payload: dict[str, Any]) -> list[dict[str, Any]]:
     ]
 
 
+def crossmodel_probe_claims(payload: dict[str, Any]) -> list[dict[str, Any]]:
+    anchors = payload["paper_reported_anchors"]
+    return [
+        {
+            "claim_id": "crossmodel_terminal_readouts",
+            "analysis": payload["analysis"],
+            "selection_protocol": payload["selection_protocol"],
+            "paper_reported_anchors": anchors,
+            "models": [
+                {
+                    "profile": row["profile"],
+                    "model_id": row["model_id"],
+                    "cohort": row["cohort"],
+                    "anchors": {anchor: row["anchors"][anchor] for anchor in anchors},
+                }
+                for row in payload["models"]
+            ],
+            "interpretation": payload["interpretation"],
+        }
+    ]
+
+
+def crossmodel_replay_claims(payload: dict[str, Any]) -> list[dict[str, Any]]:
+    return [
+        {
+            "claim_id": "crossmodel_replay",
+            "analysis": payload["analysis"],
+            "conditions": payload["conditions"],
+            "reopening_definition": payload["reopening_definition"],
+            "bootstrap": payload["bootstrap"],
+            "models": payload["models"],
+            "restricted_input_sha256": payload["restricted_input_sha256"],
+        }
+    ]
+
+
 def build(results_root: Path, repo_root: Path | None = None) -> dict[str, Any]:
     if repo_root is None:
         repo_root = results_root.parents[1]
     specifications = [
+        (
+            results_root / "cross_model" / "probes" / "summary.json",
+            crossmodel_probe_claims,
+            repo_root / "src" / "probing" / "probe_hle.py",
+        ),
+        (
+            results_root / "cross_model" / "behavioral_replay" / "summary.json",
+            crossmodel_replay_claims,
+            repo_root / "src" / "replay" / "summarize_cross_model_behavior.py",
+        ),
         (
             results_root / "gemma" / "grading_audit" / "summary.json",
             grading_audit_claims,

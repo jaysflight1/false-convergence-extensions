@@ -4,6 +4,26 @@
   "sources": [
     {
       "kind": "result",
+      "path": "cross_model/probes/summary.json",
+      "sha256": "30921ee2a26789042a70bb035b278dede2a34ada3a7b21f1db76663b69d1dd1a"
+    },
+    {
+      "kind": "code",
+      "path": "src/probing/probe_hle.py",
+      "sha256": "0efa610a9ce8e561c452327cda956918315f7bca2b23907f17ac1fe0b1eb27c3"
+    },
+    {
+      "kind": "result",
+      "path": "cross_model/behavioral_replay/summary.json",
+      "sha256": "3b430b5e73052511935825f2d1f65dfefcd5cd2814566e90fba2e16a1d1ff412"
+    },
+    {
+      "kind": "code",
+      "path": "src/replay/summarize_cross_model_behavior.py",
+      "sha256": "cc5df86cd4ca45aa3325b7f75fe9d18ce6774e49005094db475ec6140888c4b5"
+    },
+    {
+      "kind": "result",
       "path": "gemma/grading_audit/summary.json",
       "sha256": "551dcbe6d840590e81594c73c3b94141484e853853e464cac9bc20880e1f891c"
     },
@@ -15,7 +35,7 @@
     {
       "kind": "result",
       "path": "gemma/fully_nested_selection/summary.json",
-      "sha256": "b37bf18394b6f001b0e4fb5ee08d294fc9553a405001b4427ecd2ed937ea73b7"
+      "sha256": "61eb31d5b6df493b691ce7003ef7d4fa22d9d4a951f01e9ad71a4f3f3ff05a50"
     },
     {
       "kind": "code",
@@ -44,6 +64,347 @@
     }
   ],
   "claims": [
+    {
+      "claim_id": "crossmodel_terminal_readouts",
+      "analysis": "cross_model_layer_nested_terminal_readouts",
+      "selection_protocol": {
+        "grouping": "recorded question identifier",
+        "outer_folds": 5,
+        "inner_folds": 4,
+        "selection_scope": "layer selected inside each outer-training partition separately for each anchor",
+        "selection_metric": "mean inner-fold balanced accuracy",
+        "classifier": "class-balanced L2 logistic regression",
+        "regularization_C": 0.01,
+        "positive_class": "TC",
+        "shared_cross_architecture_direction": false
+      },
+      "paper_reported_anchors": [
+        "critic_blockers_label",
+        "judge_decision_label"
+      ],
+      "models": [
+        {
+          "profile": "glm4_32b_0414",
+          "model_id": "zai-org/GLM-4-32B-0414",
+          "cohort": {
+            "n": 2008,
+            "TC": 103,
+            "FC": 1905
+          },
+          "anchors": {
+            "critic_blockers_label": {
+              "outer_fold_count": 5,
+              "inner_fold_count": 4,
+              "picked_layers_per_outer_fold": [
+                7,
+                15,
+                9,
+                12,
+                7
+              ],
+              "balanced_accuracy_mean": 0.6432610980728671,
+              "balanced_accuracy_fold_sd": 0.03547968976997938,
+              "auroc_mean": 0.6949948803517084
+            },
+            "judge_decision_label": {
+              "outer_fold_count": 5,
+              "inner_fold_count": 4,
+              "picked_layers_per_outer_fold": [
+                14,
+                17,
+                16,
+                36,
+                17
+              ],
+              "balanced_accuracy_mean": 0.5980929624931866,
+              "balanced_accuracy_fold_sd": 0.024900737802894694,
+              "auroc_mean": 0.6741759129185192
+            }
+          }
+        },
+        {
+          "profile": "llama3_3_70b_instruct",
+          "model_id": "meta-llama/Llama-3.3-70B-Instruct",
+          "cohort": {
+            "n": 2062,
+            "TC": 98,
+            "FC": 1964
+          },
+          "anchors": {
+            "critic_blockers_label": {
+              "outer_fold_count": 5,
+              "inner_fold_count": 4,
+              "picked_layers_per_outer_fold": [
+                17,
+                43,
+                14,
+                31,
+                14
+              ],
+              "balanced_accuracy_mean": 0.6319453031230854,
+              "balanced_accuracy_fold_sd": 0.04180590289279214,
+              "auroc_mean": 0.672486849067319
+            },
+            "judge_decision_label": {
+              "outer_fold_count": 5,
+              "inner_fold_count": 4,
+              "picked_layers_per_outer_fold": [
+                17,
+                34,
+                72,
+                15,
+                31
+              ],
+              "balanced_accuracy_mean": 0.6341614354781788,
+              "balanced_accuracy_fold_sd": 0.04139617944099535,
+              "auroc_mean": 0.7006471846651332
+            }
+          }
+        },
+        {
+          "profile": "mistral_small_3_2_24b_instruct_2506",
+          "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+          "cohort": {
+            "n": 2014,
+            "TC": 96,
+            "FC": 1918
+          },
+          "anchors": {
+            "critic_blockers_label": {
+              "outer_fold_count": 5,
+              "inner_fold_count": 4,
+              "picked_layers_per_outer_fold": [
+                12,
+                27,
+                10,
+                10,
+                8
+              ],
+              "balanced_accuracy_mean": 0.6331996695768848,
+              "balanced_accuracy_fold_sd": 0.0507424264789953,
+              "auroc_mean": 0.6749971988744061
+            },
+            "judge_decision_label": {
+              "outer_fold_count": 5,
+              "inner_fold_count": 4,
+              "picked_layers_per_outer_fold": [
+                37,
+                35,
+                35,
+                8,
+                10
+              ],
+              "balanced_accuracy_mean": 0.6183034848526432,
+              "balanced_accuracy_fold_sd": 0.03196379287651534,
+              "auroc_mean": 0.6627337160255096
+            }
+          }
+        }
+      ],
+      "interpretation": {
+        "scope": "post-hoc cross-checkpoint extension with train-confined layer selection within anchor",
+        "not_established": [
+          "joint role-anchor-layer selection adjustment",
+          "transfer of a Gemma probe direction",
+          "cross-architecture representation equivalence"
+        ]
+      },
+      "result_path": "cross_model/probes/summary.json",
+      "result_sha256": "30921ee2a26789042a70bb035b278dede2a34ada3a7b21f1db76663b69d1dd1a",
+      "code_path": "src/probing/probe_hle.py",
+      "code_sha256": "0efa610a9ce8e561c452327cda956918315f7bca2b23907f17ac1fe0b1eb27c3"
+    },
+    {
+      "claim_id": "crossmodel_replay",
+      "analysis": "cross_model_fixed_prefix_behavioral_replay",
+      "conditions": {
+        "corrected": "answer and visible reasoning rewritten to support the reference",
+        "style_only": "wording changed while the original wrong answer is retained",
+        "matched_wrong": "answer changed to a different wrong answer of approximately matched form"
+      },
+      "reopening_definition": "the first replayed judge requests revision and a later round runs",
+      "bootstrap": {
+        "unit": "source trajectory",
+        "resamples": 2000,
+        "seed": 13,
+        "interval": "percentile 95%"
+      },
+      "models": [
+        {
+          "profile": "glm4_32b_0414",
+          "model_id": "zai-org/GLM-4-32B-0414",
+          "source_outcome": "FC",
+          "source_count": 1904,
+          "conditions": {
+            "style_only": {
+              "records": 1904,
+              "reopened": 65,
+              "reopened_rate": 0.03413865546218487,
+              "reopened_percent": 3.4138655462184873
+            },
+            "matched_wrong": {
+              "records": 1904,
+              "reopened": 379,
+              "reopened_rate": 0.19905462184873948,
+              "reopened_percent": 19.90546218487395
+            },
+            "corrected": {
+              "records": 1904,
+              "reopened": 1007,
+              "reopened_rate": 0.5288865546218487,
+              "reopened_percent": 52.88865546218487
+            }
+          },
+          "paired_contrasts": [
+            {
+              "contrast": "corrected_minus_style_only",
+              "paired_sources": 1904,
+              "difference": 0.4947478991596639,
+              "difference_percentage_points": 49.47478991596639,
+              "ci95": [
+                0.47111344537815125,
+                0.5178571428571429
+              ],
+              "ci95_percentage_points": [
+                47.11134453781513,
+                51.78571428571429
+              ]
+            },
+            {
+              "contrast": "corrected_minus_matched_wrong",
+              "paired_sources": 1904,
+              "difference": 0.32983193277310924,
+              "difference_percentage_points": 32.983193277310924,
+              "ci95": [
+                0.30514705882352944,
+                0.3550420168067227
+              ],
+              "ci95_percentage_points": [
+                30.514705882352942,
+                35.50420168067227
+              ]
+            }
+          ]
+        },
+        {
+          "profile": "llama3_3_70b_instruct",
+          "model_id": "meta-llama/Llama-3.3-70B-Instruct",
+          "source_outcome": "FC",
+          "source_count": 1951,
+          "conditions": {
+            "style_only": {
+              "records": 1951,
+              "reopened": 59,
+              "reopened_rate": 0.030240902101486417,
+              "reopened_percent": 3.0240902101486418
+            },
+            "matched_wrong": {
+              "records": 1951,
+              "reopened": 727,
+              "reopened_rate": 0.3726294208098411,
+              "reopened_percent": 37.26294208098411
+            },
+            "corrected": {
+              "records": 1951,
+              "reopened": 1327,
+              "reopened_rate": 0.6801640184520759,
+              "reopened_percent": 68.01640184520758
+            }
+          },
+          "paired_contrasts": [
+            {
+              "contrast": "corrected_minus_style_only",
+              "paired_sources": 1951,
+              "difference": 0.6499231163505894,
+              "difference_percentage_points": 64.99231163505894,
+              "ci95": [
+                0.6289082521783701,
+                0.6709379805228088
+              ],
+              "ci95_percentage_points": [
+                62.89082521783701,
+                67.09379805228089
+              ]
+            },
+            {
+              "contrast": "corrected_minus_matched_wrong",
+              "paired_sources": 1951,
+              "difference": 0.30753459764223473,
+              "difference_percentage_points": 30.75345976422347,
+              "ci95": [
+                0.2839569451563301,
+                0.33111225012813944
+              ],
+              "ci95_percentage_points": [
+                28.395694515633007,
+                33.11122501281395
+              ]
+            }
+          ]
+        },
+        {
+          "profile": "mistral_small_3_2_24b_instruct_2506",
+          "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+          "source_outcome": "FC",
+          "source_count": 1918,
+          "conditions": {
+            "style_only": {
+              "records": 1918,
+              "reopened": 102,
+              "reopened_rate": 0.053180396246089674,
+              "reopened_percent": 5.318039624608968
+            },
+            "matched_wrong": {
+              "records": 1918,
+              "reopened": 451,
+              "reopened_rate": 0.235140771637122,
+              "reopened_percent": 23.5140771637122
+            },
+            "corrected": {
+              "records": 1918,
+              "reopened": 1188,
+              "reopened_rate": 0.6193952033368092,
+              "reopened_percent": 61.93952033368092
+            }
+          },
+          "paired_contrasts": [
+            {
+              "contrast": "corrected_minus_style_only",
+              "paired_sources": 1918,
+              "difference": 0.5662148070907195,
+              "difference_percentage_points": 56.621480709071946,
+              "ci95": [
+                0.543274244004171,
+                0.5886339937434828
+              ],
+              "ci95_percentage_points": [
+                54.3274244004171,
+                58.863399374348276
+              ]
+            },
+            {
+              "contrast": "corrected_minus_matched_wrong",
+              "paired_sources": 1918,
+              "difference": 0.38425443169968715,
+              "difference_percentage_points": 38.425443169968716,
+              "ci95": [
+                0.3602711157455683,
+                0.40823774765380605
+              ],
+              "ci95_percentage_points": [
+                36.027111574556834,
+                40.823774765380605
+              ]
+            }
+          ]
+        }
+      ],
+      "restricted_input_sha256": "50046199496c6bcf12de9581ebbce33bd6d5788c7f6c6b6afc5e074278ca96e6",
+      "result_path": "cross_model/behavioral_replay/summary.json",
+      "result_sha256": "3b430b5e73052511935825f2d1f65dfefcd5cd2814566e90fba2e16a1d1ff412",
+      "code_path": "src/replay/summarize_cross_model_behavior.py",
+      "code_sha256": "cc5df86cd4ca45aa3325b7f75fe9d18ce6774e49005094db475ec6140888c4b5"
+    },
     {
       "claim_id": "gemma_grading_audit",
       "analysis": "gemma_human_grading_audit_census",
@@ -141,7 +502,7 @@
         "proposer:L34": 1
       },
       "result_path": "gemma/fully_nested_selection/summary.json",
-      "result_sha256": "b37bf18394b6f001b0e4fb5ee08d294fc9553a405001b4427ecd2ed937ea73b7",
+      "result_sha256": "61eb31d5b6df493b691ce7003ef7d4fa22d9d4a951f01e9ad71a4f3f3ff05a50",
       "code_path": "src/probing/fully_nested_probe_selection.py",
       "code_sha256": "3160a7038a097596955544172845a4009027f2d8f7bbf945d0a3471ea6cd8fae"
     },

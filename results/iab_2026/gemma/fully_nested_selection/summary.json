@@ -1,7 +1,6 @@
 {
   "schema_version": 1,
   "analysis_status": "complete_real_labels",
-  "source_commit": "a3ee8bc4fae581bf335750397968c33035f5d6dd",
   "configuration": {
     "anchors": [
       "proposer",
@@ -649,6 +648,7 @@
     "row_level_grades_included": false,
     "activation_values_included": false,
     "row_identifiers_included": false,
-    "absolute_paths_included": false
+    "absolute_paths_included": false,
+    "upstream_git_revisions_included": false
   }
 }

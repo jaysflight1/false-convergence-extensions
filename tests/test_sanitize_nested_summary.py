@@ -51,8 +51,9 @@ def test_sanitizer_drops_private_paths_and_selection_details():
         "analyses": {name: analysis for name in MODULE.ANALYSIS_KEYS},
         "runtime": {"elapsed_seconds": 1.0},
     }
-    clean = MODULE.sanitize(source, "commit")
+    clean = MODULE.sanitize(source)
     rendered = str(clean)
     assert "/Users/" not in rendered
     assert "selection_details" not in rendered
+    assert "source_commit" not in rendered
     assert clean["privacy"]["row_level_grades_included"] is False

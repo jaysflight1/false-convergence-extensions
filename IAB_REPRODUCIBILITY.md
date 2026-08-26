@@ -36,6 +36,9 @@ pytest -q tests/test_fully_nested_probe_selection.py \
   tests/test_fully_nested_round0_terminal.py \
   tests/test_paired_assigned_projection_contrasts.py \
   tests/test_sanitize_nested_summary.py \
+  tests/test_sanitize_cross_model_probes.py \
+  tests/test_cross_model_behavioral_replay.py \
+  tests/test_public_review_artifact.py \
   tests/test_build_claim_registry.py
 ```
 
@@ -64,6 +67,55 @@ the approved full-census attestation rather than preserved per-case audit
 clicks. The artifact therefore documents one-human-versus-automatic review
 coverage; it does not report human-human inter-annotator agreement.
 
+## Cross-model terminal readouts
+
+For GLM-4-32B, Llama-3.3-70B-Instruct, and Mistral-Small-3.2-24B-Instruct,
+`src/probing/probe_hle.py` evaluates each registered anchor with five grouped
+outer folds. A layer is selected separately for each anchor and outer fold by
+four-fold inner cross-validation on the outer-training partition. The paper
+reports the critic blocker-label and judge decision-label anchors. These are
+new within-model directions; the analysis does not transfer a Gemma vector or
+assert a shared direction across architectures.
+
+The restricted probe summaries and one collection metadata file per model are
+converted to a reviewer-safe aggregate with:
+
+```bash
+python scripts/sanitize_cross_model_probes.py \
+  --probe glm4_32b_0414=<private-root>/glm/probe_tc_vs_fc_summary.json \
+  --probe llama3_3_70b_instruct=<private-root>/llama/probe_tc_vs_fc_summary.json \
+  --probe mistral_small_3_2_24b_instruct_2506=<private-root>/mistral/probe_tc_vs_fc_summary.json \
+  --metadata glm4_32b_0414=<private-root>/glm/metadata.json \
+  --metadata llama3_3_70b_instruct=<private-root>/llama/metadata.json \
+  --metadata mistral_small_3_2_24b_instruct_2506=<private-root>/mistral/metadata.json \
+  --output results/iab_2026/cross_model/probes/summary.json
+```
+
+The exporter verifies model identity, architecture dimensions, prompt hashes,
+cohort consistency, all five anchors, and the five outer-fold layer choices.
+It drops upstream revisions, paths, row identifiers, and activation values.
+
+## Cross-model behavioral replay
+
+For each false-convergence source trajectory, the restricted replay record has
+exactly three paired conditions: a corrected rewrite, a style-only rewrite
+that retains the original wrong answer, and a form-matched rewrite to another
+wrong answer. Reopening means that the first replayed judge requests revision
+and a later round runs. The public aggregation command is:
+
+```bash
+python src/replay/summarize_cross_model_behavior.py \
+  --records <private-root>/cross_model_counterfactual_records.jsonl \
+  --output results/iab_2026/cross_model/behavioral_replay/summary.json \
+  --n-boot 2000 \
+  --seed 13
+```
+
+The script checks condition completeness and uniqueness for every source,
+then reports condition counts and corrected-minus-control contrasts. Confidence
+intervals are percentile intervals from paired source-level bootstrap samples.
+The row-level replay records remain restricted.
+
 ## Fully nested 300-location search
 
 The analysis performs five grouped outer folds and four grouped inner folds.
@@ -87,9 +139,12 @@ the restricted output with:
 ```bash
 python scripts/sanitize_nested_summary.py \
   --source <private-output>/fully_nested_summary.json \
-  --output results/iab_2026/gemma/fully_nested_selection/summary.json \
-  --source-commit a3ee8bc4fae581bf335750397968c33035f5d6dd
+  --output results/iab_2026/gemma/fully_nested_selection/summary.json
 ```
+
+The anonymous export omits the identifying upstream Git revision. Content
+hashes of restricted inputs remain available where they support integrity
+checks without identifying the source repository.
 
 ## Selection-aware round-0 versus terminal comparison
 

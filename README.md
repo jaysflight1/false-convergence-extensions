@@ -1,12 +1,8 @@
-# False Convergence Extensions
+# False Convergence: IAB 2026 review artifact
 
-Reproducible infrastructure for the cross-model replication of the
-false-convergence experiment using `Qwen/Qwen3-32B` in BF16 non-thinking mode.
-
-## IAB 2026 analysis artifact
-
-This review branch also contains the aggregate-safe code and results used by
-the IAB manuscript. The main entry points are:
+This branch contains the reviewer-facing analysis code and aggregate evidence
+for *False Convergence: Representation-Level Signals of Incorrect Consensus in
+Multi-Agent LLM Systems*. The main entry points are:
 
 - `src/probing/fully_nested_probe_selection.py` for the five-outer/four-inner
   search over 300 Gemma role--anchor--layer locations;
@@ -16,6 +12,10 @@ the IAB manuscript. The main entry points are:
   round-0 versus terminal proposer comparison;
 - `src/replay/paired_assigned_projection_contrasts.py` for the
   outcome-unconditioned within-source replay contrasts;
+- `src/probing/probe_hle.py` and `scripts/sanitize_cross_model_probes.py` for
+  layer-nested GLM, Llama, and Mistral terminal readouts;
+- `src/replay/summarize_cross_model_behavior.py` for paired, source-level GLM,
+  Llama, and Mistral behavioral replay contrasts;
 - `results/iab_2026/` for reviewer-safe aggregate summaries; and
 - `IAB_REPRODUCIBILITY.md` for exact commands and the public/private artifact
   boundary.
@@ -28,7 +28,14 @@ aggregates, or figure inputs.
 
 This repository contains no HLE questions, gold answers, transcripts,
 row-level grades or predictions, activations, or run identifiers. The checked-in
-IAB result files are aggregate-only summaries.
+IAB result files are aggregate-only summaries. The claim registry links each
+paper claim to its result file and analysis-code digest.
+
+## Separate Qwen replication infrastructure
+
+The remainder of this repository contains infrastructure for a planned
+`Qwen/Qwen3-32B` replication in BF16 non-thinking mode. That collection is not
+evidence for the IAB paper and is kept separate from `results/iab_2026/`.
 
 ## Scientific configuration
 
