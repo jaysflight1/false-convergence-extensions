@@ -2,8 +2,8 @@
 
 ## Environment and public tests
 
-The recorded CPU and verifier fitting environment was Python 3.13.1, NumPy2.5.2,
-SciPy1.18.1, scikit-learn1.9.0, joblib1.5.3, and threadpoolctl3.6.0.
+The recorded CPU and verifier fitting environment was Python 3.13.1, NumPy 2.5.2,
+SciPy 1.18.1, scikit-learn 1.9.0, joblib 1.5.3, and threadpoolctl 3.6.0.
 `requirements/iclr-analysis.txt` pins these versions and the process monitor.
 Use an isolated environment; the older collection and IAB analysis environments
 remain separately specified. Run commands from the repository root, with that
@@ -42,12 +42,12 @@ separately from the new packaging-test receipt.
 The fixed verifier receives the question and full terminal proposer response,
 without references, labels, interaction history, or grader notes. It uses
 `gpt-6-sol`, medium reasoning, no tools, disabled truncation, and `store=false`.
-The initial/retry ceilings are4096/8192tokens. After890complete research scores,
+The initial/retry ceilings are 4096/8192 tokens. After 890 complete research scores,
 before inspection of verifier performance, a technical amendment allowed one
-32768-token attempt only after both smaller limits were exhausted. One case needed
-that tier. All1436cases have valid scores. The historical ledger contains1453
+32,768-token attempt only after both smaller limits were exhausted. One case needed
+that tier. All 1,436 cases have valid scores. The historical ledger contains 1,453
 attempts including two synthetic checks, with a conservative usage estimate
-of14.3423775USD; this is not an invoice or a future cost guarantee.
+of 14.3423775 USD; this is not an invoice or a future cost guarantee.
 
 The primary comparison is verifier-plus-terminal versus a matched verifier-only
 logistic stack. Terminal features for meta-training are generated with nested
@@ -82,11 +82,11 @@ The private JSON manifest must contain these six path fields:
 ```
 
 `cpu_private` must contain `temporal_rows.json`,
-`activation_receipts.json`, `fair_temporal_oof.npz`, the complete60-layer
+`activation_receipts.json`, `fair_temporal_oof.npz`, the complete 60-layer
 `selection_terminal_outer.json`, and the twenty corresponding
 `selection_stack_outer{f}_inner{i}_terminal.json` caches. Rows contain run ID,
 question ID, binary TC label, final round, and terminal-array relative path.
-Activation files have shape(60,5376), float16; filenames correspond to each row's
+Activation files have shape (60,5376), float16; filenames correspond to each row's
 terminal basename. Collection files comprise the manifest and score NPZ.
 The exporter mapping binds transport IDs to the original run order.
 
@@ -154,6 +154,6 @@ summaries are retained unchanged. The ICLR registry links both old and new resul
 
 Public checking validates released hashes, census consistency and aggregate
 arithmetic. Historical receipts report independent checks against restricted
-predictions, including all25terminal and10meta-model refits for the verifier.
+predictions, including all 25 terminal and 10 meta-model refits for the verifier.
 Synthetic tests validate implementation behavior without revealing data.
 Neither public hashes nor tests replace independent evaluation on new data.
