@@ -1,0 +1,11 @@
+{
+  "file_count": 2295,
+  "payload_bytes": 1480844160,
+  "receipt_sha256": "2b9f5a26c8041886e935de1e2015d177c8163439b80c5ad220966b40d43bdeef",
+  "all_shapes": [
+    60,
+    5376
+  ],
+  "dtype": "float16",
+  "all_finite": true
+}

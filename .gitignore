@@ -42,3 +42,9 @@ slurm-*.err
 .DS_Store
 .idea/
 .vscode/
+
+# Private local reproduction workspaces
+local_analysis/
+private_rebuttal_archive/
+private/
+tmp/

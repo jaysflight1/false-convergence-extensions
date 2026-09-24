@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-09-24T17:12:18.376738+00:00",
+  "n": 1436,
+  "n_tc": 190,
+  "n_fc": 1246,
+  "folds_independently_reconstructed": true,
+  "all_25_terminal_and_10_meta_models_directly_refit": true,
+  "max_metric_error": 1.1102230246251565e-16,
+  "max_direct_refit_prediction_error": 1.3322676295501878e-15,
+  "max_direct_refit_feature_error": 4.440892098500626e-16,
+  "historical_terminal_max_fold_auc_error": 0.0,
+  "aggregate_sha256": "b25a67f7780546a1cfa2f27aed2d6424914068c6fc60851bbe0d9c57884f469b",
+  "verification_source_sha256": "b0305cb822b5ccd5ae7a066c48c52367b691d66b47fd72c6c9d048a9d001cacd"
+}

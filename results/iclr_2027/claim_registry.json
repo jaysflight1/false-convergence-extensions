@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "scope": "Existing principal results and approved ICLR additions. No new model calls.",
+  "claims": [
+    {
+      "claim_id": "crossmodel_terminal_readouts",
+      "result_path": "results/iab_2026/cross_model/probes/summary.json",
+      "code_path": "src/probing/probe_hle.py",
+      "scope": "Existing result; see original IAB registry and reproduction guide.",
+      "result_sha256": "30921ee2a26789042a70bb035b278dede2a34ada3a7b21f1db76663b69d1dd1a",
+      "code_sha256": "0efa610a9ce8e561c452327cda956918315f7bca2b23907f17ac1fe0b1eb27c3"
+    },
+    {
+      "claim_id": "crossmodel_replay",
+      "result_path": "results/iab_2026/cross_model/behavioral_replay/summary.json",
+      "code_path": "src/replay/summarize_cross_model_behavior.py",
+      "scope": "Existing result; see original IAB registry and reproduction guide.",
+      "result_sha256": "3b430b5e73052511935825f2d1f65dfefcd5cd2814566e90fba2e16a1d1ff412",
+      "code_sha256": "cc5df86cd4ca45aa3325b7f75fe9d18ce6774e49005094db475ec6140888c4b5"
+    },
+    {
+      "claim_id": "gemma_grading_audit",
+      "result_path": "results/iab_2026/gemma/grading_audit/summary.json",
+      "code_path": "src/grading/build_grading_audit_artifact.py",
+      "scope": "Existing result; see original IAB registry and reproduction guide.",
+      "result_sha256": "551dcbe6d840590e81594c73c3b94141484e853853e464cac9bc20880e1f891c",
+      "code_sha256": "cd4e622e2c68506aa9ab1000bc4a6da5c2416f19fc0f4d09a2dc2d4d2ffed055"
+    },
+    {
+      "claim_id": "gemma_joint_nested_300_locations",
+      "result_path": "results/iab_2026/gemma/fully_nested_selection/summary.json",
+      "code_path": "src/probing/fully_nested_probe_selection.py",
+      "scope": "Existing result; see original IAB registry and reproduction guide.",
+      "result_sha256": "61eb31d5b6df493b691ce7003ef7d4fa22d9d4a951f01e9ad71a4f3f3ff05a50",
+      "code_sha256": "3160a7038a097596955544172845a4009027f2d8f7bbf945d0a3471ea6cd8fae"
+    },
+    {
+      "claim_id": "gemma_nested_round0_vs_terminal",
+      "result_path": "results/iab_2026/gemma/fully_nested_round0_terminal/summary.json",
+      "code_path": "src/probing/fully_nested_round0_terminal.py",
+      "scope": "Existing result; see original IAB registry and reproduction guide.",
+      "result_sha256": "f0c2d62bdfb9b70f43642ca8c8a6f2923ecdc5d1279e18252ba7cfe5d5beb923",
+      "code_sha256": "def5f969cee9604a88814f0267866ca5a7bd21a44e8c06bb16ae52b785049d18"
+    },
+    {
+      "claim_id": "gemma_assigned_replay_projection_contrasts",
+      "result_path": "results/iab_2026/gemma/replay_assigned_projection_contrasts/summary.json",
+      "code_path": "src/replay/paired_assigned_projection_contrasts.py",
+      "scope": "Existing result; see original IAB registry and reproduction guide.",
+      "result_sha256": "01e3cc8ad5bb9583c647f367221ca6cf3837db733c90bec172d6cfea1635c287",
+      "code_sha256": "1c2a665dd6b6a51212acb9dc723a4b5e70a30bce1cdce0f8bc44c22f0507a176"
+    },
+    {
+      "claim_id": "fair_temporal",
+      "result_path": "experiments/iclr_2027_cpu_revision/fair_temporal.json",
+      "code_path": "src/iclr_cpu/temporal.py",
+      "command": "python -m src.iclr_cpu.temporal fair",
+      "paper_location": "Results4.2 and/or additional CPU controls appendix",
+      "scope": "Requires authorized private inputs.",
+      "result_sha256": "8cda2f82c3c52532c01ff236dd710ac50451849b25a6a11de704d5ad829e2965",
+      "code_sha256": "f3d8c1aebd383de4d1eb29c591af4ce228edb2d6d9dbb165ae5185cd4cd8403c"
+    },
+    {
+      "claim_id": "strict_stacking",
+      "result_path": "experiments/iclr_2027_cpu_revision/strict_stacking.json",
+      "code_path": "src/iclr_cpu/temporal.py",
+      "command": "python -m src.iclr_cpu.temporal stack",
+      "paper_location": "Results4.2 and/or additional CPU controls appendix",
+      "scope": "Requires authorized private inputs.",
+      "result_sha256": "5ad2bb2fe64fb24bea8a9a4cd159b9ea6016d9f894f33e606059c03e6377254d",
+      "code_sha256": "f3d8c1aebd383de4d1eb29c591af4ce228edb2d6d9dbb165ae5185cd4cd8403c"
+    },
+    {
+      "claim_id": "lexical_baselines",
+      "result_path": "experiments/iclr_2027_cpu_revision/lexical_baselines.json",
+      "code_path": "src/iclr_cpu/lexical.py",
+      "command": "python -m src.iclr_cpu.lexical",
+      "paper_location": "Results4.2 and/or additional CPU controls appendix",
+      "scope": "Requires authorized private inputs.",
+      "result_sha256": "84a6310c2ffd0003b1fee637394689a74eeff7d6d15597e0d8c4f0a3deae1629",
+      "code_sha256": "1a0d6721ddf34a16224de7ec3e9922f2a57d33d12723a6b2359427594c517979"
+    },
+    {
+      "claim_id": "auc_selected_temporal_sensitivity",
+      "result_path": "experiments/iclr_2027_cpu_revision/auc_selected_temporal_sensitivity.json",
+      "code_path": "src/iclr_cpu/temporal.py",
+      "command": "python -m src.iclr_cpu.temporal auc_sensitivity",
+      "paper_location": "Results4.2 and/or additional CPU controls appendix",
+      "scope": "Requires authorized private inputs.",
+      "result_sha256": "95ca5aa2dbe2b85825f48c9a4ae7a36e7d39aad06af6dfe6b221c2583d011ffc",
+      "code_sha256": "f3d8c1aebd383de4d1eb29c591af4ce228edb2d6d9dbb165ae5185cd4cd8403c"
+    },
+    {
+      "claim_id": "runtime_stratified_diagnostic",
+      "result_path": "experiments/iclr_2027_cpu_revision/runtime_stratified_diagnostic.json",
+      "code_path": "src/iclr_cpu/runtime_diagnostic.py",
+      "command": "python -m src.iclr_cpu.runtime_diagnostic",
+      "paper_location": "Results4.2 and/or additional CPU controls appendix",
+      "scope": "Requires authorized private inputs.",
+      "result_sha256": "d2c91475c2df2d79dacc2f441c9786523f56c5e90260ffad43641807fe07d725",
+      "code_sha256": "523e604d149d71597429440db590729a7709e383b44798b35bae74d151340cc9"
+    },
+    {
+      "claim_id": "reasoning_verifier",
+      "result_path": "experiments/iclr_2027_reasoning_verifier_analysis/aggregate_results.json",
+      "code_path": "src/iclr_reasoning_analysis/evaluation.py",
+      "command": "python -m scripts.reproduce_verifier --input-manifest PRIVATE_INPUTS.json --output NEW_PRIVATE_RUN",
+      "paper_location": "Introduction; Methods; Results4.2; Discussion; Conclusion; verifier appendix",
+      "scope": "All five planned contrasts retained.",
+      "result_sha256": "b25a67f7780546a1cfa2f27aed2d6424914068c6fc60851bbe0d9c57884f469b",
+      "code_sha256": "6358f7eb5a1b18b5b0e27f6a0117c6afaa26fcbd236ba354d837e12dc323645b"
+    },
+    {
+      "claim_id": "grading_census",
+      "result_path": "results/iclr_2027/grading_audit/summary.json",
+      "code_path": "results/iclr_2027/grading_audit/code/export_content_free_audit.py",
+      "command": "python results/iclr_2027/grading_audit/code/export_content_free_audit.py verify --release results/iclr_2027/grading_audit",
+      "scope": "2115 randomized content-free rows and six correction summaries.",
+      "result_sha256": "759507bab72708d14deed0aa62adcbcd25eec045cda01f3b644d1480414b8626",
+      "code_sha256": "6307153fc66019c7c77ecf4761d5e5e33bf0b6c48369b7f7b872cc7be94d9068"
+    }
+  ]
+}

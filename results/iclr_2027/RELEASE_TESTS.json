@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "scope": "Synthetic tests of packaged code; no model calls or restricted-data evaluation.",
+  "suites": [
+    {
+      "suite": "tests/iclr_cpu",
+      "returncode": 0,
+      "tests": 12
+    },
+    {
+      "suite": "tests/iclr_reasoning_collector",
+      "returncode": 0,
+      "tests": 76
+    },
+    {
+      "suite": "tests/iclr_reasoning_analysis",
+      "returncode": 0,
+      "tests": 33
+    },
+    {
+      "suite": "tests/iclr_release",
+      "returncode": 0,
+      "tests": 2
+    },
+    {
+      "suite": "results/iclr_2027/grading_audit/code",
+      "returncode": 0,
+      "tests": 18
+    }
+  ],
+  "elapsed_seconds": 4.311240667011589,
+  "total_tests": 141,
+  "release_verification": {
+    "claims": 13,
+    "status": "passed",
+    "scope": "Public hashes/counts/aggregate arithmetic and grading census."
+  },
+  "privacy_scan": {
+    "status": "passed",
+    "files_scanned": 134,
+    "restricted_array_or_jsonl_files_present": false,
+    "exceptions": "Existing tests contain forbidden-pattern assertions and a synthetic /Users/private path, not author paths or credentials."
+  }
+}

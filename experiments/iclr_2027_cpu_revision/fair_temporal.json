@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "selected_layers": {
+    "terminal": [
+      34,
+      35,
+      35,
+      35,
+      34
+    ],
+    "initial": [
+      35,
+      34,
+      37,
+      29,
+      33
+    ]
+  },
+  "n": 1436,
+  "n_tc": 190,
+  "results": {
+    "macro_mean_fold_auroc": {
+      "terminal": 0.7484255101359286,
+      "initial": 0.6386003541355071
+    },
+    "fold_aurocs": {
+      "terminal": [
+        0.705574912891986,
+        0.7632591093117409,
+        0.7249757045675413,
+        0.7840610832736817,
+        0.7642567406346934
+      ],
+      "initial": [
+        0.6265969802555169,
+        0.6426113360323886,
+        0.645578231292517,
+        0.5270818420424719,
+        0.7511333810546409
+      ]
+    },
+    "paired_difference": {
+      "estimate_macro_mean_fold_delta_auroc": 0.10982515600042161,
+      "fold_delta_aurocs": [
+        0.07897793263646913,
+        0.12064777327935228,
+        0.07939747327502433,
+        0.25697924123120985,
+        0.013123359580052507
+      ],
+      "ci_low": 0.06728405809355599,
+      "ci_high": 0.15318803588654822,
+      "bootstrap_fraction_le_zero": 0.0,
+      "n_boot_valid": 2000,
+      "n_boot_invalid": 0
+    },
+    "uncertainty_scope": "Question bootstrap within fixed fitted outer folds; excludes training/selection uncertainty."
+  }
+}

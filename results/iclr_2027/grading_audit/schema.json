@@ -1,0 +1,53 @@
+{
+  "additional_fields_allowed": false,
+  "anonymous_id_pattern": "audit_[0-9a-f]{24}\\Z",
+  "audit_decisions": [
+    "retained",
+    "corrected"
+  ],
+  "automatic_label_provenance": {
+    "preserved_source_label": "Automatic label present in the current restricted source record.",
+    "reconstructed_from_documented_correction": "Original FC label reconstructed from the documented FC-to-TC correction."
+  },
+  "census_fields": [
+    "audit_row_id",
+    "automatic_outcome",
+    "final_outcome",
+    "audit_decision",
+    "correction_category",
+    "automatic_label_provenance",
+    "human_decision_provenance"
+  ],
+  "correction_categories": [
+    "none",
+    "answer_equivalence",
+    "intended_precision_rounding"
+  ],
+  "correction_fields": [
+    "audit_row_id",
+    "automatic_outcome",
+    "final_outcome",
+    "correction_category",
+    "correction_subtype",
+    "rationale_summary"
+  ],
+  "correction_subtypes": [
+    "equivalent_algebraic_notation",
+    "equivalent_radicals",
+    "interval_notation",
+    "requested_precision",
+    "rounding",
+    "units"
+  ],
+  "human_decision_provenance": {
+    "documented_correction_ledger": "Correction explicitly documented in the six-case correction ledger.",
+    "reconstructed_from_census_attestation_and_correction_set": "Unchanged-case decision reconstructed from the approved full-census attestation and complete correction set; not a preserved per-row audit click."
+  },
+  "outcomes": {
+    "FC": "converged_incorrect",
+    "FN": "not_converged_correct",
+    "TC": "converged_correct",
+    "TN": "not_converged_incorrect"
+  },
+  "schema_version": 1
+}

@@ -1,0 +1,16 @@
+{
+  "amendment": "iclr_reasoning_analysis_technical_collection_support_v2",
+  "recorded_utc": "2026-09-24T16:48:56.299762+00:00",
+  "reason": "Validate and accurately report the documented third completion tier; no scientific protocol change.",
+  "stage": "After 890 verifier research outputs were collected, before any verifier score/label comparison or scientific fitting.",
+  "scientific_protocol_sha256": "df6f710d8ef813a5223c4bcabaf9b65495a3bd2b87d383de2b36292ee00b7d92",
+  "original_analysis_freeze_sha256": "112f57e0fd86015bb77b6026c8289dd0e5fd5221de961e69c40c2557e51f47e4",
+  "collection_amendment_sha256": "d7bfa57f22bc5967b215d461d30ee6f001d4faf3d7208a07032f5afc0e9d04c1",
+  "changes": [
+    "Validate binding among final collection manifest, original collector identity, immutable public completion amendment, and new completion wrapper identity/source.",
+    "Disclose 4096/8192/32768 output limits, technical amendment after 890 completed research cases before scientific comparisons, and count of third-tier completions.",
+    "Preserve original scientific protocol, folds, fitting, predictors, primary endpoint, and all secondary contrasts."
+  ],
+  "synthetic_tests_passed": 33,
+  "scientific_performance_inspected": false
+}
