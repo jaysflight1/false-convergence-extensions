@@ -1,5 +1,5 @@
 {
-  "scope": "ICLR artifact packaging, not a new experiment. Unchanged scientific functions and retained result files are bound to source hashes. Changed files describe only packaging/redaction adaptations. Historical private freeze receipts continue to reference original hashes.",
+  "scope": "ICLR publication artifact. Scientific fitting functions and numerical results are unchanged. Publication-only text adaptations are explicit; immutable historical receipts continue to identify original hashes.",
   "files": [
     {
       "file": "src/iclr_reasoning_collector/__init__.py",
@@ -54,8 +54,8 @@
       "file": "src/iclr_reasoning_analysis/report.py",
       "source_file": "src/iclr_reasoning_analysis/report.py",
       "source_sha256": "6dbb7618b9189904a26cf7138ba355450a533d6f2b8b2ef74742b6cbb143e601",
-      "release_sha256": "6dbb7618b9189904a26cf7138ba355450a533d6f2b8b2ef74742b6cbb143e601",
-      "adaptation": "copied"
+      "release_sha256": "7798ef6159739fb804a5643e3fb76b5b3fae7ed172dd76d6261af3e6e6f6e7aa",
+      "adaptation": "Adapt only report presentation for publication; remove manuscript-drafting section and operational status fields. All metrics, contrasts, limitations and outcome branches retained."
     },
     {
       "file": "src/iclr_reasoning_analysis/verify.py",
@@ -103,8 +103,8 @@
       "file": "tests/iclr_reasoning_analysis/test_reporting.py",
       "source_file": "tests/iclr_reasoning_analysis/test_reporting.py",
       "source_sha256": "1a2d7d42f52ecee9c088e76f6f9ee95ea0d2ff08041cfbca6b2e5b201f98e736",
-      "release_sha256": "1a2d7d42f52ecee9c088e76f6f9ee95ea0d2ff08041cfbca6b2e5b201f98e736",
-      "adaptation": "copied"
+      "release_sha256": "f91a9a137661e94d5b729b5e5a53f2842edd68872eb06431bff15b0d9ca66747",
+      "adaptation": "Check publication-oriented report output while preserving tests for negative and uncertain outcomes."
     },
     {
       "file": "tests/iclr_reasoning_analysis/test_verify.py",
@@ -285,8 +285,8 @@
       "file": "experiments/iclr_2027_reasoning_verifier/FROZEN_PROTOCOL.json",
       "source_file": "experiments/iclr_2027_reasoning_verifier/FROZEN_PROTOCOL.json",
       "source_sha256": "b67f7e7121b11f8da7f0db4f0d79644194460ced32c1daec2765a7d226355351",
-      "release_sha256": "56a23388041c3f83f9c6f65872144aaa2b130553fbbaf37a5afd4be9a5df48bb",
-      "adaptation": "Redact two personal account-credit fields only; original protocol hash retained in provenance."
+      "release_sha256": "a7789c4b8f7889c5ed52a52a49e2b1afeea46f4fdc44ae717cd26e589d5156f1",
+      "adaptation": "Omit non-scientific billing metadata and operational instructions in the publication copy; preserve original source hash and scientific settings."
     },
     {
       "file": "experiments/iclr_2027_reasoning_verifier/COMPLETION_AMENDMENT_V2.json",
@@ -306,15 +306,15 @@
       "file": "experiments/iclr_2027_reasoning_verifier_analysis/aggregate_results.json",
       "source_file": "experiments/iclr_2027_reasoning_verifier_analysis/aggregate_results.json",
       "source_sha256": "b25a67f7780546a1cfa2f27aed2d6424914068c6fc60851bbe0d9c57884f469b",
-      "release_sha256": "b25a67f7780546a1cfa2f27aed2d6424914068c6fc60851bbe0d9c57884f469b",
-      "adaptation": "copied"
+      "release_sha256": "6d21678a27769e3acf19afebf9d865f7d4ff27348bf5f1bf3c459df8d63d7d0d",
+      "adaptation": "Omit operational instructions only in embedded protocol text; all other fields, scientific results and numerical values unchanged. Historical receipt retains original aggregate hash."
     },
     {
       "file": "experiments/iclr_2027_reasoning_verifier_analysis/FROZEN_PROTOCOL.json",
       "source_file": "experiments/iclr_2027_reasoning_verifier_analysis/FROZEN_PROTOCOL.json",
       "source_sha256": "df6f710d8ef813a5223c4bcabaf9b65495a3bd2b87d383de2b36292ee00b7d92",
-      "release_sha256": "df6f710d8ef813a5223c4bcabaf9b65495a3bd2b87d383de2b36292ee00b7d92",
-      "adaptation": "copied"
+      "release_sha256": "679ae0dd785387e457589480148fa9e434d9330c64a8566568d15950bdb797b9",
+      "adaptation": "Omit operational instructions in the publication copy; scientific protocol unchanged."
     },
     {
       "file": "experiments/iclr_2027_reasoning_verifier_analysis/ANALYSIS_TECHNICAL_AMENDMENT_V2.json",
@@ -334,8 +334,8 @@
       "file": "experiments/iclr_2027_reasoning_verifier_analysis/COMPLETION_CHECK.json",
       "source_file": "experiments/iclr_2027_reasoning_verifier_analysis/COMPLETION_CHECK.json",
       "source_sha256": "db7b3121ad422c158f8432628fa35476198cc4a16766f4401def97cdd5741463",
-      "release_sha256": "db7b3121ad422c158f8432628fa35476198cc4a16766f4401def97cdd5741463",
-      "adaptation": "copied"
+      "release_sha256": "0ba7829a0ae42fa7d4a97ee5e706d4c741930579c2d65c94a2eb8c27dbdfc97e",
+      "adaptation": "Omit operational edit-status and local-accounting fields; completion and verification status unchanged."
     },
     {
       "file": "results/iclr_2027/grading_audit/README.md",
@@ -420,6 +420,83 @@
       "source_sha256": "8561f14dd324ecf8e26b7fb1a4685acc2ce4fd1206f5d757629748b7d7002ae6",
       "release_sha256": "faeacc75633e26e0669a6ede6a2d72a066a4f24c51a515a27f5ab6425a3b03d3",
       "adaptation": "Remove private commit identity and relocate archived summary; cohort validation unchanged."
+    },
+    {
+      "file": "src/probing/fully_nested_probe_selection.py",
+      "source_file": "src/probing/fully_nested_probe_selection.py",
+      "source_sha256": "3160a7038a097596955544172845a4009027f2d8f7bbf945d0a3471ea6cd8fae",
+      "release_sha256": "5b393c997ad9207ffa68ad75d2b7ddf58ef9ca8ee146c33c82c1e4c06b0e832a",
+      "adaptation": "Adapt real-label reporting template only: neutral method heading and no implication of a separately completed permutation test. Scientific functions unchanged."
+    },
+    {
+      "file": "results/iab_2026/gemma/fully_nested_selection/fully_nested_report.md",
+      "source_file": "results/iab_2026/gemma/fully_nested_selection/fully_nested_report.md",
+      "source_sha256": "94fcf463ce187f93a5b5f6f4377aafc5e7b57528a4cfacdfdb4e806918d66de7",
+      "release_sha256": "1f1a8dca9905b679cc348d25401ee40484ee56878439bb9b4dbea92e10c9440d",
+      "adaptation": "Rename the drafting-oriented heading in the ICLR publication copy; report content and numerical results unchanged."
+    },
+    {
+      "file": "docs/README_IAB_AND_COLLECTION.md",
+      "source_file": "docs/README_IAB_AND_COLLECTION.md",
+      "source_sha256": "829e8ab1f00b1d018d20d797590d68a4d737bc9e8a47eb61ea14c9679f0d3f68",
+      "release_sha256": "6066c931c875643bfcecb1cbc2711e409f9d944b9fa864662304f94900f2717c",
+      "adaptation": "Identify this as a historical IAB guide and distinguish the ICLR anonymous census."
+    },
+    {
+      "file": "ICLR_REPRODUCIBILITY.md",
+      "source_file": "ICLR_REPRODUCIBILITY.md",
+      "source_sha256": "ce24f3efbf25e455788680b1690dde347fbaf3fceca5f89ad7b05e22721d7f24",
+      "release_sha256": "6489c41ca7c963f8a407ae157712d6218616756804d5ba9a11aaca89f8b90086",
+      "adaptation": "Document publication transformations, immutable original receipts and reviewer-facing reproduction entrypoints."
+    },
+    {
+      "file": "scripts/build_iclr_registry.py",
+      "source_file": "scripts/build_iclr_registry.py",
+      "source_sha256": "20ea4db8ddfefc3dc8a36bb48f7a96a780f4382c1e3dd52954bd264bbf1b8783",
+      "release_sha256": "4e1379ecf909890fc9025c5ac9f8ffe2869df4cb494e95e4ad099ad95a67be11",
+      "adaptation": "Use final manuscript section and table locations for included experiments."
+    },
+    {
+      "file": "scripts/verify_iclr_release.py",
+      "source_file": "scripts/verify_iclr_release.py",
+      "source_sha256": "c8d4bed4260941368770c80e59f3910d48995a6ce586be8555edc2a1db3c4f24",
+      "release_sha256": "ae2e84940cad40a1e3896fa2c159e070357c5ae9df2fd77be8e45ad9b9b4918a",
+      "adaptation": "Validate publication hashes and unchanged scientific payloads while preserving historical receipt bindings."
+    },
+    {
+      "file": "results/iab_2026/claim_registry.json",
+      "source_file": "results/iab_2026/claim_registry.json",
+      "source_sha256": "73772917c521ed69f5559e2c2471bb9a0083e2888b5379940ec01492c449abac",
+      "release_sha256": "054a0d74fce85745d061072b768605cc15d61a35de46b80df4c3f712eee6a4ad",
+      "adaptation": "Refresh code hash for the publication-only real-label report template adaptation; scientific claim values unchanged."
+    },
+    {
+      "file": "results/iclr_2027/claim_registry.json",
+      "source_file": "results/iclr_2027/claim_registry.json",
+      "source_sha256": "b155e8cda9076f2fb530d36d48d5679bdd94faf9ddbe276211455ebeae792be2",
+      "release_sha256": "788cd8330ff50c1d93134010de51c877415e8e9d1923991f29a312bc1f7810d6",
+      "adaptation": "Regenerate current code/result hashes and exact manuscript locations."
+    },
+    {
+      "file": "results/iclr_2027/PUBLICATION_TRANSFORMATIONS.json",
+      "source_file": null,
+      "source_sha256": null,
+      "release_sha256": "f412bda6cde4cc87ae181292f8b7a828f3f5abf3c477ba8b701bcac687417ab8",
+      "adaptation": "New publication-provenance record linking original and publication hashes and unchanged scientific payloads."
+    },
+    {
+      "file": "tests/iclr_release/test_publication.py",
+      "source_file": null,
+      "source_sha256": null,
+      "release_sha256": "77fe13a05003c2346574286a17e00ca59d2da17d4c9479aadc72a8973b4cb46e",
+      "adaptation": "New regression checks for scientific-report scope and publication provenance."
+    },
+    {
+      "file": "results/iclr_2027/RELEASE_TESTS.json",
+      "source_file": "results/iclr_2027/RELEASE_TESTS.json",
+      "source_sha256": "4db8ba89a4093208851c51c1923b5379e4a1c9eb3b9da4c6b9162efac6f5d4f6",
+      "release_sha256": "0b2b7833a3eb8c5cea1ff354ec9ca014ce0864c37b013863eccecb185339b8b8",
+      "adaptation": "New synthetic-test and public-validation receipt for the publication adaptations; original packaging receipt identified by its source hash."
     }
   ]
 }

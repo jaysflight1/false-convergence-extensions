@@ -1056,7 +1056,7 @@ def render_real_report(summary: Mapping[str, Any]) -> str:
                 "decoded direction when deciding to converge."
             ),
             "",
-            "## Reviewer-ready paragraph",
+            "## Method summary",
             "",
             (
                 "We repeated probe selection in a fully nested, question-grouped "
@@ -1070,9 +1070,9 @@ def render_real_report(summary: Mapping[str, Any]) -> str:
                 "final-token and critic BLOCKERS-label families. Thus the global "
                 "result evaluates the complete search procedure, whereas the "
                 "role-specific results validate anchor families rather than exact "
-                "layers L32 or L47. Selection-aware significance is reported from "
-                "a separate null that repeats this entire nested procedure after "
-                "group-respecting label permutation."
+                "layers L32 or L47. This real-label report provides selection-aware "
+                "held-out estimates. A separate full-procedure permutation analysis "
+                "is required for a permutation-derived significance test."
             ),
             "",
             "## Runtime and compute",

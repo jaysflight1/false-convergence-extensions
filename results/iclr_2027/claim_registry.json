@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope": "Existing principal results and approved ICLR additions. No new model calls.",
+  "scope": "Principal results and ICLR additions.",
   "claims": [
     {
       "claim_id": "crossmodel_terminal_readouts",
@@ -32,7 +32,7 @@
       "code_path": "src/probing/fully_nested_probe_selection.py",
       "scope": "Existing result; see original IAB registry and reproduction guide.",
       "result_sha256": "61eb31d5b6df493b691ce7003ef7d4fa22d9d4a951f01e9ad71a4f3f3ff05a50",
-      "code_sha256": "3160a7038a097596955544172845a4009027f2d8f7bbf945d0a3471ea6cd8fae"
+      "code_sha256": "5b393c997ad9207ffa68ad75d2b7ddf58ef9ca8ee146c33c82c1e4c06b0e832a"
     },
     {
       "claim_id": "gemma_nested_round0_vs_terminal",
@@ -55,7 +55,7 @@
       "result_path": "experiments/iclr_2027_cpu_revision/fair_temporal.json",
       "code_path": "src/iclr_cpu/temporal.py",
       "command": "python -m src.iclr_cpu.temporal fair",
-      "paper_location": "Results4.2 and/or additional CPU controls appendix",
+      "paper_location": "Section 4.2 (Initial and terminal proposer states); Appendix D.1 (Independent initial and terminal layer selection), Table 10",
       "scope": "Requires authorized private inputs.",
       "result_sha256": "8cda2f82c3c52532c01ff236dd710ac50451849b25a6a11de704d5ad829e2965",
       "code_sha256": "f3d8c1aebd383de4d1eb29c591af4ce228edb2d6d9dbb165ae5185cd4cd8403c"
@@ -65,7 +65,7 @@
       "result_path": "experiments/iclr_2027_cpu_revision/strict_stacking.json",
       "code_path": "src/iclr_cpu/temporal.py",
       "command": "python -m src.iclr_cpu.temporal stack",
-      "paper_location": "Results4.2 and/or additional CPU controls appendix",
+      "paper_location": "Section 4.2 (Initial and terminal proposer states); Appendix D.2 (Fully cross-fitted incremental prediction), Table 10",
       "scope": "Requires authorized private inputs.",
       "result_sha256": "5ad2bb2fe64fb24bea8a9a4cd159b9ea6016d9f894f33e606059c03e6377254d",
       "code_sha256": "f3d8c1aebd383de4d1eb29c591af4ce228edb2d6d9dbb165ae5185cd4cd8403c"
@@ -75,7 +75,7 @@
       "result_path": "experiments/iclr_2027_cpu_revision/lexical_baselines.json",
       "code_path": "src/iclr_cpu/lexical.py",
       "command": "python -m src.iclr_cpu.lexical",
-      "paper_location": "Results4.2 and/or additional CPU controls appendix",
+      "paper_location": "Section 4.2 (Initial and terminal proposer states); Appendix D.3 (Reference-blind text and metadata controls), Table 11",
       "scope": "Requires authorized private inputs.",
       "result_sha256": "84a6310c2ffd0003b1fee637394689a74eeff7d6d15597e0d8c4f0a3deae1629",
       "code_sha256": "1a0d6721ddf34a16224de7ec3e9922f2a57d33d12723a6b2359427594c517979"
@@ -85,7 +85,7 @@
       "result_path": "experiments/iclr_2027_cpu_revision/auc_selected_temporal_sensitivity.json",
       "code_path": "src/iclr_cpu/temporal.py",
       "command": "python -m src.iclr_cpu.temporal auc_sensitivity",
-      "paper_location": "Results4.2 and/or additional CPU controls appendix",
+      "paper_location": "Section 4.2 (Initial and terminal proposer states); Appendix D.4 (Follow-up selection-metric sensitivity)",
       "scope": "Requires authorized private inputs.",
       "result_sha256": "95ca5aa2dbe2b85825f48c9a4ae7a36e7d39aad06af6dfe6b221c2583d011ffc",
       "code_sha256": "f3d8c1aebd383de4d1eb29c591af4ce228edb2d6d9dbb165ae5185cd4cd8403c"
@@ -95,7 +95,7 @@
       "result_path": "experiments/iclr_2027_cpu_revision/runtime_stratified_diagnostic.json",
       "code_path": "src/iclr_cpu/runtime_diagnostic.py",
       "command": "python -m src.iclr_cpu.runtime_diagnostic",
-      "paper_location": "Results4.2 and/or additional CPU controls appendix",
+      "paper_location": "Section 4.2 (Initial and terminal proposer states); Appendix D.5 (Follow-up within-runtime sensitivity), Table 12",
       "scope": "Requires authorized private inputs.",
       "result_sha256": "d2c91475c2df2d79dacc2f441c9786523f56c5e90260ffad43641807fe07d725",
       "code_sha256": "523e604d149d71597429440db590729a7709e383b44798b35bae74d151340cc9"
@@ -105,9 +105,9 @@
       "result_path": "experiments/iclr_2027_reasoning_verifier_analysis/aggregate_results.json",
       "code_path": "src/iclr_reasoning_analysis/evaluation.py",
       "command": "python -m scripts.reproduce_verifier --input-manifest PRIVATE_INPUTS.json --output NEW_PRIVATE_RUN",
-      "paper_location": "Introduction; Methods; Results4.2; Discussion; Conclusion; verifier appendix",
+      "paper_location": "Section 1 (Introduction); Section 3.3 (Reference-blind reasoning verifier); Section 4.3 (Terminal activations complement a reasoning verifier), Table 2; Section 5 (Discussion and Limitations); Section 6 (Conclusion); Appendix E (Reference-Blind Reasoning Verifier), Table 13",
       "scope": "All five planned contrasts retained.",
-      "result_sha256": "b25a67f7780546a1cfa2f27aed2d6424914068c6fc60851bbe0d9c57884f469b",
+      "result_sha256": "6d21678a27769e3acf19afebf9d865f7d4ff27348bf5f1bf3c459df8d63d7d0d",
       "code_sha256": "6358f7eb5a1b18b5b0e27f6a0117c6afaa26fcbd236ba354d837e12dc323645b"
     },
     {

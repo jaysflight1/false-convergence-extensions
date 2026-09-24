@@ -78,7 +78,7 @@ The global analysis tests whether the complete 300-location selection procedure 
 The two role-specific analyses validate the predefined proposer final-token and critic BLOCKERS-label anchor families while selecting layers inside the nested procedure. They do not validate exact fixed layers L32 or L47.
 This analysis does not establish that L32 or L47 is uniquely privileged, that an exact CBL/L47 direction is selection-independent, that any probe direction is causal, or that the model uses the decoded direction when deciding to converge.
 
-## Reviewer-ready paragraph
+## Method summary
 
 We repeated probe selection in a fully nested, question-grouped procedure. In each of five outer folds, only the outer-training partition was used for four-fold inner comparison of every one of the 300 anchor-layer locations; ties were resolved by a prespecified balanced-accuracy/AUROC/anchor/layer rule. The selected cell was then refit on the complete outer-training partition and evaluated once on the untouched outer-test partition. We separately applied the same layer-selection procedure to the predefined proposer final-token and critic BLOCKERS-label families. Thus the global result evaluates the complete search procedure, whereas the role-specific results validate anchor families rather than exact layers L32 or L47. We did not run a full-procedure permutation null, so this is a selection-aware held-out estimate rather than a permutation-derived significance test.
 

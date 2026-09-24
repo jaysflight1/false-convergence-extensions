@@ -24,7 +24,7 @@
     "input_usd_per_million": 2,
     "cache_write_usd_per_million": 2.5,
     "output_usd_per_million": 10,
-    "reserve_policy": "Count request input tokens with the official endpoint before generation. Reserve counted input plus1024 safety tokens at the higher cache-write rate and maximum possible output tokens, atomically across concurrent calls, before dispatch. Settle successful metered requests conservatively at full input cache-write rate without discount; retain reservation for unknown usage. Stop before starting any call whose reservation would exceed95USD. No automatic credit purchases or billing-setting changes."
+    "reserve_policy": "Count request input tokens with the official endpoint before generation. Reserve counted input plus1024 safety tokens at the higher cache-write rate and maximum possible output tokens, atomically across concurrent calls, before dispatch. Settle successful metered requests conservatively at full input cache-write rate without discount; retain reservation for unknown usage. Stop before starting any call whose reservation would exceed95USD."
   },
   "references": [
     "https://developers.openai.com/api/docs/models/gpt-6-sol",
@@ -49,5 +49,5 @@
     "additionalProperties": false
   },
   "scientific_analysis": "Separate frozen protocol experiments/iclr_2027_reasoning_verifier_analysis/FROZEN_PROTOCOL.json. Primary matched verifier-only versus verifier-plus-terminal AUROC increment on original folds, with fully nested terminal cross-fitting. Collection does not access outcomes.",
-  "privacy": "Only question and complete candidate response go to OpenAI API. The API key stays in memory and is never saved to experiment logs or outputs. store=false disables response application-state storage; do not claim this alone establishes zero provider retention. Private responses may reproduce benchmark content and are never included in public artifacts. No paper, Overleaf, OpenReview, billing settings, or other external edits."
+  "privacy": "Only question and complete candidate response go to OpenAI API. The API key stays in memory and is never saved to experiment logs or outputs. store=false disables response application-state storage; do not claim this alone establishes zero provider retention. Private responses may reproduce benchmark content and are never included in public artifacts."
 }

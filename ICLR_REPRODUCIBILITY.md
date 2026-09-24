@@ -28,8 +28,9 @@ separately from the new packaging-test receipt.
 ## Reference-blind reasoning verifier
 
 - `experiments/iclr_2027_reasoning_verifier/PROMPT.txt`: exact fixed prompt.
-- `FROZEN_PROTOCOL.json` in that directory: scientific collection protocol;
-  two personal account-credit fields have been removed. The original hash is in
+- `FROZEN_PROTOCOL.json` in that directory: a publication copy of the scientific
+  collection protocol. Non-scientific billing metadata and operational instructions
+  are omitted. Original hashes are retained in
   `results/iclr_2027/RELEASE_PROVENANCE.json`.
 - `COMPLETION_AMENDMENT_V2.json`: the documented additional output-limit tier.
 - `COLLECTION_INTEGRITY_AUDIT.json`: historical aggregate integrity receipt.
@@ -37,7 +38,14 @@ separately from the new packaging-test receipt.
   independent collection checker, unchanged byte for byte.
 - `experiments/iclr_2027_reasoning_verifier_analysis/`: frozen analysis,
   technical amendment, all aggregate results and independent verification.
-- `src/iclr_reasoning_analysis/`: original nested fitting and independent refits.
+- `src/iclr_reasoning_analysis/`: original nested fitting and independent refits;
+  the report formatter is adapted for publication.
+
+`results/iclr_2027/PUBLICATION_TRANSFORMATIONS.json` records the original and
+publication hashes, exact changed JSON fields, and checksums of the unchanged
+fields and numerical values. The historical verification receipt remains unchanged
+and refers to the original aggregate hash. The published aggregate differs only in
+operational text embedded in its protocol; all scientific results are unchanged.
 
 The fixed verifier receives the question and full terminal proposer response,
 without references, labels, interaction history, or grader notes. It uses
@@ -101,7 +109,7 @@ The original `evaluation.py`, `verify.py`, collector and amendment CLI entrypoin
 are preserved for provenance inspection and exact historical-workspace use. They
 require the original private freeze chain and workspace layout. Their guards must
 not be bypassed to accommodate redacted public files: the public protocol hash
-intentionally differs after account-field removal, and shared helper modules are
+intentionally differs after removal of non-scientific metadata, and shared helper modules are
 excerpted in this release. Use the offline reproduction entrypoint for a fresh
 release-based rerun. Generating new verifier responses additionally requires
 independent benchmark-access authorization, an OpenAI SDK/API credential and paid
@@ -148,7 +156,9 @@ See `results/iclr_2027/grading_audit/README.md` for field meanings, reconstructi
 limits and verification. The retained-label fraction is not independent grading
 accuracy. One author performed the audit; this is not a second-human agreement study.
 Original analyses are documented in `IAB_REPRODUCIBILITY.md`; their aggregate
-summaries are retained unchanged. The ICLR registry links both old and new results.
+summaries are retained unchanged. The ICLR copy of one historical report uses a
+neutral heading, and its real-label report template no longer implies that a
+separate permutation test was run. The ICLR registry links both old and new results.
 
 ## Verification scope
 

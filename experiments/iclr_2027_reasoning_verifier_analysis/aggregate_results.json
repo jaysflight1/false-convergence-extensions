@@ -8,7 +8,7 @@
     "protocol": "iclr_reference_blind_reasoning_analysis_v1",
     "frozen_utc": "2026-09-24T07:25:31.687792+00:00",
     "status": "frozen_before_verifier_outcomes_or_local_fitting",
-    "context": "Previously inspected historical cohort; new fixed verifier, not independent preregistered replication. Preserve original semantic and sensitivity results.",
+    "context": "Previously inspected historical cohort; new fixed verifier, not independent preregistered replication.",
     "cohort": {
       "n": 1436,
       "tc": 190,
@@ -150,7 +150,7 @@
       "max_wall_seconds": 21600,
       "max_process_tree_memory_GiB": 6
     },
-    "reporting": "Report all systems/folds/contrasts and complete collector model/prompt/cost/failure summary irrespective of result direction. A positive result establishes added information beyond this particular reference-blind verifier, not all text reasoning or causal mediation. No paper edits. All case identifiers, labels, outputs and predictions remain private; aggregate reporting only.",
+    "reporting": "Report all systems/folds/contrasts and complete collector model/prompt/cost/failure summary irrespective of result direction. A positive result establishes added information beyond this particular reference-blind verifier, not all text reasoning or causal mediation. All case identifiers, labels, outputs and predictions remain private; aggregate reporting only.",
     "selective_analysis": "No additional selective acceptance endpoint is confirmatory in this protocol. Any subsequent selective analysis must identify itself separately."
   },
   "results": {

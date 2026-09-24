@@ -1,5 +1,12 @@
 # False Convergence: IAB 2026 review artifact
 
+Historical guide: this document describes the original IAB artifact and separate
+Qwen collection infrastructure. For the current release, see
+[the ICLR guide](../ICLR_REPRODUCIBILITY.md). The ICLR release additionally includes
+a randomized, content-free grading census. It contains no source-linked questions,
+answers, grades, or predictions. Statements below about the IAB artifact refer to
+that historical release.
+
 This branch contains the reviewer-facing analysis code and aggregate evidence
 for *False Convergence: Representation-Level Signals of Incorrect Consensus in
 Multi-Agent LLM Systems*. The main entry points are:

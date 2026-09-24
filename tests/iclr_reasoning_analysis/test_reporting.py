@@ -26,7 +26,11 @@ class ReportingTests(unittest.TestCase):
             self.assertIn(phrase, text)
             self.assertIn('1,436', text)
             self.assertIn('1,432', text)
-            self.assertIn('not an insertion', text)
+            self.assertNotIn('author review', text)
+            self.assertNotIn('not an insertion', text)
+            self.assertNotIn('Overleaf', text)
+            self.assertNotIn('**Methods:**', text)
+            self.assertIn('## All prespecified contrasts', text)
 
     def test_reporting_discloses_postcollection_completion_amendment(self):
         aggregate = {'results': {'macro_mean_fold_auroc': {k: .7 for k in report.LABELS},
