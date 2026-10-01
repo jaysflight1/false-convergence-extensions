@@ -1,11 +1,17 @@
-# False Convergence — ICLR 2027 review artifact
+# Representation-Level Signals — review artifact
 
 This artifact contains analysis code, fixed protocols, aggregate results, and a
 content-free grading census for the accompanying paper. Start with
-[ICLR_REPRODUCIBILITY.md](ICLR_REPRODUCIBILITY.md) for the new experiments and
+[AAMAS_REPRODUCIBILITY.md](AAMAS_REPRODUCIBILITY.md) for the latest saved-data
+analyses, [ICLR_REPRODUCIBILITY.md](ICLR_REPRODUCIBILITY.md) for the verifier and
+CPU controls, and
 [IAB_REPRODUCIBILITY.md](IAB_REPRODUCIBILITY.md) for the original analyses.
 
 ## What is included
+
+- Saved-score operating points, an unchanged-answer temporal diagnostic,
+  termination-stratified non-converged probes, an alternative replay anchor,
+  and content-free replay/outcome provenance checks.
 
 - Reference-blind reasoning-verifier collection, completion amendment, nested
   evaluation, independent numerical checks, and all five planned contrasts.

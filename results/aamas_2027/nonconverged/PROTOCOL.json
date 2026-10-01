@@ -1,0 +1,37 @@
+{
+  "analysis": "Non-converged terminal proposer correctness decodability",
+  "freeze_date": "2026-10-01",
+  "timing": "Specified before inspecting non-converged activation scores or fitted results; accepted-cohort results already known.",
+  "cohort": "All 679 human-audited non-converged runs: 55 correct (FN), 624 incorrect (TN). Require exact pickle hash, audited outcome, terminal round and question identity joins.",
+  "anchor": "Terminal proposer final-token activation; all 60 stored layers. No other anchors searched.",
+  "model": {
+    "classifier": "LogisticRegression",
+    "C": 0.01,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "max_iter": 10000,
+    "feature_scaling": "none, matching historical proposer analysis",
+    "seed": 20261001
+  },
+  "evaluation": "Five grouped outer folds and four grouped inner folds, deterministic descending group-size then descending group-index allocation matching historical evaluator. No repeated question across fit/validation/test. Selection uses mean inner balanced accuracy, then mean inner AUROC, then lower layer. Outer test labels never select layers.",
+  "estimands": [
+    "Primary: mean within-outer-fold AUROC in non-converged cohort.",
+    "Secondary: mean balanced accuracy at default threshold, each fold AUROC, selected layers.",
+    "Descriptive accepted comparator: existing terminal proposer mean-fold AUROC from same algorithm on 1436 converged runs. Cohorts differ in question difficulty, prevalence, stopping round and training size; no causal or matched-cohort contrast."
+  ],
+  "uncertainty": {
+    "bootstrap_attempts": 2000,
+    "seed": 20261002,
+    "sampling": "Resample question groups with replacement independently within each fixed outer fold; reject draw if any fold lacks both classes. Percentile 95% CI. Since groups may repeat, sampling unit is exact question text group.",
+    "scope": "Conditions on fitted predictors and selected layers; excludes retraining/selection, grade and dataset uncertainty. No pooled fold score AUROC."
+  },
+  "negative_results": "Report all selected-cohort results regardless direction. New analysis is exploratory and does not establish that the signal is specific to convergence.",
+  "input_shape": [
+    60,
+    5376
+  ],
+  "input_dtype": "float16",
+  "retrieval_limit_bytes": 500000000,
+  "privacy": "No question/answer/transcript/reference text, original run IDs, question hashes, source paths or upstream repository identity in public aggregates. Detailed joins/receipts remain private.",
+  "transfer": "Not planned: accepted arrays not materialized; a train-on-converged transfer would require separate recovery and protocol."
+}

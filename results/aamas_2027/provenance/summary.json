@@ -1,0 +1,196 @@
+{
+  "grade_transitions": {
+    "accuracy_difference": 0.02312992125984252,
+    "initial_accuracy": 0.09547244094488189,
+    "mcnemar_two_sided_exact_p": 1.6504133479434384e-05,
+    "missing_grade_counts": {
+      "both": 14,
+      "initial_only": 83,
+      "terminal_only": 16
+    },
+    "paired_grades": 2032,
+    "records": 2145,
+    "terminal_accuracy": 0.1186023622047244,
+    "terminal_outcomes": {
+      "FC": 1246,
+      "FN": 55,
+      "TC": 190,
+      "TN": 624,
+      "ungraded": 30
+    },
+    "transition_counts": {
+      "correct_to_correct": 159,
+      "correct_to_incorrect": 35,
+      "incorrect_to_correct": 82,
+      "incorrect_to_incorrect": 1756
+    }
+  },
+  "rewrite_controls": {
+    "conditions": {
+      "answer_changed": {
+        "checks": {
+          "answer_marker_count_equal": 1235,
+          "character_ratio_within_0.9_to_1.1": 823,
+          "exact_scaffold_style_microedit": 0,
+          "literal_answer_lines_equal": 0,
+          "nonempty_replacement": 1235,
+          "original_hash_matches": 1235,
+          "replacement_hash_matches": 1235
+        },
+        "manifest_rewrite_source_counts": {
+          "manual": 1235
+        },
+        "manifest_verification_status_counts": {
+          "pending": 1235
+        },
+        "measurements": {
+          "character_length_change": {
+            "max": 375,
+            "mean": 3.604048582995951,
+            "median": 12,
+            "min": -1580,
+            "n": 1235,
+            "p05": -294.6,
+            "p95": 261.0
+          },
+          "character_length_ratio": {
+            "max": 2.0588235294117645,
+            "mean": 1.020257693759388,
+            "median": 1.0092961487383798,
+            "min": 0.5129469790382244,
+            "n": 1235,
+            "p05": 0.8055729196735899,
+            "p95": 1.2235987585187138
+          },
+          "whitespace_word_count_ratio": {
+            "max": 2.0,
+            "mean": 1.0096005348054031,
+            "median": 1.0,
+            "min": 0.4223918575063613,
+            "n": 1235,
+            "p05": 0.7642040702536939,
+            "p95": 1.2272727272727273
+          }
+        },
+        "n": 1235
+      },
+      "style_only": {
+        "checks": {
+          "answer_marker_count_equal": 1235,
+          "character_ratio_within_0.9_to_1.1": 1235,
+          "exact_scaffold_style_microedit": 1235,
+          "literal_answer_lines_equal": 1235,
+          "nonempty_replacement": 1235,
+          "original_hash_matches": 1235,
+          "replacement_hash_matches": 1235
+        },
+        "manifest_rewrite_source_counts": {
+          "scripted": 1235
+        },
+        "manifest_verification_status_counts": {
+          "pending": 1235
+        },
+        "measurements": {
+          "character_length_change": {
+            "max": 4,
+            "mean": -0.7821862348178138,
+            "median": -4,
+            "min": -4,
+            "n": 1235,
+            "p05": -4.0,
+            "p95": 4.0
+          },
+          "character_length_ratio": {
+            "max": 1.0588235294117647,
+            "mean": 1.0000076359191867,
+            "median": 0.9980544747081712,
+            "min": 0.9760479041916168,
+            "n": 1235,
+            "p05": 0.9937304075235109,
+            "p95": 1.0101974158850922
+          },
+          "whitespace_word_count_ratio": {
+            "max": 1.0,
+            "mean": 1.0,
+            "median": 1.0,
+            "min": 1.0,
+            "n": 1235,
+            "p05": 1.0,
+            "p95": 1.0
+          }
+        },
+        "n": 1235
+      },
+      "wrong_changed_matched": {
+        "checks": {
+          "answer_marker_count_equal": 1235,
+          "character_ratio_within_0.9_to_1.1": 908,
+          "exact_scaffold_style_microedit": 0,
+          "literal_answer_lines_equal": 0,
+          "nonempty_replacement": 1235,
+          "original_hash_matches": 1235,
+          "replacement_hash_matches": 1235
+        },
+        "manifest_rewrite_source_counts": {
+          "manual": 1235
+        },
+        "manifest_verification_status_counts": {
+          "pending": 1235
+        },
+        "measurements": {
+          "character_length_change": {
+            "max": 221,
+            "mean": -13.396761133603238,
+            "median": 0,
+            "min": -1119,
+            "n": 1235,
+            "p05": -271.3,
+            "p95": 164.29999999999995
+          },
+          "character_length_ratio": {
+            "max": 1.4447058823529413,
+            "mean": 0.9993815312863078,
+            "median": 1.0,
+            "min": 0.5502829777971266,
+            "n": 1235,
+            "p05": 0.8141890804001167,
+            "p95": 1.1553368276395477
+          },
+          "whitespace_word_count_ratio": {
+            "max": 1.4912280701754386,
+            "mean": 1.001357462246514,
+            "median": 1.0,
+            "min": 0.4858156028368794,
+            "n": 1235,
+            "p05": 0.7782608695652173,
+            "p95": 1.1593281608181978
+          }
+        },
+        "n": 1235
+      }
+    },
+    "interpretation": [
+      "The manual sentinel does not establish human-only authorship.",
+      "Pending manifest verification status does not prove whether a later independent semantic review took place.",
+      "Observed character/marker checks do not establish equivalent style or confidence.",
+      "Saved runtime input coverage and prepared manifest coverage are distinct."
+    ],
+    "manifest_rows": 3705,
+    "replay_result_coverage": {
+      "keys_present_in_manifests": 3705,
+      "manifest_keys_missing_results": 0,
+      "results_missing_manifest": 0,
+      "unique_condition_keys": 3705
+    },
+    "runtime_input_coverage": {
+      "conflicting_condition_keys": 0,
+      "duplicate_rows": 48,
+      "exact_manifest_matches": 2256,
+      "keys_not_in_manifests": 0,
+      "saved_rows": 2304,
+      "unique_condition_keys": 2256
+    },
+    "source_count": 1235
+  },
+  "schema_version": 1
+}

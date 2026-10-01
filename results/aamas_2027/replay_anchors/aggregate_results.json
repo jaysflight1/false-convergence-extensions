@@ -1,0 +1,90 @@
+{
+  "status": "complete",
+  "coordinate": "critic final response token / stored layer 47",
+  "baseline_n": 1436,
+  "baseline_tc": 190,
+  "baseline_fc": 1246,
+  "assigned_sources": 1235,
+  "assigned_replays": 3705,
+  "finite_by_condition": {
+    "answer_changed": 1234,
+    "style_only": 1235,
+    "wrong_changed_matched": 1104
+  },
+  "primary_all_assigned_projection_valid": {
+    "corrected_minus_style_only": {
+      "n_source_pairs": 1234,
+      "mean_raw_projection_difference": 0.10158474755743624,
+      "ci_95": [
+        0.061470843953151416,
+        0.14175816866270352
+      ],
+      "bootstrap_resamples": 5000
+    },
+    "corrected_minus_wrong_changed_matched": {
+      "n_source_pairs": 1103,
+      "mean_raw_projection_difference": 0.03539802668682035,
+      "ci_95": [
+        -0.006871503975971898,
+        0.07673081501951928
+      ],
+      "bootstrap_resamples": 5000
+    }
+  },
+  "restricted_to_original_cbl_valid_mask": {
+    "corrected_minus_style_only": {
+      "n_source_pairs": 1234,
+      "mean_raw_projection_difference": 0.10158474755743624,
+      "ci_95": [
+        0.061470843953151416,
+        0.14175816866270352
+      ],
+      "bootstrap_resamples": 5000
+    },
+    "corrected_minus_wrong_changed_matched": {
+      "n_source_pairs": 1103,
+      "mean_raw_projection_difference": 0.03539802668682035,
+      "ci_95": [
+        -0.006871503975971898,
+        0.07673081501951928
+      ],
+      "bootstrap_resamples": 5000
+    }
+  },
+  "readout_fit_iterations": [
+    160
+  ],
+  "direction_sha256": "1b26b1594899b7fdc5bda5cb318d24d6835f73b34d682a8f31ffc18c7c33b1b3",
+  "direction_norm": 1.0,
+  "baseline_mean_tc_minus_fc_projection": 1.489301085472107,
+  "uncertainty": "Source-paired bootstrap conditional on this fitted baseline direction; no fitting uncertainty.",
+  "scope": "Alternative-anchor fixed-L47 diagnostic, with no replay-effect-based layer or anchor search; not a causal intervention or independent replication.",
+  "common_original_baseline_sensitivity": {
+    "baseline_n": 1435,
+    "baseline_tc": 190,
+    "baseline_fc": 1245,
+    "primary_all_assigned_projection_valid": {
+      "corrected_minus_style_only": {
+        "n_source_pairs": 1234,
+        "mean_raw_projection_difference": 0.10138931572195777,
+        "ci_95": [
+          0.06131413980723756,
+          0.14130910889742168
+        ],
+        "bootstrap_resamples": 5000
+      },
+      "corrected_minus_wrong_changed_matched": {
+        "n_source_pairs": 1103,
+        "mean_raw_projection_difference": 0.03532103455861049,
+        "ci_95": [
+          -0.00680098329853952,
+          0.07641439506664177
+        ],
+        "bootstrap_resamples": 5000
+      }
+    },
+    "direction_sha256": "64643ab2c29dc06ca7e6eda7ef64fa178e8bb6ea1f5121603f600e0eca1bd2e8",
+    "cosine_with_primary_direction": 0.99993896484375
+  },
+  "private_input_sha256": "95ac093ebabfd2d31630be2cd9ecb74a6ad84588037430b64fab6728ab47e5d4"
+}

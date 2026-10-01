@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "tests": 6,
+  "real_data_recheck": "byte-identical summary",
+  "privacy_scan": "no protected identifiers, author paths, author advice, or repository locations in publication text",
+  "files": [
+    {
+      "file": "README.md",
+      "sha256": "4c2100f8da87febd3749ae6ed9fe85c12305274ba229612081204f8c321e3b1e",
+      "bytes": 6350
+    },
+    {
+      "file": "audit_saved_records.py",
+      "sha256": "d06fa6b4c602c3acba40f5612bad7101530c401e869b5e280407bf9d5178b08f",
+      "bytes": 8106
+    },
+    {
+      "file": "cross_model_denominator_status.json",
+      "sha256": "1aa25ec9d0d54bab244d89a48bbbbc42fcd6a8992e75ba5cf0351c52b7a903d6",
+      "bytes": 1246
+    },
+    {
+      "file": "export_grade_flags.py",
+      "sha256": "19fc1b252043cadf54c15569c147b40b41c87da71f89dcd3bd65e75919d59cee",
+      "bytes": 2557
+    },
+    {
+      "file": "grade_audit_consistency.json",
+      "sha256": "26d4c7134fbed94cd7f448207265a0704d77fcfd95d3e7be89c0d980a8b2e850",
+      "bytes": 123
+    },
+    {
+      "file": "input_hashes.json",
+      "sha256": "603ff75738892e2ec4c0a3249ed7d7c9fb44ab9468356a95cc4c6f604cbaec86",
+      "bytes": 5447
+    },
+    {
+      "file": "source_record_consistency.json",
+      "sha256": "43bfb3666582b5e86948712f5e91e8a6b223b0a7e9dd0ba7966ca6fddcb00450",
+      "bytes": 124
+    },
+    {
+      "file": "summary.json",
+      "sha256": "a9f011811a4e7ef09c184b7c61bd98eaaf57ff065d7867bb665cb28f0cdcaf39",
+      "bytes": 5899
+    },
+    {
+      "file": "test_audit_saved_records.py",
+      "sha256": "bc7d074dbed6142c4faa137737ef43b2df6e59d649441086073908e6c06186a7",
+      "bytes": 3294
+    }
+  ]
+}

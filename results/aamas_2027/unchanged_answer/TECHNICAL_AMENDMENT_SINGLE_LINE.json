@@ -1,0 +1,11 @@
+{
+  "status": "frozen_before_amended_subgroup_metric_evaluation",
+  "at_utc": "2026-09-30T19:45:10.911859+00:00",
+  "reason": "Technical correction to implement the stated single-line ANSWER-value rule: the original \\s* allowed a blank ANSWER line to consume text from the following line.",
+  "new_regex": "(?im)^[ \\t]*ANSWER[ \\t]*:[ \\t]*(.*?)[ \\t]*$",
+  "empty_value_policy": "Preserve a last empty ANSWER match as empty and exclude it; do not fall back to an earlier nonempty answer.",
+  "unchanged": "All other eligibility, fixed OOF readouts, audits, estimands, bootstrap seed/draw count and scope. No outcomes or scores determine the extractor correction.",
+  "original_result_sha256": "0fd17b4de167624eb8908d7d8e1aaaf26bb304e5b2f9b1ced0c2ae55756d9b0b",
+  "original_result_file": "aggregate_results.json",
+  "amended_result_file": "aggregate_results_single_line.json"
+}

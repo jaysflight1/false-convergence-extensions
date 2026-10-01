@@ -1,0 +1,39 @@
+{
+  "analyses": [
+    {
+      "id": "saved_score_operating_points",
+      "manuscript_status": "Reported in current Results and supplement",
+      "directory": "operating_points",
+      "result": "aggregate_results.json",
+      "scope": "Fixed OOF ranking analysis; no new fits or independent replication"
+    },
+    {
+      "id": "unchanged_answer",
+      "manuscript_status": "Reported in current temporal result and supplement",
+      "directory": "unchanged_answer",
+      "result": "aggregate_results_single_line.json",
+      "scope": "Post-hoc exact-answer subgroup; not matched context"
+    },
+    {
+      "id": "nonconverged",
+      "manuscript_status": "Artifact diagnostic only",
+      "directory": "nonconverged",
+      "result": "aggregate_results.json",
+      "scope": "Full cohort and both termination strata; no causal cross-cohort difference"
+    },
+    {
+      "id": "alternative_replay_anchor",
+      "manuscript_status": "Artifact diagnostic only",
+      "directory": "replay_anchors",
+      "result": "aggregate_results.json",
+      "scope": "Both assigned contrasts; raw projection units; conditional on fitted direction"
+    },
+    {
+      "id": "saved_record_provenance",
+      "manuscript_status": "Confirms existing 82/35 transition result; additional provenance documentation in artifact",
+      "directory": "provenance",
+      "result": "summary.json",
+      "scope": "Content-free integrity and format checks, not independent semantic regrading"
+    }
+  ]
+}

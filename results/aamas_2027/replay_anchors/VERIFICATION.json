@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "synthetic_tests_passed": 8,
+  "source_pair_checks": {
+    "style_only": {
+      "pair_count_matches": true,
+      "mean_matches": true,
+      "independent_bootstrap_matches": true
+    },
+    "wrong_changed_matched": {
+      "pair_count_matches": true,
+      "mean_matches": true,
+      "independent_bootstrap_matches": true
+    }
+  },
+  "original_and_alternate_valid_masks_identical": true,
+  "direct_float64_projection_max_absolute_error": 1.3188728614915712e-06,
+  "all_sources_fc": true,
+  "direction_norm": 1.0,
+  "protocol_sha256": "e42d1f1387af2dc9c097059f0a7016650888a99ac5b7eb306c57556a6cce41c4",
+  "runtime": {
+    "python": "3.13.1",
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "scikit_learn": "1.9.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "checked_result_sha256": "31a3fec3225266cf6c98c67605a41bf44dc85fde40357b31cf8a7609cf1da40b"
+}

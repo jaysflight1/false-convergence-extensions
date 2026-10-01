@@ -1,0 +1,7 @@
+{
+  "date": "2026-10-01",
+  "timing": "Before any non-converged model fits or outcome-score inspection; triggered by source termination metadata inspection.",
+  "finding": "The audited 679 non-converged records comprise 396 MAX_ROUNDS and 283 JUDGE_PARSE_FAILED terminal states. The original graded census treats both as non-converged, while terminated_incomplete is true for the parser-failure records.",
+  "decision": "Retain the prespecified full-cohort nested evaluation. Additionally report the saved outer-fold predictions separately on the MAX_ROUNDS and JUDGE_PARSE_FAILED subsets, without selecting layers or refitting based on this subset. Use the same within-fold bootstrap protocol and disclose its subgroup and fixed-predictor scope.",
+  "prohibited_interpretation": "Do not describe all 679 cases as having exhausted five rounds or having a valid terminal REVISE decision. Subgroup scores do not equal independently trained MAX_ROUNDS-only performance."
+}

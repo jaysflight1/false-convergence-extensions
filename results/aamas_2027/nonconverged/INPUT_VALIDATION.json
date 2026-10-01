@@ -1,0 +1,24 @@
+{
+  "n": 679,
+  "correct": 55,
+  "incorrect": 624,
+  "audited_hash_and_outcome_matches": 679,
+  "unique_question_groups": 679,
+  "overlap_with_accepted_question_groups": 0,
+  "terminal_round_counts": {
+    "0": 140,
+    "1": 72,
+    "2": 31,
+    "3": 23,
+    "4": 413
+  },
+  "expected_activation_bytes": 438123392,
+  "private_join_sha256": "447ddefa6a983629505c7b4dfcf8d5d68a6dfd11cacc4a0cd62cbd1375d228f3",
+  "audited_ledger_sha256": "f496e1e9f2ea721edf90246564e07c65aa732fa3ba440892adebb0fb5bcfec33",
+  "protocol_sha256": "95d2f43ce3458996b7ce5c7bedc26f86f99a6da7ea8d5480e17e64285d3d26be",
+  "all_full_payloads_verified": true,
+  "activation_cube_sha256": "b92a9579ace3b1be4378ffa1cb64bc6fce15a08daed3cac7e56e692c092b8474",
+  "labels_groups_sha256": "c970fd41f223aa30e6285c6c0f6786313cb09ca39de62cbb3bd8d6a0bf082e56",
+  "private_receipts_sha256": "e710ea0ab484ee645c16f06318101daaffecc08523780d58e8759c84094c3406",
+  "termination_metadata_sha256": "33c5e48711478a85cfef012743de5e5652c61e017bc97cb1ac3cdc0f0182b46d"
+}

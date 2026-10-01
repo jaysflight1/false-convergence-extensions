@@ -1,0 +1,11 @@
+{
+  "status": "frozen_before_subgroup_metric_evaluation",
+  "at_utc": "2026-09-30T19:41:23.062529+00:00",
+  "subgroup": "Audited TC/FC sources with final_round > 0, a nonempty last regex ANSWER value at round 0 and terminal, identical after stripping outer whitespace; exact case/punctuation preserved. Regex (?im)^\\s*ANSWER\\s*:\\s*(.*?)\\s*$, taking final match. No extractor variation selected after outcomes.",
+  "predictions": "Existing fair_temporal_oof.npz; independent initial/terminal layer choices made on full outer training folds; no retraining on subgroup.",
+  "join": "Exact ordered question-group identity and audited labels must match temporal_rows.json and OOF groups/y; raw pickle sha256 must match all-case audited source receipt; fail closed.",
+  "estimand": "Arithmetic mean of five within-fold AUROCs and terminal-minus-initial AUROC. No pooling scores across differently scaled fitted models.",
+  "uncertainty": "2,000 paired question bootstrap draws within fixed outer folds, same resampled rows for both predictors; discard draw if any fold has fewer than two classes. Percentile 95% interval, seed 20260930; reports valid/invalid counts.",
+  "limits": "Post-hoc observational subgroup; final-answer equality does not hold reasoning or context fixed; excludes training and selection uncertainty.",
+  "resources": "1 numerical thread, no raw activation reads, no network, no new fits, <300 MB intended memory, few minutes CPU."
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "model_id": "zai-org/GLM-4-32B-0414",
+      "activation_eligible_accepted_cohort": {
+        "n": 2008,
+        "TC": 103,
+        "FC": 1905
+      },
+      "total_collected": null,
+      "total_converged": null,
+      "convergence_rate": null
+    },
+    {
+      "model_id": "meta-llama/Llama-3.3-70B-Instruct",
+      "activation_eligible_accepted_cohort": {
+        "n": 2062,
+        "TC": 98,
+        "FC": 1964
+      },
+      "total_collected": null,
+      "total_converged": null,
+      "convergence_rate": null
+    },
+    {
+      "model_id": "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+      "activation_eligible_accepted_cohort": {
+        "n": 2014,
+        "TC": 96,
+        "FC": 1918
+      },
+      "total_collected": null,
+      "total_converged": null,
+      "convergence_rate": null
+    }
+  ],
+  "status": "The retained aggregate verifies activation-eligible accepted cohorts. Full collection and terminal-state censuses were not recovered in the inspected repository snapshots and local analysis materials.",
+  "interpretation": "Do not treat an activation-eligible accepted cohort as the total number of converged trajectories or divide it by an assumed collection size."
+}

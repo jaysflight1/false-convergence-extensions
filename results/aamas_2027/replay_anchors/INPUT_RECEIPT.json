@@ -1,0 +1,20 @@
+{
+  "baseline_n": 1436,
+  "baseline_tc": 190,
+  "baseline_fc": 1246,
+  "assigned_sources": 1235,
+  "assigned_replays": 3705,
+  "tree_available_by_condition": {
+    "answer_changed": 1234,
+    "style_only": 1235,
+    "wrong_changed_matched": 1104
+  },
+  "unique_full_arrays": 5009,
+  "max_array_bytes": 3232047232,
+  "all_baseline_pickle_hashes_verified": true,
+  "all_accepted_labels_match_human_audited_census": true,
+  "all_source_rounds_and_fc_labels_verified": true,
+  "manifest_sha256": "5f1d51819b19c173fc83741d513b6a67718d33188d83fb65665c0acec3de6719",
+  "protocol_sha256": "e42d1f1387af2dc9c097059f0a7016650888a99ac5b7eb306c57556a6cce41c4",
+  "unique_source_question_groups": 1235
+}

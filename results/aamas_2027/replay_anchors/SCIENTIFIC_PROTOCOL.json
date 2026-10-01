@@ -1,0 +1,35 @@
+{
+  "frozen_before_replay_outcome_calculation": true,
+  "created_utc": "2026-10-01T03:32:37.238724+00:00",
+  "purpose": "Single prespecified alternative-anchor robustness check of the frozen readout replay response.",
+  "anchor": "critic final response token",
+  "layer_index": 47,
+  "choice_rationale": "Change only the anchor from the historical critic BLOCKERS-label coordinate; preserve historical L47 without a replay-effect or layer search.",
+  "baseline_cohort": "All retained, audited accepted baseline runs with this terminal anchor. Both TC and FC; TC is positive.",
+  "readout": "Unscaled raw features; LogisticRegression C=0.01, class_weight=balanced, max_iter=2000; coefficient unit-normalized; fitted once on original baseline only.",
+  "replay_cohort": "Original 1,235 eligible FC source trajectories and 3,705 assigned rewrites. No selection using replay outcome, success, score, or readout shift.",
+  "endpoint": "Eventual terminal replay critic activation, after any further interaction; exact terminal round from original replay manifest.",
+  "primary_contrasts": [
+    "answer_changed minus style_only",
+    "answer_changed minus wrong_changed_matched"
+  ],
+  "pairing": "Within the same source. Only complete finite source/corrected/control activation pairs retained; report condition and pair missingness.",
+  "inference": "5,000 source bootstrap resamples, two-sided percentile 95% CI on raw unit-direction projection units; conditional on fitted direction. No significance claims adjusted across these two correlated contrasts.",
+  "sensitivity": "Repeat contrasts restricted to the original CBL projection-valid mask, if alternate-anchor mask differs; diagnostic, no outcome selection.",
+  "checks": [
+    "full Git or Git-LFS payload hash",
+    "shape (60,5376), FP16, finite",
+    "duplicate source-condition rejection",
+    "baseline audited label provenance",
+    "direction norm and orientation",
+    "synthetic paired-bootstrap and mask tests"
+  ],
+  "limitations": [
+    "The fixed layer is inherited from a historical descriptive choice, not a fresh nested evaluation.",
+    "The probe is fitted on baseline trajectories that include the replay source cases.",
+    "Proposal substitutions do not isolate a causal internal mechanism.",
+    "Conditional resampling does not include readout refitting uncertainty."
+  ],
+  "publication_note": "Scientific plan reproduced from the frozen pre-analysis protocol; only operational recovery bounds and non-applicable workflow exclusions are omitted.",
+  "full_frozen_protocol_sha256": "e42d1f1387af2dc9c097059f0a7016650888a99ac5b7eb306c57556a6cce41c4"
+}

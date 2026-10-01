@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "full_hash_verified_arrays": 5009,
+  "verified_full_bytes": 3232047232,
+  "matrix_finite": true,
+  "protocol_sha256": "e42d1f1387af2dc9c097059f0a7016650888a99ac5b7eb306c57556a6cce41c4",
+  "private_receipts_sha256": "8a7a04c147f46bd5dee8dfb8e77b0fb044888523f89c4d0f35f43807f92af6f0",
+  "private_input_sha256": "95ac093ebabfd2d31630be2cd9ecb74a6ad84588037430b64fab6728ab47e5d4",
+  "retained_vector_sha256": "cfb17b1ac7216aaaff3f17a655e1828c62fee401866f914afae1fca053136087"
+}

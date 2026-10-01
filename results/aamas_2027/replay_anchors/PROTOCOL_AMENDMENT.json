@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-10-01T03:41:20.446825+00:00",
+  "before_any_new_replay_projection_or_direction_fit": true,
+  "original_protocol_sha256": "e42d1f1387af2dc9c097059f0a7016650888a99ac5b7eb306c57556a6cce41c4",
+  "reason": "The critic-final baseline has one additional FC activation relative to the historical CBL cohort. This was established from inventory alone before fitting.",
+  "additional_prespecified_sensitivity": "Refit the same critic-final/L47 direction on the exact 1,435-row original CBL baseline cohort, then recalculate the same all-assigned, pair-valid contrasts. This isolates the anchor change from the one-row baseline cohort difference.",
+  "primary_unchanged": true,
+  "expected_baseline_n": 1435,
+  "expected_tc": 190,
+  "expected_fc": 1245
+}

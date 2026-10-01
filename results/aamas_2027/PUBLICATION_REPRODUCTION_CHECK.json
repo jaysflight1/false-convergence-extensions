@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "operating_points_all_metrics_contrasts_and_intervals_exact": true,
+  "unchanged_answer_counts_folds_and_intervals_exact": true,
+  "synthetic_tests_passed": 12,
+  "publication_scripts_sha256": {
+    "operating_points/code/operating_points.py": "fee207a1431d13be890a86da8cf7236b8c61cbfe90b7a5d4752a85193aa4b562",
+    "unchanged_answer/code/analyze.py": "4a36c28b9e93423d73f17063a54137485daa105b47db109ff0dff67285497d5c"
+  }
+}

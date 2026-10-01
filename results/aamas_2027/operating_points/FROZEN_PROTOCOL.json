@@ -1,0 +1,60 @@
+{
+  "version": "aamas_saved_oof_operating_points_v1",
+  "status": "fixed_before_computing_new_operating_point_or_AP_results",
+  "date": "2026-09-30",
+  "scope": "Descriptive follow-up on previously inspected historical data and predictions; not an independent replication or confirmatory endpoint of the original verifier protocol.",
+  "source_oof_sha256": "7c205bd1033ca397b65225c6f45aad3ad6f57c08c2d17f5b35dc8351a8373c6a",
+  "cohort": {
+    "n": 1436,
+    "tc": 190,
+    "fc": 1246,
+    "unique_questions": true,
+    "fixed_outer_folds": 5
+  },
+  "systems": [
+    "terminal",
+    "verifier",
+    "verifier_only_stack",
+    "verifier_terminal_stack"
+  ],
+  "main_comparison": "verifier_terminal_stack minus verifier_only_stack; raw verifier remains separately reported and ordering equivalence is verified",
+  "metrics": {
+    "AUROC": "Equal-weight mean of five within-fold AUROCs, independently reproduced against the original analysis.",
+    "AP": "Noninterpolated average precision, sum of precision at each distinct score threshold times its recall increment; compute TC-positive using score, and FC-positive using negative score, separately in each outer fold and report equal-weight fold means. No trapezoidal PR area. Report prevalence per fold and overall; random-ranking reference is class prevalence, not an exact finite-sample expected AP.",
+    "operating_budgets": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "retention": "Rank each held-out fold by descending TC score, retain ceil(budget*n_fold) questions, aggregate selected TC/FC counts across folds. Report correctness/precision, retained error fraction, TC recall, and discarded counts.",
+    "flagging": "Independently rank each held-out fold by ascending TC score, flag ceil(budget*n_fold) questions, aggregate flagged TC/FC counts. Report FC precision, FC recall, falsely flagged correct answers, and correctness among the unflagged remainder.",
+    "tie_break": "Fixed ascending SHA-256 digest of the opaque transport identifier within equal scores, identical across predictors and orientations, never using labels. AP handles equal-score blocks jointly rather than applying this tie-break.",
+    "score_scales": "No ranking of scores across models fitted in different outer folds. AP/AUROC are fold means; budget metrics combine counts after separate within-fold selections. These are retrospective fixed-budget ranking policies, not deployment-ready fixed score thresholds.",
+    "calibration": "No refit, Brier score, calibration claim, or probability interpretation of class-balanced logistic decision scores. Evaluate ranking only."
+  },
+  "uncertainty": {
+    "draws": 2000,
+    "seed": 20260930,
+    "method": "Paired unconditional question bootstrap within each fixed outer fold: sample n_fold questions with replacement, use identical draws for every system, and rerank for every budget. Do not stratify on TC/FC, because prevalence variation contributes to uncertainty in AP and policy yields. Redraw an entire replicate if any fold has one class; report number of rejections.",
+    "interval": "Percentile 2.5 and 97.5 quantiles for all point estimates and paired system differences. Secondary/descriptive, no multiplicity correction.",
+    "conditional_on": "Historical cohort construction, fixed folds, collected verifier outputs, fitted models and selected layers; excludes retraining, selection, grader error and verifier-response uncertainty."
+  },
+  "validation": [
+    "Verify original OOF hash and independent verification receipt",
+    "Align unique IDs, labels and fold partitions to original historical cohort/mapping",
+    "Confirm exact raw-verifier array and saved per-fold arrays",
+    "Reproduce original three headline mean-fold AUROCs",
+    "Test AP ties and orientation against sklearn",
+    "Test budget counts, sign, reranking, and invariance to monotone within-fold rescaling",
+    "Check raw verifier and verifier-only stack order/ties equivalence"
+  ],
+  "reporting": "Report all systems, orientations, budgets and prespecified differences regardless of signs. New saved-prediction analysis is separate. Aggregate outputs only; no case IDs, labels, benchmark text or individual scores in public outputs.",
+  "resources": {
+    "network": false,
+    "paid_calls": false,
+    "max_cpu_threads": 2,
+    "max_RSS_GiB": 1,
+    "max_new_output_MiB": 100,
+    "max_wall_seconds": 300
+  }
+}

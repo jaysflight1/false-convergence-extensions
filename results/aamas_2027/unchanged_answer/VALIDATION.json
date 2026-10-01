@@ -1,0 +1,11 @@
+{
+  "tests_passed": 5,
+  "auroc_crosscheck_against_sklearn": "four synthetic sizes with ties; agreement to 1e-14",
+  "aggregate_census_validated": true,
+  "max_rss_validation_bytes": 128221184,
+  "no_new_fit": true,
+  "numerical_threads_requested": 1,
+  "authoritative_result": "aggregate_results_single_line.json",
+  "single_line_amendment_removed": 1,
+  "amended_analysis_exit_code": 0
+}

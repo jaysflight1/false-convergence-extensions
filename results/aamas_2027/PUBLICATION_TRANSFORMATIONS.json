@@ -1,0 +1,103 @@
+{
+  "scope": "AAMAS follow-up publication copies; original executed-source and result hashes are retained in the aggregate receipts. Published CLIs adapt restricted input layout; they are not asserted byte-identical to the historical code.",
+  "files": [
+    {
+      "source_basename": "FROZEN_PROTOCOL.json",
+      "source_sha256": "490f019148ea0f7084550416361c63adcf55331a9fbae7c8d5a8c8969a916d3b",
+      "release_path": "operating_points/FROZEN_PROTOCOL.json",
+      "release_sha256": "02a1c01612e13b46e0dd671ec23992845c008de120b794768833a0ae7513caf8",
+      "transformation": "remove operational or author-workflow prose only; scientific results and limitations preserved"
+    },
+    {
+      "source_basename": "aggregate_results.json",
+      "source_sha256": "114ef19c3ecba8673e7228df8f2d2ae5d1b54199e627c208fe4329003a9eace4",
+      "release_path": "operating_points/aggregate_results.json",
+      "release_sha256": "cef340b403894d66b27110b5f36c5367ab0f6054b2c4f046f3ecfbfcd0c684b5",
+      "transformation": "remove operational or author-workflow prose only; scientific results and limitations preserved"
+    },
+    {
+      "source_basename": "VERIFICATION_SUMMARY.json",
+      "source_sha256": "0033df63f34c9c1d9b7ba489211e863e933f281282625efb72bb2871bb900c3f",
+      "release_path": "operating_points/VERIFICATION_SUMMARY.json",
+      "release_sha256": "c369cf8399474edb6650488345259a4286ebdecae60928d5e0f996a833141d14",
+      "transformation": "Preserve historical verification and hashes; add explicit receipt scope and publication aggregate hash."
+    },
+    {
+      "source_basename": "RESULTS_REPORT.md",
+      "source_sha256": "74d2410a51afdb9275c12eae060eea3813dcfeee4b1916e27cd309e147afecb8",
+      "release_path": "operating_points/RESULTS.md",
+      "release_sha256": "4496c08aff83a6581a1524f802d934d63984200a4c69a6cad8ff647548cdd8b6",
+      "transformation": "remove operational or author-workflow prose only; scientific results and limitations preserved"
+    },
+    {
+      "source_basename": "operating_points.py",
+      "source_sha256": "b114c2fe314602b1c4426699ee74adc73e1cff6e456897a5b484cd1a3d8c3df1",
+      "release_path": "operating_points/code/operating_points.py",
+      "release_sha256": "fee207a1431d13be890a86da8cf7236b8c61cbfe90b7a5d4752a85193aa4b562",
+      "transformation": "generic restricted-input paths and CLI; computational functions preserved"
+    },
+    {
+      "source_basename": "test_operating_points.py",
+      "source_sha256": "990b63f59a5ee843321bd586e9a2b16353c7c709e4076557a6f3089f8dcf8b50",
+      "release_path": "operating_points/code/test_operating_points.py",
+      "release_sha256": "990b63f59a5ee843321bd586e9a2b16353c7c709e4076557a6f3089f8dcf8b50",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_basename": "__init__.py",
+      "source_sha256": "8165a0cee0e58ac10bfaed57b88e8f90d761f26a08f6f555a6cb2f8bb8623a77",
+      "release_path": "operating_points/code/__init__.py",
+      "release_sha256": "8165a0cee0e58ac10bfaed57b88e8f90d761f26a08f6f555a6cb2f8bb8623a77",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_basename": "ANALYSIS_PLAN.json",
+      "source_sha256": "8858f81b902dec6966017ee4604943c809e3d3b55d44d4bd12a8c44f0adad288",
+      "release_path": "unchanged_answer/ANALYSIS_PLAN.json",
+      "release_sha256": "8858f81b902dec6966017ee4604943c809e3d3b55d44d4bd12a8c44f0adad288",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_basename": "TECHNICAL_AMENDMENT_SINGLE_LINE.json",
+      "source_sha256": "1d741e1a6ecca6853a358ba34749e41be68c6a650cbc274052c3fd747eb90ba1",
+      "release_path": "unchanged_answer/TECHNICAL_AMENDMENT_SINGLE_LINE.json",
+      "release_sha256": "1d741e1a6ecca6853a358ba34749e41be68c6a650cbc274052c3fd747eb90ba1",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_basename": "aggregate_results_single_line.json",
+      "source_sha256": "33462abe1fac8b099627e64e6ad2c3e8f83343a0c831c07d3afca9e85a282e06",
+      "release_path": "unchanged_answer/aggregate_results_single_line.json",
+      "release_sha256": "33462abe1fac8b099627e64e6ad2c3e8f83343a0c831c07d3afca9e85a282e06",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_basename": "VALIDATION.json",
+      "source_sha256": "130e7ef56b22c277597670575b3449220e3aeda4b2bf45f894489709a8009797",
+      "release_path": "unchanged_answer/VALIDATION.json",
+      "release_sha256": "e7fe75c939b9266c697eec5150629f5550b091520da93ae5d3ffd2c01029d2cd",
+      "transformation": "remove operational or author-workflow prose only; scientific results and limitations preserved"
+    },
+    {
+      "source_basename": "analyze.py",
+      "source_sha256": "cf0d8f73b5c599b86d2466e48a75438b220a9298059c6822e9f5f03e3eec875b",
+      "release_path": "unchanged_answer/code/analyze.py",
+      "release_sha256": "4a36c28b9e93423d73f17063a54137485daa105b47db109ff0dff67285497d5c",
+      "transformation": "generic restricted-input paths and CLI; computational functions preserved"
+    },
+    {
+      "source_basename": "test_analyze.py",
+      "source_sha256": "97f2bad533fa35001d53a968b9d0527ad828d2438b5e89a6a9e66ff62b7d7fe6",
+      "release_path": "unchanged_answer/code/test_analyze.py",
+      "release_sha256": "97f2bad533fa35001d53a968b9d0527ad828d2438b5e89a6a9e66ff62b7d7fe6",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_basename": "__init__.py",
+      "source_sha256": "34c2bb8a7c89c711dc18c6928e5d6f1b1f0be51cdb352070c1b002535602b9d3",
+      "release_path": "unchanged_answer/code/__init__.py",
+      "release_sha256": "34c2bb8a7c89c711dc18c6928e5d6f1b1f0be51cdb352070c1b002535602b9d3",
+      "transformation": "byte-identical"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "all_point_metrics_independently_recomputed": true,
+  "bootstrap_draws_independently_recomputed": 20,
+  "all_reported_intervals_verified": true,
+  "max_point_error": 2.220446049250313e-16,
+  "max_draw_error": 2.220446049250313e-16,
+  "max_interval_error": 0.0,
+  "aggregate_sha256": "114ef19c3ecba8673e7228df8f2d2ae5d1b54199e627c208fe4329003a9eace4",
+  "verification_source_sha256": "e9f5f9b4580f91ff0f3bbd3e8d9ad1d38976012fd4b1acd4273196dd0d094ed9",
+  "receipt_scope": "Historical independent verification of the original aggregate and executed code. Original hashes are preserved; the publication aggregate removes author-workflow/resource prose only.",
+  "released_aggregate_sha256": "cef340b403894d66b27110b5f36c5367ab0f6054b2c4f046f3ecfbfcd0c684b5"
+}

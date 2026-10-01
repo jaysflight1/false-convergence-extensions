@@ -1,0 +1,183 @@
+{
+  "status": "complete",
+  "n": 679,
+  "correct": 55,
+  "incorrect": 624,
+  "mean_fold_auroc": 0.6419509071110083,
+  "sd_fold_auroc": 0.07274874603829933,
+  "mean_fold_balanced_accuracy": 0.5310838370126885,
+  "folds": [
+    {
+      "fold": 0,
+      "n": 136,
+      "correct": 11,
+      "selected_layer": 47,
+      "auroc": 0.5687272727272727,
+      "balanced_accuracy": 0.5629090909090909
+    },
+    {
+      "fold": 1,
+      "n": 136,
+      "correct": 9,
+      "selected_layer": 51,
+      "auroc": 0.6640419947506562,
+      "balanced_accuracy": 0.631233595800525
+    },
+    {
+      "fold": 2,
+      "n": 136,
+      "correct": 15,
+      "selected_layer": 58,
+      "auroc": 0.6242424242424243,
+      "balanced_accuracy": 0.5002754820936639
+    },
+    {
+      "fold": 3,
+      "n": 136,
+      "correct": 8,
+      "selected_layer": 34,
+      "auroc": 0.755859375,
+      "balanced_accuracy": 0.484375
+    },
+    {
+      "fold": 4,
+      "n": 135,
+      "correct": 12,
+      "selected_layer": 40,
+      "auroc": 0.5968834688346882,
+      "balanced_accuracy": 0.4766260162601626
+    }
+  ],
+  "bootstrap": {
+    "mean_fold_auroc_ci95": [
+      0.5592231419780668,
+      0.7146057224982344
+    ],
+    "valid_draws": 2000,
+    "invalid_draws": 0,
+    "attempts": 2000,
+    "seed": 20261002
+  },
+  "input_signature": "f3861ac06419a4f4000283c2919e1a4c2021bab50d164663c189e3ec080cf2ac",
+  "analysis_code_sha256": "e14c8ba3bd444b45cbca3dcbef509409d86891f708ee309f798261b6900637b1",
+  "uncertainty_scope": "Question bootstrap within fixed outer folds; excludes training, layer-selection, grading and dataset uncertainty.",
+  "interpretation_scope": "Exploratory correctness decodability within nonconverged runs; not a causal comparison or a test of convergence-specific information.",
+  "versions": {
+    "numpy": "1.26.4",
+    "sklearn": "1.8.0"
+  },
+  "accepted_descriptive_comparator": {
+    "n": 1436,
+    "correct": 190,
+    "mean_fold_auroc": 0.7484255101359286,
+    "fold_aurocs": [
+      0.705574912891986,
+      0.7632591093117409,
+      0.7249757045675413,
+      0.7840610832736817,
+      0.7642567406346934
+    ],
+    "oof_sha256": "0fae0d1a5d40f5c3daf90d2fd6c3bc7e2a6d3ed6f336b892b2b8baf88f6042ba",
+    "caution": "Different training sizes, questions, stopping rounds and class prevalences. No hypothesis test of the difference."
+  },
+  "max_rounds_fixed_oof_subgroup": {
+    "n": 396,
+    "correct": 23,
+    "mean_fold_auroc": 0.5050694930519493,
+    "folds": [
+      {
+        "fold": 0,
+        "n": 86,
+        "correct": 5,
+        "auroc": 0.4395061728395062
+      },
+      {
+        "fold": 1,
+        "n": 80,
+        "correct": 4,
+        "auroc": 0.4506578947368421
+      },
+      {
+        "fold": 2,
+        "n": 76,
+        "correct": 6,
+        "auroc": 0.6571428571428571
+      },
+      {
+        "fold": 3,
+        "n": 74,
+        "correct": 2,
+        "auroc": 0.4375
+      },
+      {
+        "fold": 4,
+        "n": 80,
+        "correct": 6,
+        "auroc": 0.5405405405405406
+      }
+    ],
+    "bootstrap": {
+      "mean_fold_auroc_ci95": [
+        0.3880118791037441,
+        0.6289349481021416
+      ],
+      "valid_draws": 1689,
+      "invalid_draws": 311,
+      "attempts": 2000,
+      "seed": 20261002
+    },
+    "scope": "Subgroup of fixed full-cohort OOF predictors; no subgroup-only refitting."
+  },
+  "judge_parse_failed_fixed_oof_subgroup": {
+    "n": 283,
+    "correct": 32,
+    "mean_fold_auroc": 0.683559191353309,
+    "folds": [
+      {
+        "fold": 0,
+        "n": 50,
+        "correct": 6,
+        "auroc": 0.6325757575757576
+      },
+      {
+        "fold": 1,
+        "n": 56,
+        "correct": 5,
+        "auroc": 0.8274509803921568
+      },
+      {
+        "fold": 2,
+        "n": 60,
+        "correct": 9,
+        "auroc": 0.5381263616557734
+      },
+      {
+        "fold": 3,
+        "n": 62,
+        "correct": 6,
+        "auroc": 0.8244047619047619
+      },
+      {
+        "fold": 4,
+        "n": 55,
+        "correct": 6,
+        "auroc": 0.5952380952380953
+      }
+    ],
+    "bootstrap": {
+      "mean_fold_auroc_ci95": [
+        0.5882378227205391,
+        0.7762767041837992
+      ],
+      "valid_draws": 1976,
+      "invalid_draws": 24,
+      "attempts": 2000,
+      "seed": 20261002
+    },
+    "scope": "Subgroup of fixed full-cohort OOF predictors; no subgroup-only refitting."
+  },
+  "terminal_state_counts": {
+    "JUDGE_PARSE_FAILED": 283,
+    "MAX_ROUNDS": 396
+  }
+}
