@@ -1,11 +1,11 @@
 {
   "scope": "Content-free AAMAS follow-up release",
   "sha256": {
-    "AAMAS_REPRODUCIBILITY.md": "b4f736944b8103830fdb27210b6bcad9dd2da35232e4d177dc9c418f9747d31e",
+    "AAMAS_REPRODUCIBILITY.md": "31b0190781884db637db30415827bcef9f8154370613f9f7cf667a9133145479",
     "README.md": "13fc4882ba698f1a8f98087d5e77951ef80717c4c74639c9410a7b18b54a9d83",
     "results/aamas_2027/PUBLICATION_REPRODUCTION_CHECK.json": "723ffdabf1421fe44e8593d74ab84b9b648a9608ccb148f25a65e4a65add36f0",
     "results/aamas_2027/PUBLICATION_TRANSFORMATIONS.json": "1984957d73f9bdc29431965989cda88af52d5e62b01d90911ddb2aceb930b21d",
-    "results/aamas_2027/claim_registry.json": "737cced44895948b53e9447c29703678b15bfc253f304199f29bb0176cc45565",
+    "results/aamas_2027/claim_registry.json": "d3363149d964735d28f6130007543352ff270d4ba62aa0e3ae09d70ca9760b4c",
     "results/aamas_2027/nonconverged/INPUT_VALIDATION.json": "3753eea3e1a54759af32c7eb51627d25766a1ff919a3cffea5e724971e2023d7",
     "results/aamas_2027/nonconverged/PRE_FIT_TERMINATION_AMENDMENT.json": "3d6d1d8416f8f344e67c66fa3df27ba02c7370fba36e1db4e2e32b64155a7c2c",
     "results/aamas_2027/nonconverged/PROTOCOL.json": "95d2f43ce3458996b7ce5c7bedc26f86f99a6da7ea8d5480e17e64285d3d26be",
@@ -33,7 +33,7 @@
     "results/aamas_2027/provenance/validation.json": "3eac868df5c0202ffce91be89af69fab96ddf53428198b44ee9254bcb9095d40",
     "results/aamas_2027/replay_anchors/INPUT_RECEIPT.json": "efc75a0832802a160496050f22b2af06dcea2a29906f0f93d161437d6dde3265",
     "results/aamas_2027/replay_anchors/PROTOCOL_AMENDMENT.json": "04e9dfb9627a0c1b9009aa18ff457fab73d88557738903a91ffb8f7d8d80ad85",
-    "results/aamas_2027/replay_anchors/README.md": "4e1b4105d91522ee489ff111b4f9f0cf39c038ca2db945793a18686cfd5a1748",
+    "results/aamas_2027/replay_anchors/README.md": "aaed8acc3a89c590dbe2631504051ffd56eb19707643c8d412a839f0683a0167",
     "results/aamas_2027/replay_anchors/RECOVERY_RECEIPT.json": "ba1b31abb5851e7853036ce2366ceb55c8adafcbdcb73fdee9987424e6435005",
     "results/aamas_2027/replay_anchors/SCIENTIFIC_PROTOCOL.json": "da59b38a564c247c117276b3f71284ffa9d5e572449d9608f1c5ddcf59968d6d",
     "results/aamas_2027/replay_anchors/VERIFICATION.json": "c9a748cac88b26756c8c46e14b7b80ef519bcddcd718d50a41d0bace72de9aba",

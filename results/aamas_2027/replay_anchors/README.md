@@ -1,6 +1,6 @@
 # Alternative-anchor replay diagnostic
 
-This is a post-collection robustness diagnostic supplied with the analysis artifact. It is not an additional manuscript claim.
+This post-collection robustness diagnostic is reported in Supplement Section F.3, "Alternative critic-token readout." Both assigned contrasts and the exact-original-baseline sensitivity are retained here.
 
 This analysis changes the readout anchor from the critic's BLOCKERS label to its final response token, while retaining stored layer 47. The coordinate and procedure were fixed before calculating the new replay projections. There is no layer search or selection using replay effects.
 

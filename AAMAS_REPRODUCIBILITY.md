@@ -15,6 +15,16 @@ The original IAB and ICLR result files retain their original hashes.
 | `replay_anchors` | Does the assigned replay contrast persist at the critic's final token? | Fixed layer and alternative anchor; observational readout sensitivity, not an activation intervention. |
 | `provenance` | What do retained records establish about rewrites and outcome counts? | Content-free reconstruction and coverage checks; missing authorship logs are not inferred. |
 
+## Manuscript coverage
+
+The operating-point and unchanged-answer analyses are reported in the paper and
+supplement. Supplement F.3 reports the alternative critic-token replay diagnostic,
+including both assigned contrasts and the exact-original-baseline sensitivity.
+Supplement A.4 reports the transition-count reproduction, and Supplement F.1 reports
+the saved-manifest and retained runtime-input consistency checks. The non-converged
+probe results and other provenance diagnostics remain artifact-only. The
+`results/aamas_2027/claim_registry.json` file records this distinction for each analysis.
+
 `RELEASE_MANIFEST.json` binds published files to their checksums.
 `PUBLICATION_TRANSFORMATIONS.json` records publication adaptations of the first two
 analyses. Historical receipts refer to historical hashes; the release manifest

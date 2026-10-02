@@ -23,14 +23,14 @@
     },
     {
       "id": "alternative_replay_anchor",
-      "manuscript_status": "Artifact diagnostic only",
+      "manuscript_status": "Reported in Supplement F.3 (Alternative critic-token readout)",
       "directory": "replay_anchors",
       "result": "aggregate_results.json",
       "scope": "Both assigned contrasts; raw projection units; conditional on fitted direction"
     },
     {
       "id": "saved_record_provenance",
-      "manuscript_status": "Confirms existing 82/35 transition result; additional provenance documentation in artifact",
+      "manuscript_status": "Transition-count reproduction reported in Supplement A.4; saved-manifest and runtime-input consistency reported in Supplement F.1; other provenance diagnostics remain artifact-only",
       "directory": "provenance",
       "result": "summary.json",
       "scope": "Content-free integrity and format checks, not independent semantic regrading"
