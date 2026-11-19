@@ -1,19 +1,13 @@
 # Upstream provenance
 
-This anonymous review artifact was seeded from a frozen snapshot of the
-authors' main experiment repository. The repository URL, identifying Git
-revision, and author identities are withheld during anonymous review. They
-will be restored in the archival artifact after de-anonymization.
-
-Imported scope:
+The following files were imported from a frozen snapshot of the original
+experiment code:
 
 - `src/collection/run.py`
 - `src/grading/grade_hle.py`
 - `src/probing/probe_hle.py`
 
-Dataset contents, prior results, unrelated documentation, editor configuration,
-and Git LFS history were not imported.
-
-The Qwen extension is based on the same frozen core pipeline and the paired
-baseline toolchain (`transformers==5.6.2`). The restricted source snapshot
-remains authoritative for the imported files during review.
+The identifying source-repository URL and revision are omitted from this
+anonymous release. Code and result hashes are recorded in the release manifests.
+Dataset contents, unrelated documentation, editor settings, and Git history
+from the source repository are not included.

@@ -1,0 +1,35 @@
+{
+  "all_source_cases": 2145,
+  "auditor_saw_automatic_verdict_and_rationale": true,
+  "automatic_outcomes": {
+    "FC": 1252,
+    "FN": 55,
+    "TC": 184,
+    "TN": 624
+  },
+  "benchmark_content_included": false,
+  "corrected_labels": 6,
+  "correction_categories": {
+    "answer_equivalence": 4,
+    "intended_precision_rounding": 2
+  },
+  "final_outcomes": {
+    "FC": 1246,
+    "FN": 55,
+    "TC": 190,
+    "TN": 624
+  },
+  "graded_cases": 2115,
+  "human_auditors": 1,
+  "human_human_agreement_measured": false,
+  "incomplete_or_ungraded_cases_excluded": 30,
+  "individual_corrections_independently_revalidated_for_this_export": false,
+  "label_retention_fraction": 0.9971631205673759,
+  "label_retention_is_independent_accuracy_estimate": false,
+  "named_attestation_included": false,
+  "original_automatic_labels_reconstructed_cases": 6,
+  "private_census_attestation_status": "approved",
+  "retained_labels": 2109,
+  "schema_version": 1,
+  "unchanged_human_decisions_reconstructed_cases": 2109
+}

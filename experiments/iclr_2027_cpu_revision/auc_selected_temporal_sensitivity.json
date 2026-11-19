@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "selected_layers": {
+    "terminal": [
+      33,
+      35,
+      35,
+      32,
+      34
+    ],
+    "initial": [
+      39,
+      34,
+      28,
+      28,
+      42
+    ]
+  },
+  "analysis_timing": "Added after observing the primary independent-selection result and its initial-fold variability; does not replace the prespecified primary.",
+  "selection": "Mean inner AUROC, then balanced accuracy, then lower layer; existing inner scores only, no outer labels used.",
+  "results": {
+    "macro_mean_fold_auroc": {
+      "terminal": 0.7352643781155688,
+      "initial": 0.6352930772084562
+    },
+    "fold_aurocs": {
+      "terminal": [
+        0.7022841656987999,
+        0.7632591093117409,
+        0.7249757045675413,
+        0.7215461703650681,
+        0.7642567406346934
+      ],
+      "initial": [
+        0.6266937669376693,
+        0.6426113360323886,
+        0.6201166180758018,
+        0.5929372464805536,
+        0.6941064185158674
+      ]
+    },
+    "paired_difference": {
+      "estimate_macro_mean_fold_delta_auroc": 0.09997130090711259,
+      "fold_delta_aurocs": [
+        0.0755903987611306,
+        0.12064777327935228,
+        0.10485908649173958,
+        0.1286089238845145,
+        0.07015032211882599
+      ],
+      "ci_low": 0.051414216077586165,
+      "ci_high": 0.144483509191185,
+      "bootstrap_fraction_le_zero": 0.0,
+      "n_boot_valid": 2000,
+      "n_boot_invalid": 0
+    },
+    "uncertainty_scope": "Question bootstrap within fixed fitted outer folds; excludes training/selection uncertainty."
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "status": "complete",
+  "analysis_timing": "Post-primary, motivated by recovered mixed-runtime provenance.",
+  "estimand": "Equal mean of within-runtime, within-outer-fold AUROC across all 15 cells; frozen primary OOF predictions, no refitting.",
+  "mean_within_runtime_fold_auroc": {
+    "initial": 0.6363998561679758,
+    "terminal": 0.7435326319797826
+  },
+  "by_runtime": {
+    "2.11.0+cu130 / 5.6.2": {
+      "initial": 0.6286177160190662,
+      "terminal": 0.7163631675729842
+    },
+    "2.7.0 / 5.6.2": {
+      "initial": 0.6422262684547718,
+      "terminal": 0.7888324668834413
+    },
+    "2.7.0 / 5.7.0": {
+      "initial": 0.6383555840300892,
+      "terminal": 0.7254022614829223
+    }
+  },
+  "cells": [
+    {
+      "runtime": "2.11.0+cu130 / 5.6.2",
+      "fold": 0,
+      "TC": 19,
+      "FC": 95
+    },
+    {
+      "runtime": "2.11.0+cu130 / 5.6.2",
+      "fold": 1,
+      "TC": 12,
+      "FC": 103
+    },
+    {
+      "runtime": "2.11.0+cu130 / 5.6.2",
+      "fold": 2,
+      "TC": 16,
+      "FC": 106
+    },
+    {
+      "runtime": "2.11.0+cu130 / 5.6.2",
+      "fold": 3,
+      "TC": 12,
+      "FC": 97
+    },
+    {
+      "runtime": "2.11.0+cu130 / 5.6.2",
+      "fold": 4,
+      "TC": 9,
+      "FC": 78
+    },
+    {
+      "runtime": "2.7.0 / 5.6.2",
+      "fold": 0,
+      "TC": 14,
+      "FC": 88
+    },
+    {
+      "runtime": "2.7.0 / 5.6.2",
+      "fold": 1,
+      "TC": 16,
+      "FC": 87
+    },
+    {
+      "runtime": "2.7.0 / 5.6.2",
+      "fold": 2,
+      "TC": 17,
+      "FC": 80
+    },
+    {
+      "runtime": "2.7.0 / 5.6.2",
+      "fold": 3,
+      "TC": 14,
+      "FC": 92
+    },
+    {
+      "runtime": "2.7.0 / 5.6.2",
+      "fold": 4,
+      "TC": 16,
+      "FC": 115
+    },
+    {
+      "runtime": "2.7.0 / 5.7.0",
+      "fold": 0,
+      "TC": 9,
+      "FC": 63
+    },
+    {
+      "runtime": "2.7.0 / 5.7.0",
+      "fold": 1,
+      "TC": 12,
+      "FC": 57
+    },
+    {
+      "runtime": "2.7.0 / 5.7.0",
+      "fold": 2,
+      "TC": 9,
+      "FC": 59
+    },
+    {
+      "runtime": "2.7.0 / 5.7.0",
+      "fold": 3,
+      "TC": 7,
+      "FC": 65
+    },
+    {
+      "runtime": "2.7.0 / 5.7.0",
+      "fold": 4,
+      "TC": 8,
+      "FC": 61
+    }
+  ],
+  "paired_difference": {
+    "estimate": 0.1071327758118068,
+    "ci_low": 0.06459478669104843,
+    "ci_high": 0.1521234153283981,
+    "n_boot": 2000,
+    "seed": 20340824
+  },
+  "scope": "Conditional on fitted models and runtime/fold/class counts. Does not test held-out-runtime transfer or identify effects caused by software.",
+  "oof_sha256": "0fae0d1a5d40f5c3daf90d2fd6c3bc7e2a6d3ed6f336b892b2b8baf88f6042ba"
+}

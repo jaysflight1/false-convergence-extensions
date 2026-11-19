@@ -1,0 +1,14 @@
+{
+  "files": {
+    "README.md": "b3deb59e46e28ab484c91cdcaa5e4061add4a9f63ee3f255fc7af22b44fe6ca9",
+    "census.csv": "a989acbb5cbb3fd7c1764e98a5b6f22c9883cb184a3e774584c6a2cc46cfe826",
+    "code/export_content_free_audit.py": "6307153fc66019c7c77ecf4761d5e5e33bf0b6c48369b7f7b872cc7be94d9068",
+    "code/test_export_content_free_audit.py": "ff4a4606ff4f53ea5d53b780fededefabeca281e225dee25f6ad9e7ea37b30fe",
+    "corrections.csv": "2abc0ba9c77fd2ea9d8eb4e9a079d4cd4bdcef2371c2603ee1852c96b2b6f13e",
+    "corrections_table.tex": "4e724139168527593781ed286e85b0443c30a1dd91904c9bb7964629a27a666a",
+    "schema.json": "32818a02a6e3274b4c528af961915ccb2faae9d4887d823771ca453f3d58a4ec",
+    "summary.json": "759507bab72708d14deed0aa62adcbcd25eec045cda01f3b644d1480414b8626"
+  },
+  "release_kind": "content_free_grading_audit",
+  "schema_version": 1
+}

@@ -1,0 +1,7 @@
+audit_row_id,automatic_outcome,final_outcome,correction_category,correction_subtype,rationale_summary
+audit_1920c80f3f691d67c103eab0,FC,TC,intended_precision_rounding,rounding,The difference concerned rounding at the reported precision.
+audit_1b1c7c1607949595d5159588,FC,TC,intended_precision_rounding,requested_precision,The response agreed with the reference at the precision intended by the question.
+audit_46e831869487f55dedd28ce3,FC,TC,answer_equivalence,equivalent_algebraic_notation,The response made denominator grouping explicit for the same mathematical expression.
+audit_7de3f528cb597291db928984,FC,TC,answer_equivalence,equivalent_radicals,The response and reference used algebraically equivalent radical forms.
+audit_967995689edd5332e1088b20,FC,TC,answer_equivalence,interval_notation,The response expressed the same interval using inequalities rather than interval notation.
+audit_af0945b99d5a429582ade0e1,FC,TC,answer_equivalence,units,The numerical value matched; the response omitted unit text already specified in the question.

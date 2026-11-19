@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "test_suites": [
+    {
+      "command": "python -B -m pytest tests --import-mode=importlib -q",
+      "passed": 190,
+      "subtests_passed": 9
+    },
+    {
+      "command": "PYTHONPATH=results/aamas_2027 python -B -m unittest unchanged_answer.code.test_analyze -v",
+      "passed": 5
+    },
+    {
+      "command": "python -B -m unittest discover -s results/iclr_2027/grading_audit/code -p 'test_*.py' -v",
+      "passed": 18
+    }
+  ],
+  "test_environment": {
+    "python": "3.13.1",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "scikit_learn": "1.8.0",
+    "pytest": "9.2.0",
+    "psutil": "7.2.2"
+  },
+  "scope": "Synthetic implementation tests, grading-release consistency, and aggregate checks. This test environment differs from the historical fitting environment; no numerical fits, new model responses, or paid requests were run.",
+  "record_integrity_real_data_recheck": "All retained integrity counts agree with historical saved-record aggregates; see record_integrity/REPRODUCTION_CHECK.json."
+}

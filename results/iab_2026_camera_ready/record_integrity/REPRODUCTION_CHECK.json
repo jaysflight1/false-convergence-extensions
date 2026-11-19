@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "Seven manifest files; 3705 assigned replacements",
+    "All condition counts, text hashes, runtime coverage and replay-result coverage agree with the historical saved-record audit",
+    "All 1235 original-record comparisons agree with the historical receipt"
+  ],
+  "new_inference": false,
+  "raw_text_or_identifiers_published": false,
+  "historical_aggregate_sha256": "a9f011811a4e7ef09c184b7c61bd98eaaf57ff065d7867bb665cb28f0cdcaf39",
+  "historical_source_consistency_sha256": "43bfb3666582b5e86948712f5e91e8a6b223b0a7e9dd0ba7966ca6fddcb00450",
+  "release_aggregate_sha256": "b5a9b835a83863b4b13175e2a6474dc87f74f48d571926d533f5d4f864278296",
+  "scope": "Recomputation of the manuscript record-integrity checks from existing authorized inputs; no semantic regrading or rewrite-quality evaluation."
+}

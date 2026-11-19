@@ -1,0 +1,135 @@
+{
+  "status": "complete",
+  "n": 1436,
+  "stack_selection_layers": [
+    [
+      {
+        "terminal": 36,
+        "initial": 34
+      },
+      {
+        "terminal": 35,
+        "initial": 42
+      },
+      {
+        "terminal": 39,
+        "initial": 19
+      },
+      {
+        "terminal": 34,
+        "initial": 42
+      }
+    ],
+    [
+      {
+        "terminal": 36,
+        "initial": 34
+      },
+      {
+        "terminal": 34,
+        "initial": 34
+      },
+      {
+        "terminal": 31,
+        "initial": 28
+      },
+      {
+        "terminal": 31,
+        "initial": 33
+      }
+    ],
+    [
+      {
+        "terminal": 35,
+        "initial": 42
+      },
+      {
+        "terminal": 34,
+        "initial": 34
+      },
+      {
+        "terminal": 42,
+        "initial": 31
+      },
+      {
+        "terminal": 49,
+        "initial": 42
+      }
+    ],
+    [
+      {
+        "terminal": 39,
+        "initial": 19
+      },
+      {
+        "terminal": 31,
+        "initial": 28
+      },
+      {
+        "terminal": 42,
+        "initial": 31
+      },
+      {
+        "terminal": 33,
+        "initial": 25
+      }
+    ],
+    [
+      {
+        "terminal": 34,
+        "initial": 42
+      },
+      {
+        "terminal": 31,
+        "initial": 33
+      },
+      {
+        "terminal": 49,
+        "initial": 42
+      },
+      {
+        "terminal": 33,
+        "initial": 25
+      }
+    ]
+  ],
+  "normalization": "Each base fit uses its own training-score mean and SD for both stack-validation and outer-test predictions.",
+  "results": {
+    "macro_mean_fold_auroc": {
+      "metadata_plus_initial": 0.6489891089774231,
+      "metadata_plus_initial_plus_terminal": 0.7212937655171422
+    },
+    "fold_aurocs": {
+      "metadata_plus_initial": [
+        0.6255323267518389,
+        0.7202429149797571,
+        0.6389698736637512,
+        0.5906704843712718,
+        0.6695299451204964
+      ],
+      "metadata_plus_initial_plus_terminal": [
+        0.6845722028648857,
+        0.7673076923076922,
+        0.7024295432458698,
+        0.7025769506084467,
+        0.7495824385588166
+      ]
+    },
+    "paired_difference": {
+      "estimate_macro_mean_fold_delta_auroc": 0.07230465653971914,
+      "fold_delta_aurocs": [
+        0.05903987611304684,
+        0.047064777327935126,
+        0.06345966958211857,
+        0.11190646623717493,
+        0.08005249343832022
+      ],
+      "ci_low": 0.04462465285601229,
+      "ci_high": 0.10062287652504986,
+      "bootstrap_fraction_le_zero": 0.0,
+      "n_boot_valid": 2000,
+      "n_boot_invalid": 0
+    },
+    "uncertainty_scope": "Question bootstrap within fixed fitted outer folds; excludes training/selection uncertainty."
+  }
+}

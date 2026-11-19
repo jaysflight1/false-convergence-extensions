@@ -1,0 +1,46 @@
+{
+  "preparation_manifest_files": 7,
+  "record_integrity": {
+    "conditions": {
+      "answer_changed": {
+        "n": 1235,
+        "original_hash_matches": 1235,
+        "replacement_hash_matches": 1235
+      },
+      "style_only": {
+        "n": 1235,
+        "original_hash_matches": 1235,
+        "replacement_hash_matches": 1235
+      },
+      "wrong_changed_matched": {
+        "n": 1235,
+        "original_hash_matches": 1235,
+        "replacement_hash_matches": 1235
+      }
+    },
+    "manifest_rows": 3705,
+    "replay_result_coverage": {
+      "keys_present_in_manifests": 3705,
+      "manifest_keys_missing_results": 0,
+      "results_missing_manifest": 0,
+      "unique_condition_keys": 3705
+    },
+    "runtime_input_coverage": {
+      "conflicting_condition_keys": 0,
+      "duplicate_rows": 48,
+      "exact_manifest_matches": 2256,
+      "keys_not_in_manifests": 0,
+      "saved_rows": 2304,
+      "unique_condition_keys": 2256
+    },
+    "source_count": 1235
+  },
+  "schema_version": 1,
+  "scope": "Record consistency only; not independent semantic grading or a test of rewrite quality.",
+  "source_record_consistency": {
+    "intervention_round_matches": 1235,
+    "outcome_FC": 1235,
+    "sources": 1235,
+    "terminal_proposer_text_matches": 1235
+  }
+}

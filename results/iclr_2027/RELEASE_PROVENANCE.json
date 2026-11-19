@@ -1,0 +1,504 @@
+{
+  "scope": "ICLR publication artifact. Scientific fitting functions and numerical results are unchanged. Publication-only text adaptations are explicit; immutable historical receipts continue to identify original hashes.",
+  "files": [
+    {
+      "file": "src/iclr_reasoning_collector/__init__.py",
+      "source_file": "src/iclr_reasoning_collector/__init__.py",
+      "source_sha256": "3dd1069810a65b25676f516d95a619c81557be80055fd4e2e3b53ee8d3f4b128",
+      "release_sha256": "3dd1069810a65b25676f516d95a619c81557be80055fd4e2e3b53ee8d3f4b128",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_reasoning_collector/collect.py",
+      "source_file": "src/iclr_reasoning_collector/collect.py",
+      "source_sha256": "bcec9755fcdee7db254152bb43235da6aefa5268767390f90a1109e978e6d44d",
+      "release_sha256": "bcec9755fcdee7db254152bb43235da6aefa5268767390f90a1109e978e6d44d",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_reasoning_collector/resume_v2.py",
+      "source_file": "src/iclr_reasoning_collector/resume_v2.py",
+      "source_sha256": "da484812ff225624b1abf5670cdaf96040d4083fc84b0a21fabf006ec6555c4d",
+      "release_sha256": "da484812ff225624b1abf5670cdaf96040d4083fc84b0a21fabf006ec6555c4d",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_reasoning_collector/verify_collection.py",
+      "source_file": "src/iclr_reasoning_collector/verify_collection.py",
+      "source_sha256": "72c8a42c4ba931553b14ce418491d9eaff01234e3c5c1fbce0b09654bf0b844e",
+      "release_sha256": "72c8a42c4ba931553b14ce418491d9eaff01234e3c5c1fbce0b09654bf0b844e",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_reasoning_analysis/__init__.py",
+      "source_file": "src/iclr_reasoning_analysis/__init__.py",
+      "source_sha256": "ab13742a8b4f5b4d1a86ce32c7d9a32029a193c1fc1363e46a5eca6f02d60ccb",
+      "release_sha256": "ab13742a8b4f5b4d1a86ce32c7d9a32029a193c1fc1363e46a5eca6f02d60ccb",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_reasoning_analysis/bounded.py",
+      "source_file": "src/iclr_reasoning_analysis/bounded.py",
+      "source_sha256": "36c871d0e2c9d71fae26c764812f7b4b234faa883b233511f47996b9a7ec08c3",
+      "release_sha256": "36c871d0e2c9d71fae26c764812f7b4b234faa883b233511f47996b9a7ec08c3",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_reasoning_analysis/evaluation.py",
+      "source_file": "src/iclr_reasoning_analysis/evaluation.py",
+      "source_sha256": "6358f7eb5a1b18b5b0e27f6a0117c6afaa26fcbd236ba354d837e12dc323645b",
+      "release_sha256": "6358f7eb5a1b18b5b0e27f6a0117c6afaa26fcbd236ba354d837e12dc323645b",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_reasoning_analysis/report.py",
+      "source_file": "src/iclr_reasoning_analysis/report.py",
+      "source_sha256": "6dbb7618b9189904a26cf7138ba355450a533d6f2b8b2ef74742b6cbb143e601",
+      "release_sha256": "7798ef6159739fb804a5643e3fb76b5b3fae7ed172dd76d6261af3e6e6f6e7aa",
+      "adaptation": "Report formatting only. All metrics, contrasts, limitations and outcome branches retained."
+    },
+    {
+      "file": "src/iclr_reasoning_analysis/verify.py",
+      "source_file": "src/iclr_reasoning_analysis/verify.py",
+      "source_sha256": "b0305cb822b5ccd5ae7a066c48c52367b691d66b47fd72c6c9d048a9d001cacd",
+      "release_sha256": "b0305cb822b5ccd5ae7a066c48c52367b691d66b47fd72c6c9d048a9d001cacd",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_reasoning_collector/test_collect.py",
+      "source_file": "tests/iclr_reasoning_collector/test_collect.py",
+      "source_sha256": "cd047fe0e866c33c9162eb5b6e69c7a931f9ea731efbcb44f8e8034a6843dd6b",
+      "release_sha256": "cd047fe0e866c33c9162eb5b6e69c7a931f9ea731efbcb44f8e8034a6843dd6b",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_reasoning_collector/test_resume_v2.py",
+      "source_file": "tests/iclr_reasoning_collector/test_resume_v2.py",
+      "source_sha256": "55e43f02c1a5df26581360d7bb253338ee2c18a17e49d0358586eefea7dff465",
+      "release_sha256": "55e43f02c1a5df26581360d7bb253338ee2c18a17e49d0358586eefea7dff465",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_reasoning_collector/test_verify_collection.py",
+      "source_file": "tests/iclr_reasoning_collector/test_verify_collection.py",
+      "source_sha256": "fe5ce3409694bf22ccca3fff8d3e68bee309b34851d534475fa8f89ac60c1b6d",
+      "release_sha256": "fe5ce3409694bf22ccca3fff8d3e68bee309b34851d534475fa8f89ac60c1b6d",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_reasoning_analysis/test_amendment.py",
+      "source_file": "tests/iclr_reasoning_analysis/test_amendment.py",
+      "source_sha256": "29b58c39d75cd1af9829f3a90f5550753cf2190be440ac22421b5b9a08ccaecc",
+      "release_sha256": "29b58c39d75cd1af9829f3a90f5550753cf2190be440ac22421b5b9a08ccaecc",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_reasoning_analysis/test_evaluation.py",
+      "source_file": "tests/iclr_reasoning_analysis/test_evaluation.py",
+      "source_sha256": "bce77a0998d847b6ada17b4cfdccb2245e1282e73bbcaaf700c60cb6d94fa140",
+      "release_sha256": "bce77a0998d847b6ada17b4cfdccb2245e1282e73bbcaaf700c60cb6d94fa140",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_reasoning_analysis/test_reporting.py",
+      "source_file": "tests/iclr_reasoning_analysis/test_reporting.py",
+      "source_sha256": "1a2d7d42f52ecee9c088e76f6f9ee95ea0d2ff08041cfbca6b2e5b201f98e736",
+      "release_sha256": "f91a9a137661e94d5b729b5e5a53f2842edd68872eb06431bff15b0d9ca66747",
+      "adaptation": "Check publication-oriented report output while preserving tests for negative and uncertain outcomes."
+    },
+    {
+      "file": "tests/iclr_reasoning_analysis/test_verify.py",
+      "source_file": "tests/iclr_reasoning_analysis/test_verify.py",
+      "source_sha256": "ff368a2c5a7df3f0cc7474b6f75f95dd6e50dcb4e013dae03fd4b49822fee924",
+      "release_sha256": "ff368a2c5a7df3f0cc7474b6f75f95dd6e50dcb4e013dae03fd4b49822fee924",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_cpu/__init__.py",
+      "source_file": "src/iclr_cpu/__init__.py",
+      "source_sha256": "c99c9f582f989122f49a371fea62a0d9df82555cfd9c5e57393656d296ca134d",
+      "release_sha256": "c99c9f582f989122f49a371fea62a0d9df82555cfd9c5e57393656d296ca134d",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_cpu/temporal.py",
+      "source_file": "src/iclr_cpu/temporal.py",
+      "source_sha256": "ab30d501b0c78a7a78af3589841125b11e0c1d09a603e0ccd29303a79ea1201f",
+      "release_sha256": "f3d8c1aebd383de4d1eb29c591af4ce228edb2d6d9dbb165ae5185cd4cd8403c",
+      "adaptation": "Relocate the archived summary path only; all analysis functions unchanged."
+    },
+    {
+      "file": "src/iclr_cpu/lexical.py",
+      "source_file": "src/iclr_cpu/lexical.py",
+      "source_sha256": "1a0d6721ddf34a16224de7ec3e9922f2a57d33d12723a6b2359427594c517979",
+      "release_sha256": "1a0d6721ddf34a16224de7ec3e9922f2a57d33d12723a6b2359427594c517979",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_cpu/runtime_diagnostic.py",
+      "source_file": "src/iclr_cpu/runtime_diagnostic.py",
+      "source_sha256": "523e604d149d71597429440db590729a7709e383b44798b35bae74d151340cc9",
+      "release_sha256": "523e604d149d71597429440db590729a7709e383b44798b35bae74d151340cc9",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_cpu/splits.py",
+      "source_file": "src/iclr_cpu/splits.py",
+      "source_sha256": "2c80cce94787317407241a95883c25ea4d10703e5550fa3a12256f2e0d96a47d",
+      "release_sha256": "2c80cce94787317407241a95883c25ea4d10703e5550fa3a12256f2e0d96a47d",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_cpu/test_lexical.py",
+      "source_file": "tests/iclr_cpu/test_lexical.py",
+      "source_sha256": "f149bb8288dea972822d8fc0c3eda00e42fd260b4e35849bf800e4478eeb99ac",
+      "release_sha256": "f149bb8288dea972822d8fc0c3eda00e42fd260b4e35849bf800e4478eeb99ac",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_cpu/test_runtime_diagnostic.py",
+      "source_file": "tests/iclr_cpu/test_runtime_diagnostic.py",
+      "source_sha256": "5c90187c5fa499b3c8f5b74806c0e4515f08e3b999c0d3f1d64c829ec7d7d687",
+      "release_sha256": "5c90187c5fa499b3c8f5b74806c0e4515f08e3b999c0d3f1d64c829ec7d7d687",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_cpu/test_splits.py",
+      "source_file": "tests/iclr_cpu/test_splits.py",
+      "source_sha256": "f648751a88acfa5cb3085ef17a0fbc3adc3732e7279503898e511d7edb120cf1",
+      "release_sha256": "f648751a88acfa5cb3085ef17a0fbc3adc3732e7279503898e511d7edb120cf1",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_cpu/test_verify.py",
+      "source_file": "tests/iclr_cpu/test_verify.py",
+      "source_sha256": "b016ef57973229a062812742f25999a422cc3b0211c5005d476fc2a16ce39afd",
+      "release_sha256": "b016ef57973229a062812742f25999a422cc3b0211c5005d476fc2a16ce39afd",
+      "adaptation": "copied"
+    },
+    {
+      "file": "src/iclr_cpu/recover.py",
+      "source_file": "src/iclr_cpu/recover.py",
+      "source_sha256": "992411d699355799d156989a8345dec2c967ca7ea3e893afe9b80ab6d85401cd",
+      "release_sha256": "a902e0f072fb9764d6a57f4e4ff5e99c28a10383d81848d8a2038dbbad5dcee3",
+      "adaptation": "Shared definitions extracted verbatim; experiment-specific entrypoints omitted."
+    },
+    {
+      "file": "src/iclr_cpu/archived.py",
+      "source_file": "src/iclr_cpu/archived.py",
+      "source_sha256": "b43c90decfcf06397624be99fe9757f33acf898a474cb5784a6e972bb6acf5f8",
+      "release_sha256": "426e66bb8c336f2024deda1389a61170acb3a5393cd0185689793c9028648586",
+      "adaptation": "Load unchanged archived helpers from reviewer-safe source directory."
+    },
+    {
+      "file": "src/iclr_cpu/verify.py",
+      "source_file": "src/iclr_cpu/verify.py",
+      "source_sha256": "43ad9e6b6ea7ce71eaa049e9b529221738c5f29527714f18fb5e089363e65b2b",
+      "release_sha256": "32e4121d596f2eda806880a7e01799b91bb7b19a950f47775b6714cb19276feb",
+      "adaptation": "Keep arithmetic verification for the four included prediction reports; omit unrelated experiment checks."
+    },
+    {
+      "file": "src/iclr_semantic/evaluation.py",
+      "source_file": "src/iclr_semantic/evaluation.py",
+      "source_sha256": "3f4a454cafcde37a7bd2e4a03fe824ee0cd2e2848710d7daf0bb7b29795b784b",
+      "release_sha256": "02eb0f6e9a51f24e8d145d3fc1ebca4f4982025460fcef8ca400c4f1282f6b07",
+      "adaptation": "Shared definitions extracted verbatim; experiment-specific entrypoints omitted."
+    },
+    {
+      "file": "src/iclr_semantic/verify_results.py",
+      "source_file": "src/iclr_semantic/verify_results.py",
+      "source_sha256": "557e1ab22faa8b9c3564c1d0efb74e208624fc0c5908324386d190f102f90fd3",
+      "release_sha256": "b5a8da5083051f65a8d41a43fe8311a7a3052aab57e03062f25ce2c9d383276e",
+      "adaptation": "Shared definitions extracted verbatim; experiment-specific entrypoints omitted."
+    },
+    {
+      "file": "src/iclr_semantic/bounded_evaluate.py",
+      "source_file": "src/iclr_semantic/bounded_evaluate.py",
+      "source_sha256": "99c62968b653bbfc2101ff5781cf85615913300904368cf7ce89c02d4326bba4",
+      "release_sha256": "67c9aa570a9760078672de33cc7919821471bfaaafa86e8ef471cd384bdd1a75",
+      "adaptation": "Shared definitions extracted verbatim; experiment-specific entrypoints omitted."
+    },
+    {
+      "file": "experiments/iclr_2027_cpu_revision/fair_temporal.json",
+      "source_file": "experiments/iclr_2027_cpu_revision/fair_temporal.json",
+      "source_sha256": "8cda2f82c3c52532c01ff236dd710ac50451849b25a6a11de704d5ad829e2965",
+      "release_sha256": "8cda2f82c3c52532c01ff236dd710ac50451849b25a6a11de704d5ad829e2965",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_cpu_revision/strict_stacking.json",
+      "source_file": "experiments/iclr_2027_cpu_revision/strict_stacking.json",
+      "source_sha256": "5ad2bb2fe64fb24bea8a9a4cd159b9ea6016d9f894f33e606059c03e6377254d",
+      "release_sha256": "5ad2bb2fe64fb24bea8a9a4cd159b9ea6016d9f894f33e606059c03e6377254d",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_cpu_revision/lexical_baselines.json",
+      "source_file": "experiments/iclr_2027_cpu_revision/lexical_baselines.json",
+      "source_sha256": "84a6310c2ffd0003b1fee637394689a74eeff7d6d15597e0d8c4f0a3deae1629",
+      "release_sha256": "84a6310c2ffd0003b1fee637394689a74eeff7d6d15597e0d8c4f0a3deae1629",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_cpu_revision/auc_selected_temporal_sensitivity.json",
+      "source_file": "experiments/iclr_2027_cpu_revision/auc_selected_temporal_sensitivity.json",
+      "source_sha256": "95ca5aa2dbe2b85825f48c9a4ae7a36e7d39aad06af6dfe6b221c2583d011ffc",
+      "release_sha256": "95ca5aa2dbe2b85825f48c9a4ae7a36e7d39aad06af6dfe6b221c2583d011ffc",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_cpu_revision/runtime_stratified_diagnostic.json",
+      "source_file": "experiments/iclr_2027_cpu_revision/runtime_stratified_diagnostic.json",
+      "source_sha256": "d2c91475c2df2d79dacc2f441c9786523f56c5e90260ffad43641807fe07d725",
+      "release_sha256": "d2c91475c2df2d79dacc2f441c9786523f56c5e90260ffad43641807fe07d725",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_cpu_revision/temporal_reproduction.json",
+      "source_file": "experiments/iclr_2027_cpu_revision/temporal_reproduction.json",
+      "source_sha256": "7ce202e52235caec3428815744e345d357fe2867f220837a6ba9a80209c43886",
+      "release_sha256": "7ce202e52235caec3428815744e345d357fe2867f220837a6ba9a80209c43886",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_cpu_revision/activation_validation.json",
+      "source_file": "experiments/iclr_2027_cpu_revision/activation_validation.json",
+      "source_sha256": "09353645629e94247f9d13c8ae754a75a2f092fbdfce6bb8b1c1abee9c81ef3f",
+      "release_sha256": "09353645629e94247f9d13c8ae754a75a2f092fbdfce6bb8b1c1abee9c81ef3f",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_cpu_revision/FINAL_VERIFICATION.json",
+      "source_file": "experiments/iclr_2027_cpu_revision/FINAL_VERIFICATION.json",
+      "source_sha256": "5fff30b365e7ec22c16fb011552656f4cd018df2a3ce1affac85693477825393",
+      "release_sha256": "4645ecce01c9b839520d8d0f7368367bb9f1e48c27350436d2aa117e3421121c",
+      "adaptation": "Filter checks to included experiments; preserve historical values."
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier/PROMPT.txt",
+      "source_file": "experiments/iclr_2027_reasoning_verifier/PROMPT.txt",
+      "source_sha256": "c933c117466abf862e8a0314bbcdf3e149c500ef501196cec51153e1c14f2e46",
+      "release_sha256": "c933c117466abf862e8a0314bbcdf3e149c500ef501196cec51153e1c14f2e46",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier/FROZEN_PROTOCOL.json",
+      "source_file": "experiments/iclr_2027_reasoning_verifier/FROZEN_PROTOCOL.json",
+      "source_sha256": "b67f7e7121b11f8da7f0db4f0d79644194460ced32c1daec2765a7d226355351",
+      "release_sha256": "a7789c4b8f7889c5ed52a52a49e2b1afeea46f4fdc44ae717cd26e589d5156f1",
+      "adaptation": "Omit non-scientific billing metadata and operational instructions in the publication copy; preserve original source hash and scientific settings."
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier/COMPLETION_AMENDMENT_V2.json",
+      "source_file": "experiments/iclr_2027_reasoning_verifier/COMPLETION_AMENDMENT_V2.json",
+      "source_sha256": "d7bfa57f22bc5967b215d461d30ee6f001d4faf3d7208a07032f5afc0e9d04c1",
+      "release_sha256": "d7bfa57f22bc5967b215d461d30ee6f001d4faf3d7208a07032f5afc0e9d04c1",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier/COLLECTION_INTEGRITY_AUDIT.json",
+      "source_file": "experiments/iclr_2027_reasoning_verifier/COLLECTION_INTEGRITY_AUDIT.json",
+      "source_sha256": "5d3f10d6a1a2e8e8a1be07094a8d96633fa37d2f2c1349ac8ae71f7dd5b0f2fb",
+      "release_sha256": "5d3f10d6a1a2e8e8a1be07094a8d96633fa37d2f2c1349ac8ae71f7dd5b0f2fb",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier_analysis/aggregate_results.json",
+      "source_file": "experiments/iclr_2027_reasoning_verifier_analysis/aggregate_results.json",
+      "source_sha256": "b25a67f7780546a1cfa2f27aed2d6424914068c6fc60851bbe0d9c57884f469b",
+      "release_sha256": "6d21678a27769e3acf19afebf9d865f7d4ff27348bf5f1bf3c459df8d63d7d0d",
+      "adaptation": "Omit operational instructions only in embedded protocol text; all other fields, scientific results and numerical values unchanged. Historical receipt retains original aggregate hash."
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier_analysis/FROZEN_PROTOCOL.json",
+      "source_file": "experiments/iclr_2027_reasoning_verifier_analysis/FROZEN_PROTOCOL.json",
+      "source_sha256": "df6f710d8ef813a5223c4bcabaf9b65495a3bd2b87d383de2b36292ee00b7d92",
+      "release_sha256": "679ae0dd785387e457589480148fa9e434d9330c64a8566568d15950bdb797b9",
+      "adaptation": "Omit operational instructions in the publication copy; scientific protocol unchanged."
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier_analysis/ANALYSIS_TECHNICAL_AMENDMENT_V2.json",
+      "source_file": "experiments/iclr_2027_reasoning_verifier_analysis/ANALYSIS_TECHNICAL_AMENDMENT_V2.json",
+      "source_sha256": "82b9bcf3afe86517c10af8044f90b7184135d3628207e1da79d633344c5b8cdd",
+      "release_sha256": "82b9bcf3afe86517c10af8044f90b7184135d3628207e1da79d633344c5b8cdd",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier_analysis/VERIFICATION_SUMMARY.json",
+      "source_file": "experiments/iclr_2027_reasoning_verifier_analysis/VERIFICATION_SUMMARY.json",
+      "source_sha256": "50e35319a527817b1b105ee192ace64b4e7301520278745ccbd5701e90f34f61",
+      "release_sha256": "50e35319a527817b1b105ee192ace64b4e7301520278745ccbd5701e90f34f61",
+      "adaptation": "copied"
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier_analysis/COMPLETION_CHECK.json",
+      "source_file": "experiments/iclr_2027_reasoning_verifier_analysis/COMPLETION_CHECK.json",
+      "source_sha256": "db7b3121ad422c158f8432628fa35476198cc4a16766f4401def97cdd5741463",
+      "release_sha256": "0ba7829a0ae42fa7d4a97ee5e706d4c741930579c2d65c94a2eb8c27dbdfc97e",
+      "adaptation": "Omit operational edit-status and local-accounting fields; completion and verification status unchanged."
+    },
+    {
+      "file": "results/iclr_2027/grading_audit/README.md",
+      "source_file": "submission_materials/iclr_2027_20260923/grading_audit/README.md",
+      "source_sha256": "b3deb59e46e28ab484c91cdcaa5e4061add4a9f63ee3f255fc7af22b44fe6ca9",
+      "release_sha256": "b3deb59e46e28ab484c91cdcaa5e4061add4a9f63ee3f255fc7af22b44fe6ca9",
+      "adaptation": "copied"
+    },
+    {
+      "file": "results/iclr_2027/grading_audit/SHA256SUMS",
+      "source_file": "submission_materials/iclr_2027_20260923/grading_audit/SHA256SUMS",
+      "source_sha256": "b50a6b15b04b6e4949713f7842cd32fa13a0628fd548b9ed41ec18aabecf2c12",
+      "release_sha256": "b50a6b15b04b6e4949713f7842cd32fa13a0628fd548b9ed41ec18aabecf2c12",
+      "adaptation": "copied"
+    },
+    {
+      "file": "results/iclr_2027/grading_audit/census.csv",
+      "source_file": "submission_materials/iclr_2027_20260923/grading_audit/census.csv",
+      "source_sha256": "a989acbb5cbb3fd7c1764e98a5b6f22c9883cb184a3e774584c6a2cc46cfe826",
+      "release_sha256": "a989acbb5cbb3fd7c1764e98a5b6f22c9883cb184a3e774584c6a2cc46cfe826",
+      "adaptation": "copied"
+    },
+    {
+      "file": "results/iclr_2027/grading_audit/code/export_content_free_audit.py",
+      "source_file": "submission_materials/iclr_2027_20260923/grading_audit/code/export_content_free_audit.py",
+      "source_sha256": "6307153fc66019c7c77ecf4761d5e5e33bf0b6c48369b7f7b872cc7be94d9068",
+      "release_sha256": "6307153fc66019c7c77ecf4761d5e5e33bf0b6c48369b7f7b872cc7be94d9068",
+      "adaptation": "copied"
+    },
+    {
+      "file": "results/iclr_2027/grading_audit/code/test_export_content_free_audit.py",
+      "source_file": "submission_materials/iclr_2027_20260923/grading_audit/code/test_export_content_free_audit.py",
+      "source_sha256": "ff4a4606ff4f53ea5d53b780fededefabeca281e225dee25f6ad9e7ea37b30fe",
+      "release_sha256": "ff4a4606ff4f53ea5d53b780fededefabeca281e225dee25f6ad9e7ea37b30fe",
+      "adaptation": "copied"
+    },
+    {
+      "file": "results/iclr_2027/grading_audit/corrections.csv",
+      "source_file": "submission_materials/iclr_2027_20260923/grading_audit/corrections.csv",
+      "source_sha256": "2abc0ba9c77fd2ea9d8eb4e9a079d4cd4bdcef2371c2603ee1852c96b2b6f13e",
+      "release_sha256": "2abc0ba9c77fd2ea9d8eb4e9a079d4cd4bdcef2371c2603ee1852c96b2b6f13e",
+      "adaptation": "copied"
+    },
+    {
+      "file": "results/iclr_2027/grading_audit/corrections_table.tex",
+      "source_file": "submission_materials/iclr_2027_20260923/grading_audit/corrections_table.tex",
+      "source_sha256": "4e724139168527593781ed286e85b0443c30a1dd91904c9bb7964629a27a666a",
+      "release_sha256": "4e724139168527593781ed286e85b0443c30a1dd91904c9bb7964629a27a666a",
+      "adaptation": "copied"
+    },
+    {
+      "file": "results/iclr_2027/grading_audit/manifest.json",
+      "source_file": "submission_materials/iclr_2027_20260923/grading_audit/manifest.json",
+      "source_sha256": "0ee5a6c6c46565d0c7028c250d1743f6fe4e4a75cbd10877f9bb18cabe036b27",
+      "release_sha256": "0ee5a6c6c46565d0c7028c250d1743f6fe4e4a75cbd10877f9bb18cabe036b27",
+      "adaptation": "copied"
+    },
+    {
+      "file": "results/iclr_2027/grading_audit/schema.json",
+      "source_file": "submission_materials/iclr_2027_20260923/grading_audit/schema.json",
+      "source_sha256": "32818a02a6e3274b4c528af961915ccb2faae9d4887d823771ca453f3d58a4ec",
+      "release_sha256": "32818a02a6e3274b4c528af961915ccb2faae9d4887d823771ca453f3d58a4ec",
+      "adaptation": "copied"
+    },
+    {
+      "file": "results/iclr_2027/grading_audit/summary.json",
+      "source_file": "submission_materials/iclr_2027_20260923/grading_audit/summary.json",
+      "source_sha256": "759507bab72708d14deed0aa62adcbcd25eec045cda01f3b644d1480414b8626",
+      "release_sha256": "759507bab72708d14deed0aa62adcbcd25eec045cda01f3b644d1480414b8626",
+      "adaptation": "copied"
+    },
+    {
+      "file": "tests/iclr_cpu/test_temporal.py",
+      "source_file": "tests/iclr_cpu/test_temporal.py",
+      "source_sha256": "9deae4391a046bde8071bb5dd5190de1037bc54613ff5073b14c7c0235cfd3b4",
+      "release_sha256": "117a0bf80a883a5a6522a230aa561a637eed553908ddd235343ac7e0b3efb9bf",
+      "adaptation": "Omit two tests for private network-recovery guards, whose implementation is intentionally excluded."
+    },
+    {
+      "file": "src/iclr_cpu/prepare.py",
+      "source_file": "src/iclr_cpu/prepare.py",
+      "source_sha256": "8561f14dd324ecf8e26b7fb1a4685acc2ce4fd1206f5d757629748b7d7002ae6",
+      "release_sha256": "faeacc75633e26e0669a6ede6a2d72a066a4f24c51a515a27f5ab6425a3b03d3",
+      "adaptation": "Remove private commit identity and relocate archived summary; cohort validation unchanged."
+    },
+    {
+      "file": "src/probing/fully_nested_probe_selection.py",
+      "source_file": "src/probing/fully_nested_probe_selection.py",
+      "source_sha256": "3160a7038a097596955544172845a4009027f2d8f7bbf945d0a3471ea6cd8fae",
+      "release_sha256": "5b393c997ad9207ffa68ad75d2b7ddf58ef9ca8ee146c33c82c1e4c06b0e832a",
+      "adaptation": "Adapt real-label reporting template only: neutral method heading and no implication of a separately completed permutation test. Scientific functions unchanged."
+    },
+    {
+      "file": "results/iab_2026/gemma/fully_nested_selection/fully_nested_report.md",
+      "source_file": "results/iab_2026/gemma/fully_nested_selection/fully_nested_report.md",
+      "source_sha256": "94fcf463ce187f93a5b5f6f4377aafc5e7b57528a4cfacdfdb4e806918d66de7",
+      "release_sha256": "1f1a8dca9905b679cc348d25401ee40484ee56878439bb9b4dbea92e10c9440d",
+      "adaptation": "Report heading updated; analytical content and numerical results unchanged."
+    },
+    {
+      "file": "docs/README_IAB_AND_COLLECTION.md",
+      "source_file": "docs/README_IAB_AND_COLLECTION.md",
+      "source_sha256": "829e8ab1f00b1d018d20d797590d68a4d737bc9e8a47eb61ea14c9679f0d3f68",
+      "release_sha256": "d82fbf064df0ae3d6d759b4bac6c94cba93080a5c4f48e033282d5964f3eaf4b",
+      "adaptation": "Documentation updated for this release; analysis implementation and result values are unchanged.",
+      "previous_release_sha256": "6066c931c875643bfcecb1cbc2711e409f9d944b9fa864662304f94900f2717c"
+    },
+    {
+      "file": "ICLR_REPRODUCIBILITY.md",
+      "source_file": "ICLR_REPRODUCIBILITY.md",
+      "source_sha256": "ce24f3efbf25e455788680b1690dde347fbaf3fceca5f89ad7b05e22721d7f24",
+      "release_sha256": "215b2240e39e793c74cc2c838f3b7cd20120cb3e044614913a96893c7f03b6e7",
+      "adaptation": "Documentation updated for this release; analysis implementation and result values are unchanged.",
+      "previous_release_sha256": "6489c41ca7c963f8a407ae157712d6218616756804d5ba9a11aaca89f8b90086"
+    },
+    {
+      "file": "scripts/build_iclr_registry.py",
+      "source_file": "scripts/build_iclr_registry.py",
+      "source_sha256": "20ea4db8ddfefc3dc8a36bb48f7a96a780f4382c1e3dd52954bd264bbf1b8783",
+      "release_sha256": "4e1379ecf909890fc9025c5ac9f8ffe2869df4cb494e95e4ad099ad95a67be11",
+      "adaptation": "Use final manuscript section and table locations for included experiments."
+    },
+    {
+      "file": "scripts/verify_iclr_release.py",
+      "source_file": "scripts/verify_iclr_release.py",
+      "source_sha256": "c8d4bed4260941368770c80e59f3910d48995a6ce586be8555edc2a1db3c4f24",
+      "release_sha256": "ae2e84940cad40a1e3896fa2c159e070357c5ae9df2fd77be8e45ad9b9b4918a",
+      "adaptation": "Validate publication hashes and unchanged scientific payloads while preserving historical receipt bindings."
+    },
+    {
+      "file": "results/iab_2026/claim_registry.json",
+      "source_file": "results/iab_2026/claim_registry.json",
+      "source_sha256": "73772917c521ed69f5559e2c2471bb9a0083e2888b5379940ec01492c449abac",
+      "release_sha256": "054a0d74fce85745d061072b768605cc15d61a35de46b80df4c3f712eee6a4ad",
+      "adaptation": "Refresh code hash for the publication-only real-label report template adaptation; scientific claim values unchanged."
+    },
+    {
+      "file": "results/iclr_2027/claim_registry.json",
+      "source_file": "results/iclr_2027/claim_registry.json",
+      "source_sha256": "b155e8cda9076f2fb530d36d48d5679bdd94faf9ddbe276211455ebeae792be2",
+      "release_sha256": "788cd8330ff50c1d93134010de51c877415e8e9d1923991f29a312bc1f7810d6",
+      "adaptation": "Regenerate current code/result hashes and exact manuscript locations."
+    },
+    {
+      "file": "results/iclr_2027/PUBLICATION_TRANSFORMATIONS.json",
+      "source_file": null,
+      "source_sha256": null,
+      "release_sha256": "f412bda6cde4cc87ae181292f8b7a828f3f5abf3c477ba8b701bcac687417ab8",
+      "adaptation": "New publication-provenance record linking original and publication hashes and unchanged scientific payloads."
+    },
+    {
+      "file": "tests/iclr_release/test_publication.py",
+      "source_file": null,
+      "source_sha256": null,
+      "release_sha256": "77fe13a05003c2346574286a17e00ca59d2da17d4c9479aadc72a8973b4cb46e",
+      "adaptation": "New regression checks for scientific-report scope and publication provenance."
+    },
+    {
+      "file": "results/iclr_2027/RELEASE_TESTS.json",
+      "source_file": "results/iclr_2027/RELEASE_TESTS.json",
+      "source_sha256": "4db8ba89a4093208851c51c1923b5379e4a1c9eb3b9da4c6b9162efac6f5d4f6",
+      "release_sha256": "0b2b7833a3eb8c5cea1ff354ec9ca014ce0864c37b013863eccecb185339b8b8",
+      "adaptation": "New synthetic-test and public-validation receipt for the publication adaptations; original packaging receipt identified by its source hash."
+    }
+  ]
+}

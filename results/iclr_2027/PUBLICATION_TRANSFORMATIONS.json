@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "scope": "Publication-only text adaptations. Immutable historical receipts retain the original hashes. Canonical JSON hashes use sorted keys, compact separators, ASCII escaping, and no non-finite values. The unchanged-payload digest excludes exactly the listed text fields; numeric digests include every numeric/boolean scalar with its path.",
+  "files": [
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier/FROZEN_PROTOCOL.json",
+      "historical_source_sha256": "b67f7e7121b11f8da7f0db4f0d79644194460ced32c1daec2765a7d226355351",
+      "prior_publication_sha256": "56a23388041c3f83f9c6f65872144aaa2b130553fbbaf37a5afd4be9a5df48bb",
+      "publication_sha256": "a7789c4b8f7889c5ed52a52a49e2b1afeea46f4fdc44ae717cd26e589d5156f1",
+      "changed_json_paths": [
+        [
+          "budget",
+          "reserve_policy"
+        ],
+        [
+          "privacy"
+        ]
+      ],
+      "unchanged_json_payload_sha256": "c96570e519e5a1180b8be4534450069f65defa8ce9f51a4ba9cb5c1526e475c8",
+      "numeric_leaves_sha256": "b9b07a955d8cc55f42db304b3704febe19880da05d67cf251910fb4d14e311a4",
+      "adaptation": "Remove non-scientific operational instructions from publication text only. All other fields and all numeric values are unchanged."
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier_analysis/FROZEN_PROTOCOL.json",
+      "historical_source_sha256": "df6f710d8ef813a5223c4bcabaf9b65495a3bd2b87d383de2b36292ee00b7d92",
+      "prior_publication_sha256": "df6f710d8ef813a5223c4bcabaf9b65495a3bd2b87d383de2b36292ee00b7d92",
+      "publication_sha256": "679ae0dd785387e457589480148fa9e434d9330c64a8566568d15950bdb797b9",
+      "changed_json_paths": [
+        [
+          "context"
+        ],
+        [
+          "reporting"
+        ]
+      ],
+      "unchanged_json_payload_sha256": "c57792e2afea361e8164d66faa863f20ce5d561d894e3f8e2a4f36649269fee6",
+      "numeric_leaves_sha256": "47e8381b22794b26ae0f0ae96986f501de215a37f4f84f32190ccc59311711ee",
+      "adaptation": "Remove non-scientific operational instructions from publication text only. All other fields and all numeric values are unchanged."
+    },
+    {
+      "file": "experiments/iclr_2027_reasoning_verifier_analysis/aggregate_results.json",
+      "historical_source_sha256": "b25a67f7780546a1cfa2f27aed2d6424914068c6fc60851bbe0d9c57884f469b",
+      "prior_publication_sha256": "b25a67f7780546a1cfa2f27aed2d6424914068c6fc60851bbe0d9c57884f469b",
+      "publication_sha256": "6d21678a27769e3acf19afebf9d865f7d4ff27348bf5f1bf3c459df8d63d7d0d",
+      "changed_json_paths": [
+        [
+          "protocol",
+          "context"
+        ],
+        [
+          "protocol",
+          "reporting"
+        ]
+      ],
+      "unchanged_json_payload_sha256": "9ed3f44d1f96a9cd4dde9e60e4e60d9d52ef3f157140b84a5aa9f8fda9aa8f30",
+      "numeric_leaves_sha256": "3d16312ef3013ef112c737cc797eea449f2738546cf40d42b1721449656941e2",
+      "adaptation": "Remove non-scientific operational instructions from publication text only. All other fields and all numeric values are unchanged."
+    }
+  ]
+}

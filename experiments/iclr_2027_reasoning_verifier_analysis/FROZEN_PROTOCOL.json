@@ -1,0 +1,149 @@
+{
+  "protocol": "iclr_reference_blind_reasoning_analysis_v1",
+  "frozen_utc": "2026-09-24T07:25:31.687792+00:00",
+  "status": "frozen_before_verifier_outcomes_or_local_fitting",
+  "context": "Previously inspected historical cohort; new fixed verifier, not independent preregistered replication.",
+  "cohort": {
+    "n": 1436,
+    "tc": 190,
+    "fc": 1246,
+    "unique_questions": true,
+    "outer_folds": 5,
+    "inner_folds": 4,
+    "terminal_selection_subinner_folds": 4,
+    "historical_folds_unchanged": true
+  },
+  "collection_requirement": "All 1436 cases valid and complete, exact original transport order, finite probabilities in [0,1], no silent failure deletion or missing-value imputation. Collector configuration is frozen separately before calls.",
+  "predictions": [
+    "verifier",
+    "terminal",
+    "verifier_only_stack",
+    "verifier_terminal_stack"
+  ],
+  "raw_verifier": "Fixed external reference-blind probability that the complete candidate response correctly answers the question; raw probabilities for AUROC.",
+  "verifier_stack_feature": {
+    "transform": "logit(clip(p, 1e-6, 1-1e-6))",
+    "normalization": "Each fitting partition mean and population SD, zero SD replaced by one; inner cross-fit partitions for meta-training, outer training partition for test."
+  },
+  "cross_fitting": "Generate terminal scores within four cross-fit splits of each outer training set; select layer strictly inside each base fitting partition with four further folds. Reuse only exact signature-verified 60-layer historical selection caches. Never use final outer OOF terminal predictions as meta-training data. External verifier probability requires no label fitting, but its normalization uses the same corresponding fitting partitions.",
+  "terminal": {
+    "layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "C": 0.01,
+    "preprocessing": "raw",
+    "class_weight": "balanced",
+    "selection": "inner mean balanced accuracy then AUROC then lower layer index"
+  },
+  "meta": {
+    "family": "L2 logistic regression",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "tol": 0.0001,
+    "no_selection": true,
+    "convergence_warning": "halt"
+  },
+  "primary": "verifier_terminal_stack minus verifier_only_stack: mean five outer-fold AUROC",
+  "contrasts": [
+    [
+      "primary_terminal_increment",
+      "verifier_terminal_stack",
+      "verifier_only_stack"
+    ],
+    [
+      "terminal_minus_raw_verifier",
+      "terminal",
+      "verifier"
+    ],
+    [
+      "stack_minus_terminal",
+      "verifier_terminal_stack",
+      "terminal"
+    ],
+    [
+      "calibrated_minus_raw_verifier",
+      "verifier_only_stack",
+      "verifier"
+    ],
+    [
+      "stack_minus_raw_verifier",
+      "verifier_terminal_stack",
+      "verifier"
+    ]
+  ],
+  "uncertainty": {
+    "bootstrap_draws": 2000,
+    "bootstrap_seed": 20370924,
+    "method": "Paired resampling of unique questions within the five fixed outer folds. Same draws for every contrast. Conditional on fixed verifier outputs, fitted models and selected layers; excludes training, selection and model response uncertainty. Secondary intervals descriptive, no multiplicity adjustment."
+  },
+  "seed": 20260824,
+  "resources": {
+    "local_only": true,
+    "BLAS_threads": 2,
+    "max_wall_seconds": 21600,
+    "max_process_tree_memory_GiB": 6
+  },
+  "reporting": "Report all systems/folds/contrasts and complete collector model/prompt/cost/failure summary irrespective of result direction. A positive result establishes added information beyond this particular reference-blind verifier, not all text reasoning or causal mediation. All case identifiers, labels, outputs and predictions remain private; aggregate reporting only.",
+  "selective_analysis": "No additional selective acceptance endpoint is confirmatory in this protocol. Any subsequent selective analysis must identify itself separately."
+}

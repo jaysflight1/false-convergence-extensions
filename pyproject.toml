@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "false-convergence-extensions"
 version = "0.1.0"
 description = "Reproducible Qwen3-32B non-thinking replication infrastructure"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.11,<3.14"
 dependencies = []
 
 [project.scripts]
@@ -20,6 +20,6 @@ where = ["src"]
 include = ["false_convergence*"]
 
 [tool.pytest.ini_options]
-pythonpath = ["src"]
+pythonpath = [".", "src"]
 testpaths = ["tests"]
 addopts = "-ra"

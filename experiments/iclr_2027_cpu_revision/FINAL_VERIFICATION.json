@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "report": "fair_temporal.json",
+      "report_sha256": "8cda2f82c3c52532c01ff236dd710ac50451849b25a6a11de704d5ad829e2965",
+      "predictions_sha256": "0fae0d1a5d40f5c3daf90d2fd6c3bc7e2a6d3ed6f336b892b2b8baf88f6042ba",
+      "check": "All fold and mean AUROCs agree with independent pairwise ranking."
+    },
+    {
+      "report": "auc_selected_temporal_sensitivity.json",
+      "report_sha256": "95ca5aa2dbe2b85825f48c9a4ae7a36e7d39aad06af6dfe6b221c2583d011ffc",
+      "predictions_sha256": "3a4ab58c6a0eb4eba910122668493c8c881ff8a0c204716d8cf03029a43f80e7",
+      "check": "All fold and mean AUROCs agree with independent pairwise ranking."
+    },
+    {
+      "report": "strict_stacking.json",
+      "report_sha256": "5ad2bb2fe64fb24bea8a9a4cd159b9ea6016d9f894f33e606059c03e6377254d",
+      "predictions_sha256": "9594a47d3c125d2bf9b36a4431475040cffc1c9267bf34965f3485767e899dbe",
+      "check": "All fold and mean AUROCs agree with independent pairwise ranking."
+    },
+    {
+      "report": "lexical_baselines.json",
+      "report_sha256": "84a6310c2ffd0003b1fee637394689a74eeff7d6d15597e0d8c4f0a3deae1629",
+      "predictions_sha256": "49b59e1fd5f69b241cb9b9f43b267234649cff746c78c72601516de852fdf634",
+      "check": "All fold and mean AUROCs agree with independent pairwise ranking."
+    }
+  ],
+  "scope": "Independent arithmetic and prediction/cohort consistency. Not independent data collection, human verification, or full retraining.",
+  "release_note": "Excerpt of the historical verification receipt, limited to the four included prediction reports. Runtime stratification is reported separately."
+}

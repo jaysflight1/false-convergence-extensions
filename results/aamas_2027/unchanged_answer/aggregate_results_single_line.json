@@ -1,0 +1,90 @@
+{
+  "status": "complete",
+  "analysis": "post_hoc_unchanged_final_answer_subgroup",
+  "n": 412,
+  "TC": 42,
+  "FC": 370,
+  "eligibility_counts": {
+    "single_round": 577,
+    "multi_round": 859,
+    "missing_answer_value": 11,
+    "changed_answer_value": 436,
+    "unchanged_answer_value": 412
+  },
+  "results": {
+    "folds": [
+      {
+        "fold": 0,
+        "n": 85,
+        "TC": 10,
+        "FC": 75,
+        "initial_auroc": 0.48,
+        "terminal_auroc": 0.6733333333333333,
+        "delta_auroc": 0.19333333333333336
+      },
+      {
+        "fold": 1,
+        "n": 79,
+        "TC": 6,
+        "FC": 73,
+        "initial_auroc": 0.9155251141552512,
+        "terminal_auroc": 0.678082191780822,
+        "delta_auroc": -0.2374429223744292
+      },
+      {
+        "fold": 2,
+        "n": 90,
+        "TC": 11,
+        "FC": 79,
+        "initial_auroc": 0.7192174913693901,
+        "terminal_auroc": 0.7997698504027618,
+        "delta_auroc": 0.08055235903337177
+      },
+      {
+        "fold": 3,
+        "n": 85,
+        "TC": 9,
+        "FC": 76,
+        "initial_auroc": 0.4195906432748538,
+        "terminal_auroc": 0.8538011695906432,
+        "delta_auroc": 0.43421052631578944
+      },
+      {
+        "fold": 4,
+        "n": 73,
+        "TC": 6,
+        "FC": 67,
+        "initial_auroc": 0.835820895522388,
+        "terminal_auroc": 0.8134328358208955,
+        "delta_auroc": -0.02238805970149249
+      }
+    ],
+    "mean_fold_initial_auroc": 0.6740308288643766,
+    "mean_fold_terminal_auroc": 0.7636838761856911,
+    "mean_fold_delta_auroc": 0.08965304732131457,
+    "delta_ci95": [
+      0.01332612452990219,
+      0.1665696093673169
+    ],
+    "bootstrap_draws_requested": 2000,
+    "bootstrap_draws_valid": 1995,
+    "bootstrap_draws_invalid": 5,
+    "bootstrap_seed": 20260930
+  },
+  "validation": {
+    "audited_pickle_and_outcome_matches": 1436,
+    "exact_question_id_and_oof_order_matches": 1436,
+    "question_groups_unique": true,
+    "no_refitting": true
+  },
+  "input_sha256": {
+    "analysis_plan": "8858f81b902dec6966017ee4604943c809e3d3b55d44d4bd12a8c44f0adad288",
+    "technical_amendment": "1d741e1a6ecca6853a358ba34749e41be68c6a650cbc274052c3fd747eb90ba1",
+    "oof": "0fae0d1a5d40f5c3daf90d2fd6c3bc7e2a6d3ed6f336b892b2b8baf88f6042ba",
+    "temporal_rows": "7693639860f244390f2e524378e9fbc9cf66b634ef16ab5bee5c1eb94e5fe8f2",
+    "audited_ledger": "f496e1e9f2ea721edf90246564e07c65aa732fa3ba440892adebb0fb5bcfec33",
+    "analysis_code": "cf0d8f73b5c599b86d2466e48a75438b220a9298059c6822e9f5f03e3eec875b"
+  },
+  "uncertainty_scope": "Paired question bootstrap within fixed fitted outer folds; excludes training and selection uncertainty.",
+  "interpretation": "Post-hoc subgroup with literal equality of final ANSWER values; reasoning and context may change. This is not a matched-context control or causal identification."
+}

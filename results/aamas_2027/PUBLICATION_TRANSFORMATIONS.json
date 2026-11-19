@@ -1,0 +1,54 @@
+{
+  "scope": "Publication adaptations for the unchanged-answer diagnostic included in the IAB camera-ready paper.",
+  "files": [
+    {
+      "source_basename": "ANALYSIS_PLAN.json",
+      "source_sha256": "8858f81b902dec6966017ee4604943c809e3d3b55d44d4bd12a8c44f0adad288",
+      "release_path": "unchanged_answer/ANALYSIS_PLAN.json",
+      "release_sha256": "8858f81b902dec6966017ee4604943c809e3d3b55d44d4bd12a8c44f0adad288",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_basename": "TECHNICAL_AMENDMENT_SINGLE_LINE.json",
+      "source_sha256": "1d741e1a6ecca6853a358ba34749e41be68c6a650cbc274052c3fd747eb90ba1",
+      "release_path": "unchanged_answer/TECHNICAL_AMENDMENT_SINGLE_LINE.json",
+      "release_sha256": "1d741e1a6ecca6853a358ba34749e41be68c6a650cbc274052c3fd747eb90ba1",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_basename": "aggregate_results_single_line.json",
+      "source_sha256": "33462abe1fac8b099627e64e6ad2c3e8f83343a0c831c07d3afca9e85a282e06",
+      "release_path": "unchanged_answer/aggregate_results_single_line.json",
+      "release_sha256": "33462abe1fac8b099627e64e6ad2c3e8f83343a0c831c07d3afca9e85a282e06",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_basename": "VALIDATION.json",
+      "source_sha256": "130e7ef56b22c277597670575b3449220e3aeda4b2bf45f894489709a8009797",
+      "release_path": "unchanged_answer/VALIDATION.json",
+      "release_sha256": "e7fe75c939b9266c697eec5150629f5550b091520da93ae5d3ffd2c01029d2cd",
+      "transformation": "Presentation-only text changes; scientific results and limitations preserved."
+    },
+    {
+      "source_basename": "analyze.py",
+      "source_sha256": "cf0d8f73b5c599b86d2466e48a75438b220a9298059c6822e9f5f03e3eec875b",
+      "release_path": "unchanged_answer/code/analyze.py",
+      "release_sha256": "4a36c28b9e93423d73f17063a54137485daa105b47db109ff0dff67285497d5c",
+      "transformation": "generic restricted-input paths and CLI; computational functions preserved"
+    },
+    {
+      "source_basename": "test_analyze.py",
+      "source_sha256": "97f2bad533fa35001d53a968b9d0527ad828d2438b5e89a6a9e66ff62b7d7fe6",
+      "release_path": "unchanged_answer/code/test_analyze.py",
+      "release_sha256": "97f2bad533fa35001d53a968b9d0527ad828d2438b5e89a6a9e66ff62b7d7fe6",
+      "transformation": "byte-identical"
+    },
+    {
+      "source_basename": "__init__.py",
+      "source_sha256": "34c2bb8a7c89c711dc18c6928e5d6f1b1f0be51cdb352070c1b002535602b9d3",
+      "release_path": "unchanged_answer/code/__init__.py",
+      "release_sha256": "34c2bb8a7c89c711dc18c6928e5d6f1b1f0be51cdb352070c1b002535602b9d3",
+      "transformation": "byte-identical"
+    }
+  ]
+}

@@ -1,199 +1,106 @@
-# IAB 2026 reproducibility guide
+# Reproducing the IAB camera-ready analyses
 
-This document covers the reviewer-safe analysis artifact for *False
-Convergence: Representation-Level Signals of Incorrect Consensus in
-Multi-Agent LLM Systems*.
+The paper includes its scientific appendix. This code artifact supplies
+protocols, commands, aggregate evidence, synthetic tests, and a randomized
+content-free grading census. The current result index is
+`results/iab_2026_camera_ready/claim_registry.json`; the older indices remain
+historical records and should not be used for current section numbering.
 
-## Public and restricted material
+## What can be checked publicly
 
-The public artifact contains analysis code, unit tests, configurations,
-fold-level metrics, selected locations, cohort counts, content-free hashes,
-and aggregate claim inputs. It does not contain HLE questions, reference
-answers, transcripts, row-level grades or predictions, activations, run
-identifiers, credentials, or local absolute paths.
+With Python 3.10 or newer, without additional packages:
 
-The restricted data layout expected by the Gemma scripts is:
-
-```text
-<private-root>/data/baseline/runs/*.pkl
-<private-root>/data/baseline/acts/*.npy
+```sh
+python3 -B scripts/verify_iab_release.py
+python3 -B -m unittest discover -s tests -p test_record_integrity.py -v
+python3 -B -m unittest discover -s results/iclr_2027/grading_audit/code -p 'test_*.py' -v
 ```
 
-Only trusted project-generated pickle files should be loaded. Python pickle is
-not safe for untrusted input.
+The verifier checks every released file against `FILE_MANIFEST.json`, checks
+result/code hashes, recomputes aggregate arithmetic, and checks the grading
+census and retained record-coverage counts. These are integrity checks, not a
+replacement for an independent rerun on private activations and predictions.
 
-## Environment and tests
+For numerical synthetic tests, install the relevant scientific dependencies
+and pytest, then run:
 
-The IAB analyses were checked under Python 3.13.1. Create an isolated
-environment and install the pinned analysis dependencies:
-
-```bash
-python3.13 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements/iab-analysis.txt
-pytest -q tests/test_fully_nested_probe_selection.py \
-  tests/test_build_grading_audit_artifact.py \
-  tests/test_fully_nested_round0_terminal.py \
-  tests/test_paired_assigned_projection_contrasts.py \
-  tests/test_sanitize_nested_summary.py \
-  tests/test_sanitize_cross_model_probes.py \
-  tests/test_cross_model_behavioral_replay.py \
-  tests/test_public_review_artifact.py \
-  tests/test_build_claim_registry.py
+```sh
+python3 -B -m pytest tests --import-mode=importlib -q
+PYTHONPATH=results/aamas_2027 python3 -B -m unittest unchanged_answer.code.test_analyze -v
 ```
 
-If private run records contain torch-backed values, also recreate the trusted
-model-run environment's matching torch installation before loading them.
+The tests make no paid API calls. The import-mode option accommodates historical
+test files with the same basename in separate directories. Historical fitting
+versions are recorded in `requirements/iclr-analysis.txt` and
+`requirements/iab-analysis.txt`. A different environment may run synthetic
+tests but is not an exact reproduction of historical numerical fits.
 
-## Human grading-audit census
+## Analysis map
 
-The public grading-audit artifact is generated from a restricted bundle that
-contains the named auditor attestation, 2,115 reconstructed census rows, and
-the six documented correction records. The exporter verifies the private file
-hashes, correction-set alignment, transition counts, and census arithmetic.
-It emits only aggregate automatic/final outcome counts, correction categories,
-the approved-attestation status, and content hashes.
+| Paper location | Evidence and reproduction guide |
+|---|---|
+| Section 4.1; Appendix B | `results/iab_2026/` and [original analyses](docs/IAB_ORIGINAL_ANALYSES.md) |
+| Section 4.2; Appendices C and D.1-D.5 | `experiments/iclr_2027_cpu_revision/` and [CPU/verifier procedures](ICLR_REPRODUCIBILITY.md) |
+| Section 4.3; Appendix E | `experiments/iclr_2027_reasoning_verifier_analysis/`, collection prompt/settings, and [CPU/verifier procedures](ICLR_REPRODUCIBILITY.md) |
+| Section 4.2; Appendix D.6 | `results/aamas_2027/unchanged_answer/` |
+| Section 4.4; Appendix F.4-F.5 | `results/iab_2026/` and [original analyses](docs/IAB_ORIGINAL_ANALYSES.md) |
+| Appendix F.2 | `results/iab_2026_camera_ready/record_integrity/` |
+| Section 3.1; Appendix A.2 | `results/iclr_2027/grading_audit/` and the original aggregate grading summary |
 
-```bash
-python src/grading/build_grading_audit_artifact.py \
-  --restricted-root <private-root>/grading_audit/restricted \
-  --output results/iab_2026/gemma/grading_audit/summary.json
+## Unchanged-answer diagnostic
+
+```sh
+python3 -B results/aamas_2027/unchanged_answer/code/analyze.py --inputs PRIVATE_INPUTS --output NEW_PRIVATE_OUTPUT
 ```
 
-The six corrected labels are reconstructed by reversing documented FC-to-TC
-changes because the source pickles do not preserve their original automatic
-verdict fields. Decisions for the 2,109 unchanged cases are reconstructed from
-the approved full-census attestation rather than preserved per-case audit
-clicks. The artifact therefore documents one-human-versus-automatic review
-coverage; it does not report human-human inter-annotator agreement.
+Inputs comprise `fair_temporal_oof.npz`, `temporal_rows.json`,
+`graded_records.jsonl`, and trusted `runs/<run_id>.pkl` files. The saved OOF
+arrays contain aligned `y`, `groups`, `fold_ids`, `initial`, and `terminal`.
+The analysis checks the audit hashes before evaluating the subgroup.
 
-## Cross-model terminal readouts
+The authoritative result is `aggregate_results_single_line.json` (412 cases).
+The saved amendment corrects an extractor that could span a newline after an
+empty `ANSWER:` field. All five fold results remain included. The diagnostic
+is post-hoc, holds only the extracted answer value fixed, and does not control
+reasoning or interaction context. Bootstrap uncertainty conditions on saved fits.
 
-For GLM-4-32B, Llama-3.3-70B-Instruct, and Mistral-Small-3.2-24B-Instruct,
-`src/probing/probe_hle.py` evaluates each registered anchor with five grouped
-outer folds. A layer is selected separately for each anchor and outer fold by
-four-fold inner cross-validation on the outer-training partition. The paper
-reports the critic blocker-label and judge decision-label anchors. These are
-new within-model directions; the analysis does not transfer a Gemma vector or
-assert a shared direction across architectures.
+## Prepared and replayed record consistency
 
-The restricted probe summaries and one collection metadata file per model are
-converted to a reviewer-safe aggregate with:
-
-```bash
-python scripts/sanitize_cross_model_probes.py \
-  --probe glm4_32b_0414=<private-root>/glm/probe_tc_vs_fc_summary.json \
-  --probe llama3_3_70b_instruct=<private-root>/llama/probe_tc_vs_fc_summary.json \
-  --probe mistral_small_3_2_24b_instruct_2506=<private-root>/mistral/probe_tc_vs_fc_summary.json \
-  --metadata glm4_32b_0414=<private-root>/glm/metadata.json \
-  --metadata llama3_3_70b_instruct=<private-root>/llama/metadata.json \
-  --metadata mistral_small_3_2_24b_instruct_2506=<private-root>/mistral/metadata.json \
-  --output results/iab_2026/cross_model/probes/summary.json
+```sh
+python3 -B -m src.replay.audit_record_integrity \
+  --private-dir PRIVATE_REWRITE_INPUTS \
+  --replay-records PRIVATE_COUNTERFACTUAL_RECORDS.jsonl \
+  --runs-dir PRIVATE_ORIGINAL_RUNS --trust-study-pickles \
+  --out NEW_SUMMARY.json
 ```
 
-The exporter verifies model identity, architecture dimensions, prompt hashes,
-cohort consistency, all five anchors, and the five outer-fold layer choices.
-It drops upstream revisions, paths, row identifiers, and activation values.
+The private directory contains the seven `manifests*with_wrong_changed_pending.jsonl`
+files, corresponding `manifests*__sources.jsonl` packets, and retained
+`fc_to_tc*_inputs.jsonl` files. The command checks hashes and exact text equality
+without emitting text or original IDs. The original-record comparison requires
+explicit trust for study pickles; never load untrusted pickle files.
 
-## Cross-model behavioral replay
+The release recomputation agrees with the historical counts: 1,235 sources,
+3,705 assigned replacements, and 2,256 distinct retained runtime inputs.
+Every retained runtime input matches its prepared replacement. The other
+1,449 assignments have replay results but no separately retained runtime input.
+All 1,235 source records match the original terminal proposal, intervention
+round, and FC outcome. These checks do not establish semantic correctness,
+rewrite quality, or the identity of the rewrite author.
 
-For each false-convergence source trajectory, the restricted replay record has
-exactly three paired conditions: a corrected rewrite, a style-only rewrite
-that retains the original wrong answer, and a form-matched rewrite to another
-wrong answer. Reopening means that the first replayed judge requests revision
-and a later round runs. The public aggregation command is:
+`input_hashes.json` identifies the historical inputs through content-free
+aliases and file hashes; no benchmark text or source-row mapping is included.
+`REPRODUCTION_CHECK.json` records agreement with the historical aggregate.
 
-```bash
-python src/replay/summarize_cross_model_behavior.py \
-  --records <private-root>/cross_model_counterfactual_records.jsonl \
-  --output results/iab_2026/cross_model/behavioral_replay/summary.json \
-  --n-boot 2000 \
-  --seed 13
-```
+## Scope and provenance
 
-The script checks condition completeness and uniqueness for every source,
-then reports condition counts and corrected-minus-control contrasts. Confidence
-intervals are percentile intervals from paired source-level bootstrap samples.
-The row-level replay records remain restricted.
+The release is tied to the nine-page IAB manuscript through the paper
+digest in `FILE_MANIFEST.json`. Original scientific functions and result
+payloads retain their historical hashes. Publication adaptations are documented
+in the retained provenance files. The record-integrity entry point is a scoped
+reimplementation of the saved-record checks; its real-data aggregate was
+compared against the historical results before release.
 
-## Fully nested 300-location search
-
-The analysis performs five grouped outer folds and four grouped inner folds.
-Within every outer-training partition it selects among five anchors and 60
-layers by mean inner balanced accuracy, then mean inner AUROC, fixed anchor
-order, and lower layer number. It refits once on outer-train and evaluates once
-on untouched outer-test data. Residual vectors are not standardized. TC is the
-positive class.
-
-```bash
-python src/probing/fully_nested_probe_selection.py \
-  --runs-dir <private-root>/data/baseline/runs \
-  --acts-dir <private-root>/data/baseline/acts \
-  --output-dir <private-output>/fully_nested_selection
-```
-
-The reviewer-safe aggregate at
-`results/iab_2026/gemma/fully_nested_selection/summary.json` was generated from
-the restricted output with:
-
-```bash
-python scripts/sanitize_nested_summary.py \
-  --source <private-output>/fully_nested_summary.json \
-  --output results/iab_2026/gemma/fully_nested_selection/summary.json
-```
-
-The anonymous export omits the identifying upstream Git revision. Content
-hashes of restricted inputs remain available where they support integrity
-checks without identifying the source repository.
-
-## Selection-aware round-0 versus terminal comparison
-
-This analysis selects a proposer layer using only terminal activations in each
-outer-training partition. At that selected layer, separate round-0 and
-terminal probes are evaluated on the same untouched outer-test rows. A second
-outer-fold comparison adds terminal probe scores to measured metadata and
-inner-OOF round-0 scores. Metadata preprocessing and all stacking are
-train-confined. The script writes aggregates by default; row-level OOF output
-is restricted and opt-in.
-
-```bash
-python src/probing/fully_nested_round0_terminal.py \
-  --repo <private-root> \
-  --output results/iab_2026/gemma/fully_nested_round0_terminal/summary.json \
-  --n-boot 2000 \
-  --seed 20260824 \
-  --n-jobs 5
-```
-
-## Assigned replay projection contrasts
-
-The primary replay comparison is paired within source trajectory and does not
-condition on the replay outcome. It compares replay-terminal minus
-source-terminal projection movement for the corrected rewrite against the
-style-only and matched-wrong controls. The input record file is restricted;
-only the aggregate summary belongs in the anonymous artifact.
-
-```bash
-python src/replay/paired_assigned_projection_contrasts.py \
-  --records <private-root>/results/counterfactual_records.jsonl \
-  --output results/iab_2026/gemma/replay_assigned_projection_contrasts/summary.json
-```
-
-The result reports complete-case coverage for each paired contrast. It does
-not establish causal mediation or a uniform per-trajectory effect.
-
-## Claim registry
-
-Regenerate the content-free registry and file hashes after updating any safe
-aggregate:
-
-```bash
-python scripts/build_claim_registry.py \
-  --results-root results/iab_2026 \
-  --repo-root . \
-  --output results/iab_2026/claim_registry.json
-```
-
-The registry records the source summary, analysis code, and SHA-256 digest for
-each included claim. It is deliberately separate from private row-level audit
-outputs.
+The supplementary archive excludes ancillary experiments outside this paper.
+Within each included analysis, complete estimates, confidence intervals,
+fold-level variation, and limitations are retained.

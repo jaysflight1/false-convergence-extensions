@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "inputs": [
+    {
+      "input_id": "replay_analysis_records",
+      "bytes": 4098343,
+      "sha256": "fbf5124321ddad3569df75e19d179417a2bcacc676365011ddc9af7c30a91c69"
+    },
+    {
+      "input_id": "rewrite_manifest_01",
+      "bytes": 444878,
+      "sha256": "eeaabf942e5d4bc63f1fdb0398763812597adc487a007227c5163e5f65501d8e"
+    },
+    {
+      "input_id": "rewrite_manifest_02",
+      "bytes": 898852,
+      "sha256": "bf89bee707974d9c27a0402a9fd2625ba03f9fb20dbe858b70d9514c920ce0bc"
+    },
+    {
+      "input_id": "rewrite_manifest_03",
+      "bytes": 1034792,
+      "sha256": "b815d3de369e1bfc999af06ccb6fe71a115586ef3d0103322cc31c1bd6658e2f"
+    },
+    {
+      "input_id": "rewrite_manifest_04",
+      "bytes": 1279642,
+      "sha256": "115cad84fd5745f03216f791694ed09d1e06ca1d8a28b6cec473e45051a25df0"
+    },
+    {
+      "input_id": "rewrite_manifest_05",
+      "bytes": 6357894,
+      "sha256": "a950916510bcff0efe927d671202f3b0ca302e82da7e86d1d430f67784b8a861"
+    },
+    {
+      "input_id": "rewrite_manifest_06",
+      "bytes": 585795,
+      "sha256": "23d20e6b2f8fa69cba0cdcb7d8d0025bf786fc25ea36d84906e1e45473d1e99d"
+    },
+    {
+      "input_id": "rewrite_manifest_07",
+      "bytes": 708402,
+      "sha256": "83181e0ecd6d04bf0376ce5018a2daec755d89d9b12b7eee5f58eb3541074727"
+    },
+    {
+      "input_id": "source_packet_01",
+      "bytes": 224648,
+      "sha256": "067fd70515ef16183b3fdb2d3241c7f1cfcb15a68442b7a6e1f7798b5226bd8c"
+    },
+    {
+      "input_id": "source_packet_02",
+      "bytes": 431467,
+      "sha256": "fc3f56bcbf504f0f022c2e14b906242a24015087c48bd449ad818376be11e26c"
+    },
+    {
+      "input_id": "source_packet_03",
+      "bytes": 537896,
+      "sha256": "07bb675c70be81483ab2d5b6c270e6ee2a31cd39a356ca4ec2a014ece97d304e"
+    },
+    {
+      "input_id": "source_packet_04",
+      "bytes": 656237,
+      "sha256": "4be75f695507254db53b94f94763c409e41e07a8e5d191cd5e7ac44f9f363515"
+    },
+    {
+      "input_id": "source_packet_05",
+      "bytes": 3116945,
+      "sha256": "0b25ee1062749a8340cb0a1e3879e6c02f25ec3c07c4b46464f99c05a62e4e05"
+    },
+    {
+      "input_id": "source_packet_06",
+      "bytes": 314074,
+      "sha256": "932deb214495dba60214f4b4330c950a2c1017a371712b8c4966a2ffdac3a2cb"
+    },
+    {
+      "input_id": "source_packet_07",
+      "bytes": 397611,
+      "sha256": "1a95cec9a2fa2ef6bd6e809ff81f2a780b391e20cb26412c9ebd0c5d9444302e"
+    },
+    {
+      "input_id": "saved_runtime_input_01",
+      "bytes": 16236,
+      "sha256": "a1ef6506d4ba1cb9aacef8dedd7231b8e4345de81fb626fd0dbc36f1e071ce4b"
+    },
+    {
+      "input_id": "saved_runtime_input_02",
+      "bytes": 20930,
+      "sha256": "3992237070b487ff0038ca844311379aba74d96da1c19930c524455277d971a3"
+    },
+    {
+      "input_id": "saved_runtime_input_03",
+      "bytes": 17886,
+      "sha256": "d79c7bb5b1aee6fa33c3435341ecb5f7dc1699b06a47cfc512e48858a1a05821"
+    },
+    {
+      "input_id": "saved_runtime_input_04",
+      "bytes": 25043,
+      "sha256": "7a7b8a0a0fb333e0d2388200faad4a11c407df079ce706c1c393645a5d5395ba"
+    },
+    {
+      "input_id": "saved_runtime_input_05",
+      "bytes": 3251231,
+      "sha256": "1f41a00e24c377dce0d80b4b64bdbe0732055a8aabc0bec9c91eb53e027e4ec4"
+    },
+    {
+      "input_id": "saved_runtime_input_06",
+      "bytes": 3359543,
+      "sha256": "964e85f8f04a30bf2feb912088dc18972b236888ca70699b4ac37a7c27afaad7"
+    },
+    {
+      "input_id": "saved_runtime_input_07",
+      "bytes": 6765232,
+      "sha256": "68d35a85918f698f6f0af803ad4c43cd616ebd28364202957c534c81fafa8acc"
+    },
+    {
+      "input_id": "saved_runtime_input_08",
+      "bytes": 760416,
+      "sha256": "6e428977aa2dea31a2e2f6f6c79b877c97218e2f0261091f4428524539d34cf8"
+    },
+    {
+      "input_id": "saved_runtime_input_09",
+      "bytes": 691953,
+      "sha256": "75b496b1f2271eb99ba766a12945ad85a1db3374f83e2968451e8f7b23368436"
+    },
+    {
+      "input_id": "saved_runtime_input_10",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "input_id": "saved_runtime_input_11",
+      "bytes": 175859,
+      "sha256": "65b6d64d8e022ee87faa3c81939eb80d0564f62ffa58b3a27a5887070a82e9e4"
+    },
+    {
+      "input_id": "saved_runtime_input_12",
+      "bytes": 160324,
+      "sha256": "4aca19d57cf97db91baa835784b25b805d7b1d3ba1bdb7c2089984d892547d58"
+    },
+    {
+      "input_id": "saved_runtime_input_13",
+      "bytes": 1810499,
+      "sha256": "2f6ff97d42c5871351b7148b1a02c68c367a5b3a8efb30e61894985a84cb2b5f"
+    }
+  ],
+  "saved_run_collection": {
+    "records": 2145,
+    "digest": "6318c0a5c54c4f6f122519c792e94737778d6a9f5a510e3dc24ea1bd78826af2",
+    "digest_method": "SHA-256 of the concatenated lowercase SHA-256 hex digests of the original pickle bytes, ordered by original filename."
+  },
+  "privacy": "Input aliases and hashes contain no benchmark text or row identifiers. Restricted inputs are not distributed with this package."
+}
